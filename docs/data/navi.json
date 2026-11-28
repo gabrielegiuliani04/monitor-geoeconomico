@@ -1,29 +1,23 @@
 {
- "aggiornato": "2026-11-27T14:26Z",
+ "aggiornato": "2026-11-28T13:31Z",
  "fonti": [
   {
    "nome": "Elenco navi sanzionate del progetto (docs/data/sanzioni-navi.json)",
    "link": "data/sanzioni-navi.json",
    "licenza": "vedi le fonti di quel file",
-   "data_dato": "2026-11-27T14:12Z"
+   "data_dato": "2026-11-28T13:28Z"
   },
   {
    "nome": "Digitraffic, AIS marittimo (Fintraffic)",
    "link": "https://meri.digitraffic.fi/api/ais/v1/locations",
    "licenza": "CC BY 4.0",
-   "data_dato": "2026-11-27T14:14:54Z"
-  },
-  {
-   "nome": "aisstream.io",
-   "link": "https://aisstream.io",
-   "licenza": "termini aisstream.io",
-   "data_dato": "2026-11-27T14:25Z"
+   "data_dato": "2026-11-28T13:30:01Z"
   },
   {
    "nome": "Global Fishing Watch API v3",
    "link": "https://globalfishingwatch.org/our-apis/",
    "licenza": "CC BY-NC 4.0 (non commerciale)",
-   "data_dato": "2026-11-27T14:26Z"
+   "data_dato": "2026-11-28T13:31Z"
   },
   {
    "nome": "USNI News Fleet and Marine Tracker",
@@ -63,109 +57,216 @@
    "nota": "nessuna fonte gratuita attiva per quest'area in questa esecuzione"
   },
   "Stretti danesi": {
-   "petroliere_viste": 29,
-   "sanzionate": 1,
+   "petroliere_viste": 0,
+   "sanzionate": 0,
    "transiti_stimati": 0,
-   "fonti": [
-    "aisstream.io"
-   ]
+   "fonti": [],
+   "nota": "nessuna fonte gratuita attiva per quest'area in questa esecuzione"
   },
   "Golfo di Finlandia": {
-   "petroliere_viste": 89,
-   "sanzionate": 29,
+   "petroliere_viste": 92,
+   "sanzionate": 37,
    "transiti_stimati": null,
    "fonti": [
-    "Digitraffic (Fintraffic)",
-    "aisstream.io"
+    "Digitraffic (Fintraffic)"
    ]
   }
  },
  "elementi": [
   {
-   "mmsi": "273120230",
-   "imo": "9384992",
-   "nome": "SAPFIR",
-   "tipo": "petroliera/gasiera (AIS 80)",
+   "mmsi": "273313020",
+   "imo": "9025778",
+   "nome": "NORD",
+   "tipo": "altro (AIS 52)",
    "bandiera": "RU",
-   "lat": 58.9295,
-   "lon": 21.3497,
-   "velocita_nodi": 11.7,
-   "rotta_gradi": 212.9,
-   "ora_utc": "2026-11-26T17:14Z",
+   "lat": 57.6703,
+   "lon": 32.5272,
+   "velocita_nodi": 7.4,
+   "rotta_gradi": 96.0,
+   "ora_utc": "2026-11-28T00:38Z",
    "area": "Baltico (copertura Digitraffic)",
-   "sanzionata": "sì: Regno Unito, Unione europea",
+   "sanzionata": "sì: USA",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
-   "destinazione": "PORT SAID",
-   "pescaggio_m": 14.9,
-   "avviso_ais": "nessuna posizione da 21 ore",
+   "destinazione": "KRONSHTADT >",
+   "pescaggio_m": 2.1,
+   "avviso_ais": "nessuna posizione da 13 ore",
    "scia": [
     [
-     28.6578,
-     59.9283,
+     27.8542,
+     60.0165,
      "2026-11-24T15:15Z"
     ],
     [
-     28.4212,
-     59.7791,
-     "2026-11-25T14:47Z"
+     27.8541,
+     60.0165,
+     "2026-11-25T14:49Z"
     ],
     [
-     22.0892,
-     59.336,
-     "2026-11-26T14:20Z"
+     27.854,
+     60.0166,
+     "2026-11-26T14:19Z"
     ],
     [
-     21.3497,
-     58.9295,
-     "2026-11-26T17:14Z"
+     27.8651,
+     60.0126,
+     "2026-11-27T14:14Z"
+    ],
+    [
+     32.5272,
+     57.6703,
+     "2026-11-28T00:38Z"
     ]
    ]
   },
   {
-   "mmsi": "273127330",
-   "imo": "9332834",
-   "nome": "SPESSARTIN",
+   "mmsi": "273125420",
+   "imo": "9378620",
+   "nome": "REGLAMENT",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 57.6625,
-   "lon": 32.5322,
-   "velocita_nodi": 77.6,
-   "rotta_gradi": 59.2,
-   "ora_utc": "2026-11-27T02:20Z",
+   "lat": 58.3419,
+   "lon": 20.7515,
+   "velocita_nodi": 12.4,
+   "rotta_gradi": 35.7,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Baltico (copertura Digitraffic)",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
-   "avviso_posizione": "velocità impossibile (78 nodi): posizione probabilmente falsata (spoofing o disturbo GNSS)",
-   "destinazione": "RUULU",
-   "pescaggio_m": 8.0,
-   "avviso_ais": "nessuna posizione da 12 ore",
+   "destinazione": "FOR ORDERS",
+   "pescaggio_m": 8.1,
    "scia": [
     [
-     25.4844,
-     59.8481,
-     "2026-11-23T15:20Z"
+     20.7515,
+     58.3419,
+     "2026-11-28T13:28Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273277180",
+   "imo": "9386536",
+   "nome": "SOGLASIYE",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 59.3195,
+   "lon": 22.0562,
+   "velocita_nodi": 11.3,
+   "rotta_gradi": 234.1,
+   "ora_utc": "2026-11-28T13:29Z",
+   "area": "Baltico (copertura Digitraffic)",
+   "sanzionata": "sì: Regno Unito, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "SINGAPORE",
+   "pescaggio_m": 14.7,
+   "scia": [
+    [
+     28.6014,
+     59.9139,
+     "2026-11-22T12:54Z"
     ],
     [
-     25.9959,
-     59.8446,
-     "2026-11-24T15:16Z"
+     28.4123,
+     59.8271,
+     "2026-11-23T14:38Z"
     ],
     [
-     25.9985,
-     59.8443,
+     28.4111,
+     59.8274,
+     "2026-11-24T15:11Z"
+    ],
+    [
+     28.4151,
+     59.827,
      "2026-11-25T14:51Z"
     ],
     [
-     28.4829,
-     59.9398,
-     "2026-11-26T14:20Z"
+     28.4147,
+     59.8269,
+     "2026-11-26T14:19Z"
     ],
     [
-     32.5322,
-     57.6625,
-     "2026-11-27T02:20Z"
+     28.4117,
+     59.8274,
+     "2026-11-27T14:13Z"
+    ],
+    [
+     22.0562,
+     59.3195,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273337270",
+   "imo": "9299173",
+   "nome": "VELES",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 57.6631,
+   "lon": 32.5339,
+   "velocita_nodi": 102.2,
+   "rotta_gradi": 160.8,
+   "ora_utc": "2026-11-28T02:53Z",
+   "area": "Baltico (copertura Digitraffic)",
+   "sanzionata": "sì: Regno Unito, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "RU<ULU",
+   "pescaggio_m": 5.4,
+   "avviso_ais": "nessuna posizione da 11 ore",
+   "scia": [
+    [
+     32.5339,
+     57.6631,
+     "2026-11-28T02:53Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "631010085",
+   "imo": "9304356",
+   "nome": "YODAN",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "GQ",
+   "lat": 59.1669,
+   "lon": 21.7182,
+   "velocita_nodi": 10.9,
+   "rotta_gradi": 229.6,
+   "ora_utc": "2026-11-28T13:29Z",
+   "area": "Baltico (copertura Digitraffic)",
+   "sanzionata": "sì: Regno Unito, USA, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "GIBRALTAR FOR ORDERS",
+   "pescaggio_m": 10.2,
+   "scia": [
+    [
+     28.5825,
+     59.9963,
+     "2026-11-24T15:17Z"
+    ],
+    [
+     28.4721,
+     59.8743,
+     "2026-11-24T17:37Z"
+    ],
+    [
+     29.3871,
+     60.0875,
+     "2026-11-26T13:26Z"
+    ],
+    [
+     29.3894,
+     60.0879,
+     "2026-11-27T14:10Z"
+    ],
+    [
+     21.7182,
+     59.1669,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -175,11 +276,11 @@
    "nome": "ALDANA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PA",
-   "lat": 59.8841,
-   "lon": 28.6043,
+   "lat": 59.8299,
+   "lon": 28.4052,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:12Z",
+   "rotta_gradi": 31.5,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -200,6 +301,11 @@
      28.6043,
      59.8841,
      "2026-11-27T14:12Z"
+    ],
+    [
+     28.4052,
+     59.8299,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -209,17 +315,18 @@
    "nome": "ALEKSANDR SOKOLOV",
    "tipo": "cargo (AIS 70)",
    "bandiera": "RU",
-   "lat": 60.562,
-   "lon": 28.3578,
-   "velocita_nodi": 0.0,
+   "lat": 60.4569,
+   "lon": 27.8682,
+   "velocita_nodi": 102.3,
    "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:12Z",
+   "ora_utc": "2026-11-27T18:26Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: USA",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": false,
    "destinazione": "RU_VYS",
    "pescaggio_m": 3.2,
+   "avviso_ais": "nessuna posizione da 19 ore",
    "scia": [
     [
      27.1727,
@@ -230,6 +337,11 @@
      28.3578,
      60.562,
      "2026-11-27T14:12Z"
+    ],
+    [
+     27.8682,
+     60.4569,
+     "2026-11-27T18:26Z"
     ]
    ]
   },
@@ -239,16 +351,16 @@
    "nome": "AMAZON",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "OM",
-   "lat": 60.0246,
-   "lon": 27.074,
-   "velocita_nodi": 0.3,
-   "rotta_gradi": 117.2,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 59.9726,
+   "lon": 28.6415,
+   "velocita_nodi": 6.0,
+   "rotta_gradi": 30.7,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
-   "destinazione": "RUPRI",
+   "destinazione": "RUULU / ANCH 11B",
    "pescaggio_m": 8.5,
    "scia": [
     [
@@ -275,40 +387,61 @@
      27.074,
      60.0246,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.6415,
+     59.9726,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
   {
-   "mmsi": "636020889",
-   "imo": "9412086",
-   "nome": "ANIKITOS STAR",
+   "mmsi": "273253130",
+   "imo": "9610808",
+   "nome": "ANATOLY KOLODKIN",
    "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "LR",
-   "lat": 59.8023,
-   "lon": 28.4048,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:12Z",
+   "bandiera": "RU",
+   "lat": 60.17,
+   "lon": 27.8368,
+   "velocita_nodi": 14.0,
+   "rotta_gradi": 100.5,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
-   "sanzionata": "no",
+   "sanzionata": "sì: Regno Unito, USA, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "RUULU",
-   "pescaggio_m": 10.3,
+   "flotta_ombra_probabile": true,
+   "destinazione": "FOR ORDER",
+   "pescaggio_m": 8.8,
    "scia": [
     [
-     28.406,
-     59.8022,
-     "2026-11-25T14:50Z"
-    ],
+     27.8368,
+     60.17,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "631010129",
+   "imo": "9321172",
+   "nome": "ANGELUS LUCIS",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "GQ",
+   "lat": 59.9099,
+   "lon": 28.6305,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 174.0,
+   "ora_utc": "2026-11-28T13:20Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Regno Unito, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "PRIMORSK",
+   "pescaggio_m": 13.0,
+   "scia": [
     [
-     28.4062,
-     59.8021,
-     "2026-11-26T14:19Z"
-    ],
-    [
-     28.4048,
-     59.8023,
-     "2026-11-27T14:12Z"
+     28.6305,
+     59.9099,
+     "2026-11-28T13:20Z"
     ]
    ]
   },
@@ -318,21 +451,26 @@
    "nome": "ARCTICA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.0177,
-   "lon": 29.3696,
+   "lat": 60.0179,
+   "lon": 29.3684,
    "velocita_nodi": 102.3,
    "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:13Z",
+   "ora_utc": "2026-11-27T16:48Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "RUULU-RULED",
-   "pescaggio_m": 6.6,
+   "pescaggio_m": 5.5,
    "scia": [
     [
      29.3696,
      60.0177,
      "2026-11-27T14:13Z"
+    ],
+    [
+     29.3684,
+     60.0179,
+     "2026-11-27T16:48Z"
     ]
    ]
   },
@@ -342,11 +480,11 @@
    "nome": "ARIES",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.0134,
-   "lon": 29.3628,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 208.4,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.0245,
+   "lon": 29.4742,
+   "velocita_nodi": 9.3,
+   "rotta_gradi": 93.3,
+   "ora_utc": "2026-11-27T16:55Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -357,6 +495,11 @@
      29.3628,
      60.0134,
      "2026-11-27T14:14Z"
+    ],
+    [
+     29.4742,
+     60.0245,
+     "2026-11-27T16:55Z"
     ]
    ]
   },
@@ -366,22 +509,17 @@
    "nome": "ARRHENIUS",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "LR",
-   "lat": 59.7251,
-   "lon": 28.434,
-   "velocita_nodi": 2.0,
-   "rotta_gradi": 358.3,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.7248,
+   "lon": 28.4342,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 128.8,
+   "ora_utc": "2026-11-28T13:12Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "RU ULU",
    "pescaggio_m": 7.0,
    "scia": [
-    [
-     28.6226,
-     59.925,
-     "2026-11-21T12:54Z"
-    ],
     [
      28.6176,
      59.9237,
@@ -411,6 +549,11 @@
      28.434,
      59.7251,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.4342,
+     59.7248,
+     "2026-11-28T13:12Z"
     ]
    ]
   },
@@ -420,23 +563,18 @@
    "nome": "ATLANT",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.7715,
-   "lon": 28.3987,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 175.7,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.5598,
+   "lon": 22.8623,
+   "velocita_nodi": 10.6,
+   "rotta_gradi": 252.8,
+   "ora_utc": "2026-11-28T13:30Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, USA, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
-   "destinazione": "RUULU",
+   "destinazione": "SINGAPORE",
    "pescaggio_m": 14.8,
    "scia": [
-    [
-     28.6527,
-     59.9773,
-     "2026-11-21T12:57Z"
-    ],
     [
      28.6025,
      59.9327,
@@ -466,6 +604,11 @@
      28.3987,
      59.7715,
      "2026-11-27T14:14Z"
+    ],
+    [
+     22.8623,
+     59.5598,
+     "2026-11-28T13:30Z"
     ]
    ]
   },
@@ -475,22 +618,17 @@
    "nome": "AVERO",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "BB",
-   "lat": 59.92,
-   "lon": 28.6217,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 76.1,
-   "ora_utc": "2026-11-27T14:09Z",
+   "lat": 59.9213,
+   "lon": 28.6245,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 44.4,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "GOF FOR ORDERS",
    "pescaggio_m": 15.0,
    "scia": [
-    [
-     26.122,
-     59.9186,
-     "2026-11-21T12:57Z"
-    ],
     [
      28.6995,
      60.3366,
@@ -520,6 +658,11 @@
      28.6217,
      59.92,
      "2026-11-27T14:09Z"
+    ],
+    [
+     28.6245,
+     59.9213,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
@@ -529,17 +672,17 @@
    "nome": "AVIOR",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.9004,
-   "lon": 28.6186,
-   "velocita_nodi": 8.5,
-   "rotta_gradi": 38.6,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.0178,
+   "lon": 29.3416,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 0.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
-   "destinazione": "RU ULU",
-   "pescaggio_m": 6.0,
+   "destinazione": "RU LED",
+   "pescaggio_m": 5.9,
    "scia": [
     [
      28.6842,
@@ -570,6 +713,11 @@
      28.6186,
      59.9004,
      "2026-11-27T14:14Z"
+    ],
+    [
+     29.3416,
+     60.0178,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -579,17 +727,17 @@
    "nome": "AZORIN",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SL",
-   "lat": 59.8303,
-   "lon": 28.4019,
-   "velocita_nodi": 1.6,
-   "rotta_gradi": 153.9,
-   "ora_utc": "2026-11-27T14:09Z",
+   "lat": 59.7993,
+   "lon": 24.5141,
+   "velocita_nodi": 12.2,
+   "rotta_gradi": 258.3,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
-   "destinazione": "RUULU",
-   "pescaggio_m": 8.3,
+   "destinazione": "SINGAPORE",
+   "pescaggio_m": 14.7,
    "scia": [
     [
      28.1558,
@@ -620,6 +768,11 @@
      28.4019,
      59.8303,
      "2026-11-27T14:09Z"
+    ],
+    [
+     24.5141,
+     59.7993,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -629,11 +782,11 @@
    "nome": "BALTIC STAR",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "LR",
-   "lat": 59.8572,
-   "lon": 28.4323,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 81.9,
-   "ora_utc": "2026-11-27T14:11Z",
+   "lat": 59.8576,
+   "lon": 28.4366,
+   "velocita_nodi": 0.2,
+   "rotta_gradi": 360.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -664,6 +817,11 @@
      28.4323,
      59.8572,
      "2026-11-27T14:11Z"
+    ],
+    [
+     28.4366,
+     59.8576,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -673,11 +831,11 @@
    "nome": "BEBEK",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PA",
-   "lat": 59.8818,
-   "lon": 26.0846,
-   "velocita_nodi": 0.2,
-   "rotta_gradi": 283.9,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 59.885,
+   "lon": 26.0881,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 326.3,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -688,6 +846,11 @@
      26.0846,
      59.8818,
      "2026-11-27T14:13Z"
+    ],
+    [
+     26.0881,
+     59.885,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -697,11 +860,11 @@
    "nome": "BOLTARIS",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.0919,
-   "lon": 29.3734,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 211.5,
-   "ora_utc": "2026-11-27T14:08Z",
+   "lat": 60.0927,
+   "lon": 29.3746,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 331.1,
+   "ora_utc": "2026-11-28T13:25Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -709,11 +872,6 @@
    "destinazione": "BALTIC FOR ORDERS",
    "pescaggio_m": 9.0,
    "scia": [
-    [
-     29.3671,
-     60.095,
-     "2026-11-20T21:37Z"
-    ],
     [
      29.3644,
      60.095,
@@ -743,6 +901,11 @@
      29.3734,
      60.0919,
      "2026-11-27T14:08Z"
+    ],
+    [
+     29.3746,
+     60.0927,
+     "2026-11-28T13:25Z"
     ]
    ]
   },
@@ -752,11 +915,11 @@
    "nome": "BULLAR",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SL",
-   "lat": 60.0088,
-   "lon": 28.5036,
-   "velocita_nodi": 3.9,
-   "rotta_gradi": 151.4,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.8111,
+   "lon": 28.4111,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 198.1,
+   "ora_utc": "2026-11-28T13:24Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -764,11 +927,6 @@
    "destinazione": "RUULU",
    "pescaggio_m": 14.2,
    "scia": [
-    [
-     28.7492,
-     60.2926,
-     "2026-11-21T12:57Z"
-    ],
     [
      28.7112,
      60.3317,
@@ -798,6 +956,11 @@
      28.5036,
      60.0088,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.4111,
+     59.8111,
+     "2026-11-28T13:24Z"
     ]
    ]
   },
@@ -811,7 +974,7 @@
    "lon": 28.5634,
    "velocita_nodi": 0.0,
    "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:12Z",
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -842,6 +1005,11 @@
      28.5634,
      60.6156,
      "2026-11-27T14:12Z"
+    ],
+    [
+     28.5634,
+     60.6156,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -851,11 +1019,11 @@
    "nome": "CAPTAIN PARIS",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "MT",
-   "lat": 59.9723,
-   "lon": 28.6493,
-   "velocita_nodi": 0.7,
-   "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.7086,
+   "lon": 28.4268,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 104.1,
+   "ora_utc": "2026-11-28T13:21Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -881,6 +1049,11 @@
      28.6493,
      59.9723,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.4268,
+     59.7086,
+     "2026-11-28T13:21Z"
     ]
    ]
   },
@@ -890,11 +1063,11 @@
    "nome": "CAVELA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SL",
-   "lat": 60.0276,
-   "lon": 28.4759,
+   "lat": 59.8192,
+   "lon": 28.4138,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 1.0,
-   "ora_utc": "2026-11-27T14:12Z",
+   "rotta_gradi": 355.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -926,6 +1099,11 @@
      28.4759,
      60.0276,
      "2026-11-27T14:12Z"
+    ],
+    [
+     28.4138,
+     59.8192,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -935,11 +1113,11 @@
    "nome": "CHARA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "MH",
-   "lat": 59.8651,
-   "lon": 28.4117,
-   "velocita_nodi": 0.4,
-   "rotta_gradi": 80.3,
-   "ora_utc": "2026-11-26T16:49Z",
+   "lat": 59.818,
+   "lon": 28.4032,
+   "velocita_nodi": 0.3,
+   "rotta_gradi": 351.7,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -975,6 +1153,11 @@
      28.4117,
      59.8651,
      "2026-11-26T16:49Z"
+    ],
+    [
+     28.4032,
+     59.818,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -984,22 +1167,17 @@
    "nome": "CHRYSTAL SKY",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "MH",
-   "lat": 59.9277,
-   "lon": 28.6459,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 91.3,
-   "ora_utc": "2026-11-27T14:11Z",
+   "lat": 59.7198,
+   "lon": 28.4226,
+   "velocita_nodi": 2.6,
+   "rotta_gradi": 161.9,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "RUULU",
    "pescaggio_m": 8.0,
    "scia": [
-    [
-     28.7974,
-     59.9667,
-     "2026-11-21T12:56Z"
-    ],
     [
      28.8117,
      59.9165,
@@ -1029,201 +1207,83 @@
      28.6459,
      59.9277,
      "2026-11-27T14:11Z"
+    ],
+    [
+     28.4226,
+     59.7198,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
   {
-   "mmsi": "563330900",
-   "imo": "1055480",
-   "nome": "CLYNELISH",
+   "mmsi": "244090097",
+   "imo": "9783124",
+   "nome": "CORAL ENERGICE",
    "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "SG",
-   "lat": 59.5678,
-   "lon": 22.9279,
-   "velocita_nodi": 13.1,
-   "rotta_gradi": 255.3,
-   "ora_utc": "2026-11-27T14:14Z",
+   "bandiera": "NL",
+   "lat": 60.0142,
+   "lon": 23.9194,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 185.0,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "LTKLJ",
-   "pescaggio_m": 6.2,
-   "scia": [
-    [
-     23.1126,
-     59.5103,
-     "2026-11-25T14:51Z"
-    ],
-    [
-     24.9417,
-     59.4996,
-     "2026-11-26T14:15Z"
-    ],
-    [
-     22.9279,
-     59.5678,
-     "2026-11-27T14:14Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "636016683",
-   "imo": "9350886",
-   "nome": "CORAL LOPHELIA",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "LR",
-   "lat": 59.8771,
-   "lon": 25.1762,
-   "velocita_nodi": 15.5,
-   "rotta_gradi": 255.0,
-   "ora_utc": "2026-11-27T14:14Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "no",
-   "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "NLRTM",
-   "pescaggio_m": 6.6,
-   "scia": [
-    [
-     25.4948,
-     60.017,
-     "2026-11-21T12:54Z"
-    ],
-    [
-     25.4927,
-     60.0132,
-     "2026-11-22T12:54Z"
-    ],
-    [
-     25.4933,
-     60.0129,
-     "2026-11-23T15:18Z"
-    ],
-    [
-     25.4805,
-     59.9473,
-     "2026-11-24T15:17Z"
-    ],
-    [
-     25.5428,
-     60.2898,
-     "2026-11-25T14:50Z"
-    ],
-    [
-     25.5428,
-     60.2898,
-     "2026-11-26T14:20Z"
-    ],
-    [
-     25.1762,
-     59.8771,
-     "2026-11-27T14:14Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "314001015",
-   "imo": "9290646",
-   "nome": "DERIN",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "BB",
-   "lat": 59.7196,
-   "lon": 23.8497,
-   "velocita_nodi": 13.3,
-   "rotta_gradi": 250.5,
-   "ora_utc": "2026-11-27T14:14Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "no",
-   "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "GIBRALTAR FOR ORDERS",
+   "destinazione": "FI INK",
    "pescaggio_m": 6.7,
    "scia": [
     [
-     27.0438,
-     60.0328,
-     "2026-11-21T12:57Z"
-    ],
-    [
-     28.0461,
-     60.3899,
-     "2026-11-22T12:54Z"
-    ],
-    [
-     28.5474,
-     60.593,
-     "2026-11-23T15:19Z"
-    ],
-    [
-     28.5473,
-     60.593,
-     "2026-11-24T15:14Z"
-    ],
-    [
-     26.0711,
-     59.8866,
-     "2026-11-25T14:51Z"
-    ],
-    [
-     26.0719,
-     59.8864,
-     "2026-11-26T14:18Z"
-    ],
-    [
-     23.8497,
-     59.7196,
-     "2026-11-27T14:14Z"
+     23.9194,
+     60.0142,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
   {
-   "mmsi": "314001015",
-   "imo": "9290646",
-   "nome": "DERIN",
+   "mmsi": "636024998",
+   "imo": "9379210",
+   "nome": "CORE AXIS",
    "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "BB",
-   "lat": 59.7129,
-   "lon": 23.8118,
-   "velocita_nodi": 13.3,
-   "rotta_gradi": 250.1,
-   "ora_utc": "2026-11-27T14:20Z",
+   "bandiera": "LR",
+   "lat": 59.8578,
+   "lon": 25.9869,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 325.6,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "GIBRALTAR FOR ORDERS",
+   "fonte": "Digitraffic (Fintraffic)",
+   "destinazione": "RUPRI",
+   "pescaggio_m": 9.0,
    "scia": [
     [
-     27.0438,
-     60.0328,
-     "2026-11-21T12:57Z"
-    ],
+     25.9869,
+     59.8578,
+     "2026-11-28T13:27Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273424720",
+   "imo": "8724767",
+   "nome": "DMITRIY RULEVSKIY",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 59.858,
+   "lon": 28.4834,
+   "velocita_nodi": 102.3,
+   "rotta_gradi": 360.0,
+   "ora_utc": "2026-11-27T18:09Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "no",
+   "fonte": "Digitraffic (Fintraffic)",
+   "destinazione": "ULU",
+   "pescaggio_m": 5.0,
+   "scia": [
     [
-     28.0461,
-     60.3899,
-     "2026-11-22T12:54Z"
-    ],
-    [
-     28.5474,
-     60.593,
-     "2026-11-23T15:19Z"
-    ],
-    [
-     28.5473,
-     60.593,
-     "2026-11-24T15:14Z"
-    ],
-    [
-     26.0711,
-     59.8866,
-     "2026-11-25T14:51Z"
-    ],
-    [
-     26.0719,
-     59.8864,
-     "2026-11-26T14:18Z"
-    ],
-    [
-     23.8118,
-     59.7129,
-     "2026-11-27T14:20Z"
+     28.4834,
+     59.858,
+     "2026-11-27T18:09Z"
     ]
    ]
   },
@@ -1233,21 +1293,51 @@
    "nome": "DONIA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SE",
-   "lat": 59.5954,
-   "lon": 23.6682,
-   "velocita_nodi": 11.2,
-   "rotta_gradi": 70.3,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.8565,
+   "lon": 24.9414,
+   "velocita_nodi": 11.5,
+   "rotta_gradi": 257.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "FI SKV",
-   "pescaggio_m": 5.4,
+   "destinazione": "SE VST",
+   "pescaggio_m": 6.7,
    "scia": [
     [
      23.6682,
      59.5954,
      "2026-11-27T14:14Z"
+    ],
+    [
+     24.9414,
+     59.8565,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273121920",
+   "imo": "9290335",
+   "nome": "DOZOR",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 60.0279,
+   "lon": 27.0597,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 349.6,
+   "ora_utc": "2026-11-28T13:29Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Regno Unito, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "RU PRI",
+   "pescaggio_m": 8.8,
+   "scia": [
+    [
+     27.0597,
+     60.0279,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -1257,22 +1347,17 @@
    "nome": "E PIONEER",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "LR",
-   "lat": 59.8542,
-   "lon": 28.3954,
-   "velocita_nodi": 0.1,
+   "lat": 59.8046,
+   "lon": 28.4085,
+   "velocita_nodi": 0.0,
    "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:14Z",
+   "ora_utc": "2026-11-28T13:30Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "UST LUGA",
    "pescaggio_m": 6.7,
    "scia": [
-    [
-     25.8288,
-     59.8342,
-     "2026-11-21T12:56Z"
-    ],
     [
      25.8288,
      59.8292,
@@ -1302,6 +1387,11 @@
      28.3954,
      59.8542,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.4085,
+     59.8046,
+     "2026-11-28T13:30Z"
     ]
    ]
   },
@@ -1311,11 +1401,11 @@
    "nome": "EST WARSHIP N6741",
    "tipo": "militare",
    "bandiera": "EE",
-   "lat": 60.036,
-   "lon": 24.355,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 244.3,
-   "ora_utc": "2026-11-27T05:55Z",
+   "lat": 60.0174,
+   "lon": 24.2868,
+   "velocita_nodi": 2.9,
+   "rotta_gradi": 228.3,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -1331,6 +1421,35 @@
      24.355,
      60.036,
      "2026-11-27T05:55Z"
+    ],
+    [
+     24.2868,
+     60.0174,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "636018917",
+   "imo": "9410648",
+   "nome": "EUROINTEGRITY",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "LR",
+   "lat": 59.8811,
+   "lon": 26.0269,
+   "velocita_nodi": 0.1,
+   "rotta_gradi": 76.7,
+   "ora_utc": "2026-11-28T13:29Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "no",
+   "fonte": "Digitraffic (Fintraffic)",
+   "destinazione": "FOR ORDERS",
+   "pescaggio_m": 8.0,
+   "scia": [
+    [
+     26.0269,
+     59.8811,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -1340,16 +1459,16 @@
    "nome": "EVGENIA S",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "MH",
-   "lat": 60.3207,
-   "lon": 28.7308,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:10Z",
+   "lat": 59.8084,
+   "lon": 24.7,
+   "velocita_nodi": 11.7,
+   "rotta_gradi": 257.4,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "RUPRI",
-   "pescaggio_m": 7.5,
+   "destinazione": "DK GED",
+   "pescaggio_m": 12.1,
    "scia": [
     [
      28.697,
@@ -1360,6 +1479,11 @@
      28.7308,
      60.3207,
      "2026-11-27T14:10Z"
+    ],
+    [
+     24.7,
+     59.8084,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -1369,22 +1493,17 @@
    "nome": "EVREN",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PW",
-   "lat": 60.3303,
-   "lon": 28.0071,
+   "lat": 60.3323,
+   "lon": 28.0127,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 76.2,
-   "ora_utc": "2026-11-27T14:12Z",
+   "rotta_gradi": 162.9,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "RUVYS",
    "pescaggio_m": 13.2,
    "scia": [
-    [
-     28.699,
-     60.3285,
-     "2026-11-21T10:30Z"
-    ],
     [
      28.6992,
      60.3353,
@@ -1414,6 +1533,11 @@
      28.0071,
      60.3303,
      "2026-11-27T14:12Z"
+    ],
+    [
+     28.0127,
+     60.3323,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
@@ -1423,22 +1547,17 @@
    "nome": "EVRIDIKI",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "LR",
-   "lat": 59.7085,
-   "lon": 28.4267,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 65.8,
-   "ora_utc": "2026-11-27T08:59Z",
+   "lat": 59.9082,
+   "lon": 25.6601,
+   "velocita_nodi": 11.5,
+   "rotta_gradi": 260.5,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "RUULU",
-   "pescaggio_m": 9.7,
+   "destinazione": "INDIA FOR ORDERS",
+   "pescaggio_m": 14.7,
    "scia": [
-    [
-     25.9271,
-     59.854,
-     "2026-11-21T12:55Z"
-    ],
     [
      25.9243,
      59.8486,
@@ -1468,6 +1587,11 @@
      28.4267,
      59.7085,
      "2026-11-27T08:59Z"
+    ],
+    [
+     25.6601,
+     59.9082,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -1481,18 +1605,13 @@
    "lon": 23.919,
    "velocita_nodi": 0.0,
    "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:13Z",
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "FIINK",
    "pescaggio_m": 9.7,
    "scia": [
-    [
-     23.919,
-     60.0146,
-     "2026-11-21T12:55Z"
-    ],
     [
      23.919,
      60.0146,
@@ -1522,6 +1641,11 @@
      23.919,
      60.0146,
      "2026-11-27T14:13Z"
+    ],
+    [
+     23.919,
+     60.0146,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -1531,16 +1655,16 @@
    "nome": "FIDAN",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PW",
-   "lat": 60.3367,
-   "lon": 28.0248,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 47.9,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 60.339,
+   "lon": 28.0296,
+   "velocita_nodi": 0.1,
+   "rotta_gradi": 51.9,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "ANCHORAGE 18E RUVYS",
-   "pescaggio_m": 11.7,
+   "destinazione": "INMUN",
+   "pescaggio_m": 12.0,
    "scia": [
     [
      28.6654,
@@ -1566,40 +1690,35 @@
      28.0248,
      60.3367,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.0296,
+     60.339,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
   {
-   "mmsi": "241662000",
-   "imo": "9816763",
-   "nome": "GASLOG WARSAW",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "GR",
-   "lat": 59.524,
-   "lon": 22.5247,
-   "velocita_nodi": 18.3,
-   "rotta_gradi": 250.8,
-   "ora_utc": "2026-11-27T14:14Z",
+   "mmsi": "230997540",
+   "imo": "",
+   "nome": "FNS 90",
+   "tipo": "militare",
+   "bandiera": "FI",
+   "lat": 59.7971,
+   "lon": 22.8691,
+   "velocita_nodi": 10.4,
+   "rotta_gradi": 134.9,
+   "ora_utc": "2026-11-27T17:13Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "USCRP",
-   "pescaggio_m": 9.2,
+   "destinazione": "SAARISTOMERI",
+   "pescaggio_m": null,
    "scia": [
     [
-     23.9186,
-     60.0142,
-     "2026-11-25T14:49Z"
-    ],
-    [
-     23.9187,
-     60.0142,
-     "2026-11-26T14:19Z"
-    ],
-    [
-     22.5247,
-     59.524,
-     "2026-11-27T14:14Z"
+     22.8691,
+     59.7971,
+     "2026-11-27T17:13Z"
     ]
    ]
   },
@@ -1609,16 +1728,16 @@
    "nome": "GEFEST",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.0181,
-   "lon": 27.0466,
-   "velocita_nodi": 0.3,
-   "rotta_gradi": 98.4,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 60.1346,
+   "lon": 27.6194,
+   "velocita_nodi": 13.3,
+   "rotta_gradi": 61.1,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
-   "destinazione": "16 ANCH",
+   "destinazione": "5A SPB",
    "pescaggio_m": 8.5,
    "scia": [
     [
@@ -1650,6 +1769,36 @@
      27.0466,
      60.0181,
      "2026-11-27T14:13Z"
+    ],
+    [
+     27.6194,
+     60.1346,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273124520",
+   "imo": "9308950",
+   "nome": "GELIOS",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 59.8549,
+   "lon": 25.9255,
+   "velocita_nodi": 0.4,
+   "rotta_gradi": 354.1,
+   "ora_utc": "2026-11-28T13:28Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Regno Unito, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "RU ULU",
+   "pescaggio_m": 9.3,
+   "scia": [
+    [
+     25.9255,
+     59.8549,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -1659,11 +1808,11 @@
    "nome": "GELIOTROP",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.8969,
-   "lon": 28.5993,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 261.2,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.8979,
+   "lon": 28.6036,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 185.6,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -1671,11 +1820,6 @@
    "destinazione": "UST LUGA",
    "pescaggio_m": 8.2,
    "scia": [
-    [
-     28.6035,
-     59.9068,
-     "2026-11-21T12:57Z"
-    ],
     [
      28.5981,
      59.905,
@@ -1705,6 +1849,11 @@
      28.5993,
      59.8969,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.6036,
+     59.8979,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -1714,11 +1863,11 @@
    "nome": "GESSONIT",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.867,
-   "lon": 28.426,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 336.0,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 59.8679,
+   "lon": 28.4321,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 55.0,
+   "ora_utc": "2026-11-28T13:22Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -1726,11 +1875,6 @@
    "destinazione": "UST-LUGA",
    "pescaggio_m": 8.0,
    "scia": [
-    [
-     27.0595,
-     60.0332,
-     "2026-11-21T12:55Z"
-    ],
     [
      27.2419,
      60.0206,
@@ -1760,6 +1904,11 @@
      28.426,
      59.867,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.4321,
+     59.8679,
+     "2026-11-28T13:22Z"
     ]
    ]
   },
@@ -1769,11 +1918,11 @@
    "nome": "GIOCONDA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "CY",
-   "lat": 59.6746,
-   "lon": 24.1282,
-   "velocita_nodi": 12.4,
-   "rotta_gradi": 69.7,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.4281,
+   "lon": 26.921,
+   "velocita_nodi": 0.1,
+   "rotta_gradi": 14.7,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -1784,6 +1933,11 @@
      24.1282,
      59.6746,
      "2026-11-27T14:14Z"
+    ],
+    [
+     26.921,
+     60.4281,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -1793,11 +1947,11 @@
    "nome": "GOLD TIDE",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "BB",
-   "lat": 59.8366,
-   "lon": 25.8462,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 123.1,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.8411,
+   "lon": 25.849,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 329.8,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -1808,6 +1962,11 @@
      25.8462,
      59.8366,
      "2026-11-27T14:14Z"
+    ],
+    [
+     25.849,
+     59.8411,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -1820,8 +1979,8 @@
    "lat": 60.3046,
    "lon": 25.5513,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 197.2,
-   "ora_utc": "2026-11-27T14:13Z",
+   "rotta_gradi": 4.2,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -1832,6 +1991,11 @@
      25.5513,
      60.3046,
      "2026-11-27T14:13Z"
+    ],
+    [
+     25.5513,
+     60.3046,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -1841,22 +2005,17 @@
    "nome": "GREGAL",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SL",
-   "lat": 60.3318,
-   "lon": 28.7109,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 225.7,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.3103,
+   "lon": 28.7206,
+   "velocita_nodi": 8.2,
+   "rotta_gradi": 146.2,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "RUPRA",
-   "pescaggio_m": 8.9,
+   "destinazione": "GIGIB",
+   "pescaggio_m": 14.9,
    "scia": [
-    [
-     25.4869,
-     59.8258,
-     "2026-11-21T12:57Z"
-    ],
     [
      25.4863,
      59.8195,
@@ -1886,6 +2045,35 @@
      28.7109,
      60.3318,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.7206,
+     60.3103,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "311001724",
+   "imo": "9428384",
+   "nome": "GUNMETAL JAG",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "BS",
+   "lat": 59.8437,
+   "lon": 25.8994,
+   "velocita_nodi": 0.3,
+   "rotta_gradi": 124.0,
+   "ora_utc": "2026-11-28T13:28Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "no",
+   "fonte": "Digitraffic (Fintraffic)",
+   "destinazione": "BALTIC FOR ORDERS",
+   "pescaggio_m": 7.0,
+   "scia": [
+    [
+     25.8994,
+     59.8437,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -1895,11 +2083,11 @@
    "nome": "HALKI I",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "LR",
-   "lat": 59.8262,
-   "lon": 25.3565,
-   "velocita_nodi": 9.1,
-   "rotta_gradi": 79.2,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.8472,
+   "lon": 28.405,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 188.5,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -1910,6 +2098,11 @@
      25.3565,
      59.8262,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.405,
+     59.8472,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -1919,22 +2112,17 @@
    "nome": "HENDA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "MH",
-   "lat": 60.6183,
-   "lon": 28.5604,
+   "lat": 60.6184,
+   "lon": 28.5603,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 100.5,
-   "ora_utc": "2026-11-27T14:12Z",
+   "rotta_gradi": 360.0,
+   "ora_utc": "2026-11-28T13:26Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "VYSOTSK",
    "pescaggio_m": 11.0,
    "scia": [
-    [
-     26.1181,
-     59.9018,
-     "2026-11-21T12:56Z"
-    ],
     [
      26.1158,
      59.8978,
@@ -1964,6 +2152,11 @@
      28.5604,
      60.6183,
      "2026-11-27T14:12Z"
+    ],
+    [
+     28.5603,
+     60.6184,
+     "2026-11-28T13:26Z"
     ]
    ]
   },
@@ -1973,22 +2166,17 @@
    "nome": "IKLA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "EE",
-   "lat": 59.4988,
-   "lon": 24.8171,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 226.5,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 59.493,
+   "lon": 24.6125,
+   "velocita_nodi": 0.2,
+   "rotta_gradi": 139.7,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "MIIDURANNA SADAM",
+   "destinazione": "ANCHORAGE ECHO",
    "pescaggio_m": 3.0,
    "scia": [
-    [
-     24.8171,
-     59.4988,
-     "2026-11-21T12:56Z"
-    ],
     [
      24.8171,
      59.4988,
@@ -2018,55 +2206,11 @@
      24.8171,
      59.4988,
      "2026-11-27T14:13Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "311018700",
-   "imo": "9427471",
-   "nome": "JASMIN JOY",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "BS",
-   "lat": 59.8165,
-   "lon": 28.4186,
-   "velocita_nodi": 2.9,
-   "rotta_gradi": 195.3,
-   "ora_utc": "2026-11-27T09:40Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "no",
-   "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "RU ULU",
-   "pescaggio_m": 9.2,
-   "scia": [
-    [
-     28.5967,
-     59.9248,
-     "2026-11-22T12:51Z"
     ],
     [
-     28.5995,
-     59.9225,
-     "2026-11-23T15:18Z"
-    ],
-    [
-     28.5989,
-     59.9225,
-     "2026-11-24T15:14Z"
-    ],
-    [
-     28.603,
-     59.9222,
-     "2026-11-25T14:47Z"
-    ],
-    [
-     28.602,
-     59.922,
-     "2026-11-26T14:20Z"
-    ],
-    [
-     28.4186,
-     59.8165,
-     "2026-11-27T09:40Z"
+     24.6125,
+     59.493,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2076,22 +2220,17 @@
    "nome": "JAXSON",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "LR",
-   "lat": 59.8527,
-   "lon": 25.8702,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 244.0,
-   "ora_utc": "2026-11-27T14:12Z",
+   "lat": 59.856,
+   "lon": 25.8745,
+   "velocita_nodi": 0.2,
+   "rotta_gradi": 328.8,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "BALTIC FOR ORDERS",
    "pescaggio_m": 10.7,
    "scia": [
-    [
-     25.875,
-     59.8578,
-     "2026-11-21T12:56Z"
-    ],
     [
      25.8714,
      59.8542,
@@ -2121,36 +2260,61 @@
      25.8702,
      59.8527,
      "2026-11-27T14:12Z"
+    ],
+    [
+     25.8745,
+     59.856,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
   {
-   "mmsi": "273396150",
-   "imo": "9279422",
-   "nome": "KAPITAN KOKOVIN",
+   "mmsi": "273395150",
+   "imo": "9279434",
+   "nome": "KAPITAN SAKHAROV",
    "tipo": "cargo (AIS 70)",
    "bandiera": "RU",
-   "lat": 60.0185,
-   "lon": 29.3998,
-   "velocita_nodi": 1.4,
-   "rotta_gradi": 77.4,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.5692,
+   "lon": 23.4919,
+   "velocita_nodi": 8.8,
+   "rotta_gradi": 71.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: USA",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": false,
-   "destinazione": "RULED",
-   "pescaggio_m": 4.1,
+   "destinazione": "RU LED",
+   "pescaggio_m": 3.7,
    "scia": [
     [
-     25.5127,
-     59.8401,
-     "2026-11-26T14:20Z"
-    ],
+     23.4919,
+     59.5692,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "667002357",
+   "imo": "9260275",
+   "nome": "KATRAN",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "SL",
+   "lat": 60.0371,
+   "lon": 29.3984,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 19.3,
+   "ora_utc": "2026-11-28T13:24Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Regno Unito, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "GOF FOR ORDER",
+   "pescaggio_m": 7.6,
+   "scia": [
     [
-     29.3998,
-     60.0185,
-     "2026-11-27T14:14Z"
+     29.3984,
+     60.0371,
+     "2026-11-28T13:24Z"
     ]
    ]
   },
@@ -2160,11 +2324,11 @@
    "nome": "KATTEGAT",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "DK",
-   "lat": 60.3125,
-   "lon": 25.5555,
+   "lat": 60.3126,
+   "lon": 25.5554,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 15.0,
-   "ora_utc": "2026-11-27T14:14Z",
+   "rotta_gradi": 359.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -2195,6 +2359,36 @@
      25.5555,
      60.3125,
      "2026-11-27T14:14Z"
+    ],
+    [
+     25.5554,
+     60.3126,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273125430",
+   "imo": "9346720",
+   "nome": "KHRIZOLIT",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 59.7573,
+   "lon": 24.6408,
+   "velocita_nodi": 13.1,
+   "rotta_gradi": 76.0,
+   "ora_utc": "2026-11-28T13:29Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Regno Unito, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "BALTIC FOR ORDER",
+   "pescaggio_m": 8.0,
+   "scia": [
+    [
+     24.6408,
+     59.7573,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2204,23 +2398,19 @@
    "nome": "KHRIZOPRAZ",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.8974,
-   "lon": 28.62,
-   "velocita_nodi": 0.9,
-   "rotta_gradi": 278.6,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.9018,
+   "lon": 28.6238,
+   "velocita_nodi": 2.7,
+   "rotta_gradi": 327.5,
+   "ora_utc": "2026-11-27T18:01Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
    "destinazione": "UST LUGA RUS",
-   "pescaggio_m": 15.1,
+   "pescaggio_m": 15.3,
+   "avviso_ais": "nessuna posizione da 20 ore",
    "scia": [
-    [
-     28.6236,
-     59.9018,
-     "2026-11-20T20:56Z"
-    ],
     [
      28.6172,
      59.9,
@@ -2250,6 +2440,11 @@
      28.62,
      59.8974,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.6238,
+     59.9018,
+     "2026-11-27T18:01Z"
     ]
    ]
   },
@@ -2263,19 +2458,15 @@
    "lon": 28.4267,
    "velocita_nodi": 0.0,
    "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:14Z",
+   "ora_utc": "2026-11-27T14:18Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
    "destinazione": "RUULU",
    "pescaggio_m": 8.6,
+   "avviso_ais": "nessuna posizione da 23 ore",
    "scia": [
-    [
-     28.7492,
-     60.0094,
-     "2026-11-21T12:57Z"
-    ],
     [
      28.4291,
      59.8597,
@@ -2305,6 +2496,11 @@
      28.4267,
      59.7058,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.4267,
+     59.7058,
+     "2026-11-27T14:18Z"
     ]
    ]
   },
@@ -2314,11 +2510,11 @@
    "nome": "LAVENDER",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "OM",
-   "lat": 60.0276,
-   "lon": 28.4373,
+   "lat": 60.0278,
+   "lon": 28.4406,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 218.6,
-   "ora_utc": "2026-11-27T14:13Z",
+   "rotta_gradi": 206.3,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, USA, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -2340,6 +2536,11 @@
      28.4373,
      60.0276,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.4406,
+     60.0278,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2353,18 +2554,13 @@
    "lon": 24.7072,
    "velocita_nodi": 0.0,
    "rotta_gradi": 0.0,
-   "ora_utc": "2026-11-27T14:14Z",
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "PALJASSAARE",
    "pescaggio_m": 3.0,
    "scia": [
-    [
-     24.7073,
-     59.4578,
-     "2026-11-21T12:57Z"
-    ],
     [
      24.7073,
      59.4578,
@@ -2394,6 +2590,11 @@
      24.7072,
      59.4577,
      "2026-11-27T14:14Z"
+    ],
+    [
+     24.7072,
+     59.4577,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2403,11 +2604,11 @@
    "nome": "MALVA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.7949,
-   "lon": 28.402,
-   "velocita_nodi": 0.3,
-   "rotta_gradi": 212.3,
-   "ora_utc": "2026-11-27T14:06Z",
+   "lat": 59.9307,
+   "lon": 28.6633,
+   "velocita_nodi": 0.2,
+   "rotta_gradi": 86.6,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -2415,11 +2616,6 @@
    "destinazione": "FOR ORDERS",
    "pescaggio_m": 8.0,
    "scia": [
-    [
-     28.4216,
-     59.8295,
-     "2026-11-20T15:58Z"
-    ],
     [
      28.3993,
      59.7991,
@@ -2449,6 +2645,11 @@
      28.402,
      59.7949,
      "2026-11-27T14:06Z"
+    ],
+    [
+     28.6633,
+     59.9307,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -2458,11 +2659,11 @@
    "nome": "MARJORIE",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SL",
-   "lat": 60.3295,
-   "lon": 28.6856,
-   "velocita_nodi": 0.2,
-   "rotta_gradi": 254.7,
-   "ora_utc": "2026-11-27T14:09Z",
+   "lat": 59.532,
+   "lon": 22.6162,
+   "velocita_nodi": 12.3,
+   "rotta_gradi": 255.7,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -2470,11 +2671,6 @@
    "destinazione": "PORTSAID",
    "pescaggio_m": 14.4,
    "scia": [
-    [
-     28.6304,
-     59.9385,
-     "2026-11-21T12:54Z"
-    ],
     [
      28.6243,
      59.9365,
@@ -2504,6 +2700,11 @@
      28.6856,
      60.3295,
      "2026-11-27T14:09Z"
+    ],
+    [
+     22.6162,
+     59.532,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2513,11 +2714,11 @@
    "nome": "MILOU",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "BS",
-   "lat": 59.8356,
-   "lon": 25.9847,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 184.0,
-   "ora_utc": "2026-11-27T14:12Z",
+   "lat": 59.8389,
+   "lon": 25.9886,
+   "velocita_nodi": 0.2,
+   "rotta_gradi": 303.0,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -2553,30 +2754,36 @@
      25.9847,
      59.8356,
      "2026-11-27T14:12Z"
+    ],
+    [
+     25.9886,
+     59.8389,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
   {
-   "mmsi": "636026318",
-   "imo": "9380831",
-   "nome": "MINERVA JULIE",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "LR",
-   "lat": 60.0348,
-   "lon": 29.1846,
-   "velocita_nodi": 11.9,
-   "rotta_gradi": 273.5,
-   "ora_utc": "2026-11-27T14:14Z",
+   "mmsi": "273370640",
+   "imo": "9682423",
+   "nome": "MURMAN",
+   "tipo": "altro (AIS 51)",
+   "bandiera": "RU",
+   "lat": 60.0242,
+   "lon": 29.4621,
+   "velocita_nodi": 6.5,
+   "rotta_gradi": 281.7,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
-   "sanzionata": "no",
+   "sanzionata": "sì: USA",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "FOR ORDERS",
-   "pescaggio_m": 11.0,
+   "flotta_ombra_probabile": false,
+   "destinazione": "RU  UST-LUGA",
+   "pescaggio_m": 6.4,
    "scia": [
     [
-     29.1846,
-     60.0348,
-     "2026-11-27T14:14Z"
+     29.4621,
+     60.0242,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2589,19 +2796,14 @@
    "lat": 59.458,
    "lon": 24.7085,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 177.3,
-   "ora_utc": "2026-11-27T14:14Z",
+   "rotta_gradi": 1.7,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "GOLF",
    "pescaggio_m": 4.0,
    "scia": [
-    [
-     24.7085,
-     59.458,
-     "2026-11-21T12:57Z"
-    ],
     [
      24.7086,
      59.458,
@@ -2631,30 +2833,11 @@
      24.7085,
      59.458,
      "2026-11-27T14:14Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "230991040",
-   "imo": "",
-   "nome": "NATO WARSHIP",
-   "tipo": "militare",
-   "bandiera": "FI",
-   "lat": 59.6373,
-   "lon": 24.5885,
-   "velocita_nodi": 17.0,
-   "rotta_gradi": 290.1,
-   "ora_utc": "2026-11-27T14:14Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "no",
-   "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "-",
-   "pescaggio_m": null,
-   "scia": [
+    ],
     [
-     24.5885,
-     59.6373,
-     "2026-11-27T14:14Z"
+     24.7085,
+     59.458,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2664,11 +2847,11 @@
    "nome": "NATO WARSHIP",
    "tipo": "militare",
    "bandiera": "DE",
-   "lat": 59.6331,
-   "lon": 24.6392,
-   "velocita_nodi": 15.1,
-   "rotta_gradi": 288.9,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.6527,
+   "lon": 24.1966,
+   "velocita_nodi": 15.9,
+   "rotta_gradi": 259.4,
+   "ora_utc": "2026-11-27T15:07Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -2679,30 +2862,65 @@
      24.6392,
      59.6331,
      "2026-11-27T14:14Z"
+    ],
+    [
+     24.1966,
+     59.6527,
+     "2026-11-27T15:07Z"
     ]
    ]
   },
   {
-   "mmsi": "273337020",
-   "imo": "8934269",
-   "nome": "NAVIGER-3",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "RU",
-   "lat": 60.0481,
-   "lon": 28.6317,
-   "velocita_nodi": 6.6,
-   "rotta_gradi": 270.5,
-   "ora_utc": "2026-11-26T22:58Z",
+   "mmsi": "230991040",
+   "imo": "",
+   "nome": "NATO WARSHIP",
+   "tipo": "militare",
+   "bandiera": "FI",
+   "lat": 59.6096,
+   "lon": 24.1806,
+   "velocita_nodi": 10.4,
+   "rotta_gradi": 259.4,
+   "ora_utc": "2026-11-27T15:12Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "SPB",
-   "pescaggio_m": 3.6,
+   "destinazione": "-",
+   "pescaggio_m": null,
    "scia": [
     [
-     28.6317,
-     60.0481,
-     "2026-11-26T22:58Z"
+     24.5885,
+     59.6373,
+     "2026-11-27T14:14Z"
+    ],
+    [
+     24.1806,
+     59.6096,
+     "2026-11-27T15:12Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273250410",
+   "imo": "8920579",
+   "nome": "NAVIK",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 60.0315,
+   "lon": 28.6013,
+   "velocita_nodi": 11.5,
+   "rotta_gradi": 194.0,
+   "ora_utc": "2026-11-28T13:29Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "RU ULU",
+   "pescaggio_m": 6.3,
+   "scia": [
+    [
+     28.6013,
+     60.0315,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2712,11 +2930,11 @@
    "nome": "NERO",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "VN",
-   "lat": 59.8392,
-   "lon": 25.8118,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 278.2,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.8438,
+   "lon": 25.8163,
+   "velocita_nodi": 0.1,
+   "rotta_gradi": 320.5,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -2724,11 +2942,6 @@
    "destinazione": "UST_LUGA",
    "pescaggio_m": 9.0,
    "scia": [
-    [
-     25.6682,
-     59.8392,
-     "2026-11-21T12:56Z"
-    ],
     [
      25.6654,
      59.8348,
@@ -2758,6 +2971,11 @@
      25.8118,
      59.8392,
      "2026-11-27T14:14Z"
+    ],
+    [
+     25.8163,
+     59.8438,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2767,11 +2985,11 @@
    "nome": "NOMAD",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "OM",
-   "lat": 60.0017,
-   "lon": 28.4765,
+   "lat": 60.0023,
+   "lon": 28.4807,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 144.5,
-   "ora_utc": "2026-11-27T14:13Z",
+   "rotta_gradi": 46.5,
+   "ora_utc": "2026-11-28T13:26Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, USA, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -2808,46 +3026,11 @@
      28.4765,
      60.0017,
      "2026-11-27T14:13Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "273313020",
-   "imo": "9025778",
-   "nome": "NORD",
-   "tipo": "altro (AIS 52)",
-   "bandiera": "RU",
-   "lat": 60.0126,
-   "lon": 27.8651,
-   "velocita_nodi": 102.3,
-   "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:14Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "sì: USA",
-   "fonte": "Digitraffic (Fintraffic)",
-   "flotta_ombra_probabile": true,
-   "destinazione": "MOCSHNYIXX >",
-   "pescaggio_m": 2.1,
-   "scia": [
-    [
-     27.8542,
-     60.0165,
-     "2026-11-24T15:15Z"
     ],
     [
-     27.8541,
-     60.0165,
-     "2026-11-25T14:49Z"
-    ],
-    [
-     27.854,
-     60.0166,
-     "2026-11-26T14:19Z"
-    ],
-    [
-     27.8651,
-     60.0126,
-     "2026-11-27T14:14Z"
+     28.4807,
+     60.0023,
+     "2026-11-28T13:26Z"
     ]
    ]
   },
@@ -2857,22 +3040,17 @@
    "nome": "NOUNOU",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "MT",
-   "lat": 59.8733,
-   "lon": 26.0533,
+   "lat": 59.8768,
+   "lon": 26.0599,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 300.6,
-   "ora_utc": "2026-11-27T14:14Z",
+   "rotta_gradi": 7.3,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "EETLL FOR ORDERS",
    "pescaggio_m": 8.2,
    "scia": [
-    [
-     26.059,
-     59.8826,
-     "2026-11-21T12:55Z"
-    ],
     [
      26.0554,
      59.8777,
@@ -2902,6 +3080,11 @@
      26.0533,
      59.8733,
      "2026-11-27T14:14Z"
+    ],
+    [
+     26.0599,
+     59.8768,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -2911,22 +3094,17 @@
    "nome": "NYSEA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "MH",
-   "lat": 59.9377,
-   "lon": 28.7021,
-   "velocita_nodi": 0.5,
-   "rotta_gradi": 360.0,
-   "ora_utc": "2026-11-27T14:11Z",
+   "lat": 59.9117,
+   "lon": 28.6616,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 295.5,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "RUULU",
    "pescaggio_m": 8.0,
    "scia": [
-    [
-     28.4003,
-     59.8709,
-     "2026-11-21T12:55Z"
-    ],
     [
      28.3959,
      59.8317,
@@ -2956,6 +3134,11 @@
      28.7021,
      59.9377,
      "2026-11-27T14:11Z"
+    ],
+    [
+     28.6616,
+     59.9117,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
@@ -2965,75 +3148,17 @@
    "nome": "OCEAN THALIA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PA",
-   "lat": 59.8952,
-   "lon": 28.638,
+   "lat": 59.8955,
+   "lon": 28.6426,
    "velocita_nodi": 0.3,
-   "rotta_gradi": 279.9,
-   "ora_utc": "2026-11-27T14:12Z",
+   "rotta_gradi": 193.2,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "RU ULU",
    "pescaggio_m": 7.2,
    "scia": [
-    [
-     28.0434,
-     59.3751,
-     "2026-11-21T05:05Z"
-    ],
-    [
-     28.6376,
-     59.9054,
-     "2026-11-22T12:48Z"
-    ],
-    [
-     28.6381,
-     59.9025,
-     "2026-11-23T15:12Z"
-    ],
-    [
-     28.6359,
-     59.896,
-     "2026-11-24T15:14Z"
-    ],
-    [
-     28.6404,
-     59.8953,
-     "2026-11-25T14:50Z"
-    ],
-    [
-     28.6404,
-     59.895,
-     "2026-11-26T14:15Z"
-    ],
-    [
-     28.638,
-     59.8952,
-     "2026-11-27T14:12Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "352003756",
-   "imo": "9278052",
-   "nome": "OCEAN THALIA",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "PA",
-   "lat": 59.8947,
-   "lon": 28.6398,
-   "velocita_nodi": 1.1,
-   "rotta_gradi": 279.9,
-   "ora_utc": "2026-11-27T14:24Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "RU ULU",
-   "scia": [
-    [
-     28.0434,
-     59.3751,
-     "2026-11-21T05:05Z"
-    ],
     [
      28.6376,
      59.9054,
@@ -3063,6 +3188,36 @@
      28.6398,
      59.8947,
      "2026-11-27T14:24Z"
+    ],
+    [
+     28.6426,
+     59.8955,
+     "2026-11-28T13:27Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273426280",
+   "imo": "9151890",
+   "nome": "ODIN",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 60.0048,
+   "lon": 28.9972,
+   "velocita_nodi": 10.7,
+   "rotta_gradi": 225.0,
+   "ora_utc": "2026-11-28T13:29Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Regno Unito, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "RU ULU",
+   "pescaggio_m": 6.1,
+   "scia": [
+    [
+     28.9972,
+     60.0048,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3072,21 +3227,76 @@
    "nome": "OLGA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.7913,
-   "lon": 25.0872,
-   "velocita_nodi": 9.6,
-   "rotta_gradi": 80.1,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.0472,
+   "lon": 28.7155,
+   "velocita_nodi": 8.8,
+   "rotta_gradi": 273.4,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "RU SPB",
+   "destinazione": "RU ULU",
    "pescaggio_m": 3.6,
    "scia": [
     [
      25.0872,
      59.7913,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.7155,
+     60.0472,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "636022387",
+   "imo": "9327097",
+   "nome": "OLYMPIC SPIRIT",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "LR",
+   "lat": 59.8832,
+   "lon": 30.1649,
+   "velocita_nodi": 0.3,
+   "rotta_gradi": 360.0,
+   "ora_utc": "2026-11-28T06:21Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "no",
+   "fonte": "Digitraffic (Fintraffic)",
+   "destinazione": "RU LED/ ST. PETERSBU",
+   "pescaggio_m": 6.4,
+   "scia": [
+    [
+     30.1649,
+     59.8832,
+     "2026-11-28T06:21Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273353580",
+   "imo": "9537109",
+   "nome": "ORENBURG",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 59.6942,
+   "lon": 28.3591,
+   "velocita_nodi": 0.3,
+   "rotta_gradi": 360.0,
+   "ora_utc": "2026-11-27T16:44Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Regno Unito, USA, Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "RUULU",
+   "pescaggio_m": 5.6,
+   "avviso_ais": "nessuna posizione da 21 ore",
+   "scia": [
+    [
+     28.3591,
+     59.6942,
+     "2026-11-27T16:44Z"
     ]
    ]
   },
@@ -3096,11 +3306,11 @@
    "nome": "OSANA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SL",
-   "lat": 60.0223,
-   "lon": 28.4909,
+   "lat": 60.0225,
+   "lon": 28.4926,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 164.1,
-   "ora_utc": "2026-11-27T14:13Z",
+   "rotta_gradi": 214.6,
+   "ora_utc": "2026-11-28T13:15Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3108,11 +3318,6 @@
    "destinazione": "UST-LUGA",
    "pescaggio_m": 14.6,
    "scia": [
-    [
-     28.7084,
-     59.9178,
-     "2026-11-21T12:57Z"
-    ],
     [
      28.4421,
      60.0968,
@@ -3142,60 +3347,35 @@
      28.4909,
      60.0223,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.4926,
+     60.0225,
+     "2026-11-28T13:15Z"
     ]
    ]
   },
   {
-   "mmsi": "314175000",
-   "imo": "9253820",
-   "nome": "PACIFIC MOON",
+   "mmsi": "314001078",
+   "imo": "9289518",
+   "nome": "PASIPHAE",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "BB",
-   "lat": 59.7522,
-   "lon": 28.3976,
-   "velocita_nodi": 6.7,
-   "rotta_gradi": 173.5,
-   "ora_utc": "2026-11-27T10:30Z",
+   "lat": 59.9384,
+   "lon": 26.2765,
+   "velocita_nodi": 13.6,
+   "rotta_gradi": 74.2,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "RUULU",
-   "pescaggio_m": 7.4,
+   "destinazione": "BALTIC SEA FOR ORDER",
+   "pescaggio_m": 8.0,
    "scia": [
     [
-     26.0236,
-     59.8489,
-     "2026-11-21T12:56Z"
-    ],
-    [
-     26.0215,
-     59.8448,
-     "2026-11-22T12:53Z"
-    ],
-    [
-     28.4667,
-     59.9619,
-     "2026-11-23T15:20Z"
-    ],
-    [
-     28.5077,
-     59.9639,
-     "2026-11-24T15:17Z"
-    ],
-    [
-     28.4253,
-     59.8491,
-     "2026-11-25T14:49Z"
-    ],
-    [
-     28.4247,
-     59.8486,
-     "2026-11-26T14:19Z"
-    ],
-    [
-     28.3976,
-     59.7522,
-     "2026-11-27T10:30Z"
+     26.2765,
+     59.9384,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3205,11 +3385,11 @@
    "nome": "PREMIER",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.9102,
-   "lon": 28.6622,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 67.1,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 59.7717,
+   "lon": 28.4186,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 178.4,
+   "ora_utc": "2026-11-28T13:20Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, USA, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3217,11 +3397,6 @@
    "destinazione": "FOR ORDER",
    "pescaggio_m": 13.5,
    "scia": [
-    [
-     28.6652,
-     59.9165,
-     "2026-11-21T12:51Z"
-    ],
     [
      28.6606,
      59.9145,
@@ -3251,6 +3426,11 @@
      28.6622,
      59.9102,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.4186,
+     59.7717,
+     "2026-11-28T13:20Z"
     ]
    ]
   },
@@ -3260,11 +3440,11 @@
    "nome": "QUOTA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "BS",
-   "lat": 59.843,
-   "lon": 28.416,
-   "velocita_nodi": 0.2,
-   "rotta_gradi": 38.2,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 59.8457,
+   "lon": 28.4223,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 127.4,
+   "ora_utc": "2026-11-28T09:30Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3290,6 +3470,11 @@
      28.416,
      59.843,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.4223,
+     59.8457,
+     "2026-11-28T09:30Z"
     ]
    ]
   },
@@ -3299,11 +3484,11 @@
    "nome": "RHEIN",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "CM",
-   "lat": 60.324,
-   "lon": 28.6993,
+   "lat": 60.3353,
+   "lon": 28.6991,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 115.2,
-   "ora_utc": "2026-11-27T14:12Z",
+   "rotta_gradi": 360.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3340,6 +3525,11 @@
      28.6993,
      60.324,
      "2026-11-27T14:12Z"
+    ],
+    [
+     28.6991,
+     60.3353,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3349,11 +3539,11 @@
    "nome": "ROSSA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "BS",
-   "lat": 59.8567,
-   "lon": 28.409,
-   "velocita_nodi": 0.3,
-   "rotta_gradi": 254.6,
-   "ora_utc": "2026-11-27T13:11Z",
+   "lat": 59.8574,
+   "lon": 28.4147,
+   "velocita_nodi": 0.1,
+   "rotta_gradi": 47.7,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3389,6 +3579,35 @@
      28.409,
      59.8567,
      "2026-11-27T13:11Z"
+    ],
+    [
+     28.4147,
+     59.8574,
+     "2026-11-28T13:27Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "230706000",
+   "imo": "9739836",
+   "nome": "SAANA",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "FI",
+   "lat": 59.7834,
+   "lon": 24.8768,
+   "velocita_nodi": 11.9,
+   "rotta_gradi": 76.4,
+   "ora_utc": "2026-11-28T13:29Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "no",
+   "fonte": "Digitraffic (Fintraffic)",
+   "destinazione": "SESOE>FISKV",
+   "pescaggio_m": 6.1,
+   "scia": [
+    [
+     24.8768,
+     59.7834,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3398,11 +3617,11 @@
    "nome": "SAGA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.9198,
-   "lon": 28.6588,
-   "velocita_nodi": 0.2,
-   "rotta_gradi": 172.9,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.9205,
+   "lon": 28.6622,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 210.2,
+   "ora_utc": "2026-11-28T13:30Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, USA, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3410,11 +3629,6 @@
    "destinazione": "RUMMK>>RUULU",
    "pescaggio_m": 7.8,
    "scia": [
-    [
-     28.6601,
-     59.9245,
-     "2026-11-21T12:56Z"
-    ],
     [
      28.6567,
      59.9227,
@@ -3444,6 +3658,11 @@
      28.6588,
      59.9198,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.6622,
+     59.9205,
+     "2026-11-28T13:30Z"
     ]
    ]
   },
@@ -3454,10 +3673,10 @@
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SL",
    "lat": 60.3364,
-   "lon": 28.6993,
+   "lon": 28.6994,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 345.0,
-   "ora_utc": "2026-11-27T14:14Z",
+   "rotta_gradi": 316.0,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3489,6 +3708,11 @@
      28.6993,
      60.3364,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.6994,
+     60.3364,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -3498,11 +3722,11 @@
    "nome": "SGV-FLOT",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.0327,
-   "lon": 28.8328,
-   "velocita_nodi": 6.9,
-   "rotta_gradi": 93.3,
-   "ora_utc": "2026-11-27T13:59Z",
+   "lat": 60.011,
+   "lon": 29.3302,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 354.1,
+   "ora_utc": "2026-11-28T03:54Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3518,6 +3742,11 @@
      28.8328,
      60.0327,
      "2026-11-27T13:59Z"
+    ],
+    [
+     29.3302,
+     60.011,
+     "2026-11-28T03:54Z"
     ]
    ]
   },
@@ -3527,16 +3756,16 @@
    "nome": "SINO PROSPERITY",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PA",
-   "lat": 59.8484,
-   "lon": 26.0273,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 50.8,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 60.1455,
+   "lon": 28.606,
+   "velocita_nodi": 12.3,
+   "rotta_gradi": 60.9,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "TALLINN OPL",
-   "pescaggio_m": 7.0,
+   "destinazione": "PRIMOSK",
+   "pescaggio_m": 6.8,
    "scia": [
     [
      26.0275,
@@ -3557,6 +3786,11 @@
      26.0273,
      59.8484,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.606,
+     60.1455,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3566,23 +3800,18 @@
    "nome": "SKYF",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.9045,
-   "lon": 28.6429,
+   "lat": 60.3317,
+   "lon": 28.711,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 201.6,
-   "ora_utc": "2026-11-27T12:25Z",
+   "rotta_gradi": 20.5,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
    "flotta_ombra_probabile": true,
-   "destinazione": "UST-LUGA",
-   "pescaggio_m": 9.0,
+   "destinazione": "PRIMORSK",
+   "pescaggio_m": 8.6,
    "scia": [
-    [
-     28.6489,
-     59.9184,
-     "2026-11-21T12:42Z"
-    ],
     [
      28.6438,
      59.9163,
@@ -3612,6 +3841,11 @@
      28.6429,
      59.9045,
      "2026-11-27T12:25Z"
+    ],
+    [
+     28.711,
+     60.3317,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -3621,11 +3855,11 @@
    "nome": "SMP NOVODVINSK",
    "tipo": "cargo (AIS 70)",
    "bandiera": "RU",
-   "lat": 60.5689,
-   "lon": 28.3676,
+   "lat": 60.5701,
+   "lon": 28.3691,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 96.0,
-   "ora_utc": "2026-11-27T14:12Z",
+   "rotta_gradi": 313.4,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: USA",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3642,61 +3876,11 @@
      28.3676,
      60.5689,
      "2026-11-27T14:12Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "273277180",
-   "imo": "9386536",
-   "nome": "SOGLASIYE",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "RU",
-   "lat": 59.8274,
-   "lon": 28.4117,
-   "velocita_nodi": 0.7,
-   "rotta_gradi": 319.4,
-   "ora_utc": "2026-11-27T14:13Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "sì: Regno Unito, Unione europea",
-   "fonte": "Digitraffic (Fintraffic)",
-   "flotta_ombra_probabile": true,
-   "destinazione": "RU ULU",
-   "pescaggio_m": 14.7,
-   "scia": [
-    [
-     28.4221,
-     59.82,
-     "2026-11-21T12:57Z"
     ],
     [
-     28.6014,
-     59.9139,
-     "2026-11-22T12:54Z"
-    ],
-    [
-     28.4123,
-     59.8271,
-     "2026-11-23T14:38Z"
-    ],
-    [
-     28.4111,
-     59.8274,
-     "2026-11-24T15:11Z"
-    ],
-    [
-     28.4151,
-     59.827,
-     "2026-11-25T14:51Z"
-    ],
-    [
-     28.4147,
-     59.8269,
-     "2026-11-26T14:19Z"
-    ],
-    [
-     28.4117,
-     59.8274,
-     "2026-11-27T14:13Z"
+     28.3691,
+     60.5701,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3706,11 +3890,11 @@
    "nome": "SOLAR KATHERINE",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PA",
-   "lat": 60.007,
-   "lon": 25.5028,
-   "velocita_nodi": 3.0,
-   "rotta_gradi": 24.8,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.0171,
+   "lon": 25.5158,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 174.2,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3718,66 +3902,14 @@
    "pescaggio_m": 7.5,
    "scia": [
     [
-     25.5028,
-     60.007,
-     "2026-11-27T14:14Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "351341000",
-   "imo": "9882396",
-   "nome": "SOLAR KATHERINE",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "PA",
-   "lat": 60.0107,
-   "lon": 25.506,
-   "velocita_nodi": 2.8,
-   "rotta_gradi": 22.3,
-   "ora_utc": "2026-11-27T14:19Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "FIPRV",
-   "scia": [
-    [
      25.506,
      60.0107,
      "2026-11-27T14:19Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "248897000",
-   "imo": "9444455",
-   "nome": "SONGA PEARL",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "MT",
-   "lat": 59.5719,
-   "lon": 22.9091,
-   "velocita_nodi": 11.8,
-   "rotta_gradi": 255.1,
-   "ora_utc": "2026-11-27T14:14Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "no",
-   "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "KIEL",
-   "pescaggio_m": 9.4,
-   "scia": [
-    [
-     25.2377,
-     59.8204,
-     "2026-11-25T15:00Z"
     ],
     [
-     25.5514,
-     60.3046,
-     "2026-11-26T14:19Z"
-    ],
-    [
-     22.9091,
-     59.5719,
-     "2026-11-27T14:14Z"
+     25.5158,
+     60.0171,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3787,11 +3919,11 @@
    "nome": "STANISLAV GOVORUKHIN",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.0173,
-   "lon": 29.378,
-   "velocita_nodi": 0.7,
-   "rotta_gradi": 351.5,
-   "ora_utc": "2026-11-27T12:17Z",
+   "lat": 60.0179,
+   "lon": 29.3808,
+   "velocita_nodi": 0.2,
+   "rotta_gradi": 182.6,
+   "ora_utc": "2026-11-28T13:04Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3823,6 +3955,11 @@
      29.378,
      60.0173,
      "2026-11-27T12:17Z"
+    ],
+    [
+     29.3808,
+     60.0179,
+     "2026-11-28T13:04Z"
     ]
    ]
   },
@@ -3832,11 +3969,11 @@
    "nome": "STAR ENERGY",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PA",
-   "lat": 60.035,
-   "lon": 27.0475,
+   "lat": 59.8678,
+   "lon": 28.4076,
    "velocita_nodi": 0.0,
-   "rotta_gradi": 335.1,
-   "ora_utc": "2026-11-27T14:12Z",
+   "rotta_gradi": 200.8,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3852,6 +3989,11 @@
      27.0475,
      60.035,
      "2026-11-27T14:12Z"
+    ],
+    [
+     28.4076,
+     59.8678,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3861,21 +4003,26 @@
    "nome": "STEN NEPTUN",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "PT",
-   "lat": 59.732,
-   "lon": 24.5055,
-   "velocita_nodi": 11.0,
-   "rotta_gradi": 72.1,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.3071,
+   "lon": 25.5535,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 307.6,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "FISKV",
-   "pescaggio_m": 6.5,
+   "pescaggio_m": 8.0,
    "scia": [
     [
      24.5055,
      59.732,
      "2026-11-27T14:14Z"
+    ],
+    [
+     25.5535,
+     60.3071,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -3885,11 +4032,11 @@
    "nome": "STILGAR",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "SL",
-   "lat": 59.921,
-   "lon": 28.6079,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 6.0,
-   "ora_utc": "2026-11-27T14:13Z",
+   "lat": 59.9222,
+   "lon": 28.6097,
+   "velocita_nodi": 0.1,
+   "rotta_gradi": 9.6,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3897,11 +4044,6 @@
    "destinazione": "RUULU",
    "pescaggio_m": 14.1,
    "scia": [
-    [
-     25.2122,
-     59.8126,
-     "2026-11-21T12:57Z"
-    ],
     [
      26.0477,
      59.8541,
@@ -3931,6 +4073,11 @@
      28.6079,
      59.921,
      "2026-11-27T14:13Z"
+    ],
+    [
+     28.6097,
+     59.9222,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -3940,11 +4087,11 @@
    "nome": "TAMARA",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 59.9179,
-   "lon": 26.0899,
-   "velocita_nodi": 9.0,
-   "rotta_gradi": 76.4,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.5922,
+   "lon": 28.5471,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 360.0,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
@@ -3955,40 +4102,35 @@
      26.0899,
      59.9179,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.5471,
+     60.5922,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
   {
-   "mmsi": "219034373",
-   "imo": "9988994",
-   "nome": "TERN LAND",
+   "mmsi": "219029722",
+   "imo": "9909649",
+   "nome": "TERN ISLAND",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "DK",
-   "lat": 59.6691,
-   "lon": 23.5824,
-   "velocita_nodi": 12.0,
-   "rotta_gradi": 254.8,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.5175,
+   "lon": 27.1586,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 310.8,
+   "ora_utc": "2026-11-28T13:27Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "SE STO",
-   "pescaggio_m": 8.9,
+   "destinazione": "FIHMN",
+   "pescaggio_m": 9.0,
    "scia": [
     [
-     24.1937,
-     59.6975,
-     "2026-11-25T14:51Z"
-    ],
-    [
-     25.553,
-     60.3096,
-     "2026-11-26T14:18Z"
-    ],
-    [
-     23.5824,
-     59.6691,
-     "2026-11-27T14:14Z"
+     27.1586,
+     60.5175,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
@@ -3998,11 +4140,11 @@
    "nome": "TIKSY",
    "tipo": "cargo (AIS 70)",
    "bandiera": "RU",
-   "lat": 59.4172,
-   "lon": 22.6328,
-   "velocita_nodi": 10.4,
-   "rotta_gradi": 53.6,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.0161,
+   "lon": 29.3006,
+   "velocita_nodi": 1.9,
+   "rotta_gradi": 99.2,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: USA",
    "fonte": "Digitraffic (Fintraffic)",
@@ -4014,6 +4156,36 @@
      22.6328,
      59.4172,
      "2026-11-27T14:14Z"
+    ],
+    [
+     29.3006,
+     60.0161,
+     "2026-11-28T13:29Z"
+    ]
+   ]
+  },
+  {
+   "mmsi": "273331620",
+   "imo": "8724779",
+   "nome": "VANINO",
+   "tipo": "petroliera/gasiera (AIS 80)",
+   "bandiera": "RU",
+   "lat": 59.7719,
+   "lon": 28.4436,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 134.9,
+   "ora_utc": "2026-11-28T13:27Z",
+   "area": "Golfo di Finlandia",
+   "sanzionata": "sì: Unione europea",
+   "fonte": "Digitraffic (Fintraffic)",
+   "flotta_ombra_probabile": true,
+   "destinazione": "UST-LUGA",
+   "pescaggio_m": 3.9,
+   "scia": [
+    [
+     28.4436,
+     59.7719,
+     "2026-11-28T13:27Z"
     ]
    ]
   },
@@ -4023,22 +4195,17 @@
    "nome": "VASILII NIKITIN",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.1135,
-   "lon": 29.1047,
-   "velocita_nodi": 4.9,
-   "rotta_gradi": 78.4,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.1134,
+   "lon": 29.1395,
+   "velocita_nodi": 8.6,
+   "rotta_gradi": 82.9,
+   "ora_utc": "2026-11-28T13:28Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "",
    "pescaggio_m": 7.0,
    "scia": [
-    [
-     29.2157,
-     60.1301,
-     "2026-11-21T11:37Z"
-    ],
     [
      29.2124,
      60.1277,
@@ -4068,6 +4235,11 @@
      29.1047,
      60.1135,
      "2026-11-27T14:14Z"
+    ],
+    [
+     29.1395,
+     60.1134,
+     "2026-11-28T13:28Z"
     ]
    ]
   },
@@ -4077,11 +4249,11 @@
    "nome": "VASILY LANOVOY",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.1045,
-   "lon": 29.3793,
-   "velocita_nodi": 0.4,
-   "rotta_gradi": 166.2,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.1051,
+   "lon": 29.3809,
+   "velocita_nodi": 0.1,
+   "rotta_gradi": 360.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, USA, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -4089,11 +4261,6 @@
    "destinazione": "RU LED FOR ORDER",
    "pescaggio_m": 8.6,
    "scia": [
-    [
-     29.3743,
-     60.1074,
-     "2026-11-20T19:17Z"
-    ],
     [
      29.3747,
      60.1072,
@@ -4123,6 +4290,11 @@
      29.3793,
      60.1045,
      "2026-11-27T14:14Z"
+    ],
+    [
+     29.3809,
+     60.1051,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -4132,11 +4304,11 @@
    "nome": "VOZROZHDENIYE",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "RU",
-   "lat": 60.1187,
-   "lon": 28.2483,
-   "velocita_nodi": 12.6,
-   "rotta_gradi": 109.0,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 60.1062,
+   "lon": 29.3354,
+   "velocita_nodi": 0.0,
+   "rotta_gradi": 46.0,
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "sì: Regno Unito, Unione europea",
    "fonte": "Digitraffic (Fintraffic)",
@@ -4168,6 +4340,11 @@
      28.2483,
      60.1187,
      "2026-11-27T14:14Z"
+    ],
+    [
+     29.3354,
+     60.1062,
+     "2026-11-28T13:29Z"
     ]
    ]
   },
@@ -4177,16 +4354,16 @@
    "nome": "WARRIOR SPIRIT",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "BB",
-   "lat": 59.8289,
-   "lon": 28.4283,
-   "velocita_nodi": 12.4,
-   "rotta_gradi": 200.9,
-   "ora_utc": "2026-11-27T08:33Z",
+   "lat": 59.9612,
+   "lon": 28.5438,
+   "velocita_nodi": 3.0,
+   "rotta_gradi": 346.3,
+   "ora_utc": "2026-11-28T13:13Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
-   "destinazione": "UST LUGA",
-   "pescaggio_m": 10.0,
+   "destinazione": "PORT SAID",
+   "pescaggio_m": 15.0,
    "scia": [
     [
      28.6074,
@@ -4212,46 +4389,11 @@
      28.4283,
      59.8289,
      "2026-11-27T08:33Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "631010085",
-   "imo": "9304356",
-   "nome": "YODAN",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "GQ",
-   "lat": 60.0879,
-   "lon": 29.3894,
-   "velocita_nodi": 0.2,
-   "rotta_gradi": 172.1,
-   "ora_utc": "2026-11-27T14:10Z",
-   "area": "Golfo di Finlandia",
-   "sanzionata": "sì: Regno Unito, USA, Unione europea",
-   "fonte": "Digitraffic (Fintraffic)",
-   "flotta_ombra_probabile": true,
-   "destinazione": "GOF FOR ORDERS",
-   "pescaggio_m": 9.7,
-   "scia": [
-    [
-     28.5825,
-     59.9963,
-     "2026-11-24T15:17Z"
     ],
     [
-     28.4721,
-     59.8743,
-     "2026-11-24T17:37Z"
-    ],
-    [
-     29.3871,
-     60.0875,
-     "2026-11-26T13:26Z"
-    ],
-    [
-     29.3894,
-     60.0879,
-     "2026-11-27T14:10Z"
+     28.5438,
+     59.9612,
+     "2026-11-28T13:13Z"
     ]
    ]
   },
@@ -4261,22 +4403,17 @@
    "nome": "YORIK",
    "tipo": "petroliera/gasiera (AIS 80)",
    "bandiera": "GM",
-   "lat": 59.9115,
-   "lon": 28.5985,
-   "velocita_nodi": 0.0,
-   "rotta_gradi": 340.8,
-   "ora_utc": "2026-11-27T14:14Z",
+   "lat": 59.8299,
+   "lon": 28.4285,
+   "velocita_nodi": 11.8,
+   "rotta_gradi": 190.7,
+   "ora_utc": "2026-11-27T17:10Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "RU ULU",
    "pescaggio_m": 7.0,
    "scia": [
-    [
-     28.4714,
-     60.0263,
-     "2026-11-21T12:57Z"
-    ],
     [
      28.4697,
      60.0254,
@@ -4306,6 +4443,11 @@
      28.5985,
      59.9115,
      "2026-11-27T14:14Z"
+    ],
+    [
+     28.4285,
+     59.8299,
+     "2026-11-27T17:10Z"
     ]
    ]
   },
@@ -4319,18 +4461,13 @@
    "lon": 24.65,
    "velocita_nodi": 0.0,
    "rotta_gradi": 24.5,
-   "ora_utc": "2026-11-27T14:11Z",
+   "ora_utc": "2026-11-28T13:29Z",
    "area": "Golfo di Finlandia",
    "sanzionata": "no",
    "fonte": "Digitraffic (Fintraffic)",
    "destinazione": "TALLINN",
    "pescaggio_m": 5.0,
    "scia": [
-    [
-     24.65,
-     59.4625,
-     "2026-11-21T12:55Z"
-    ],
     [
      24.6501,
      59.4625,
@@ -4360,912 +4497,11 @@
      24.65,
      59.4625,
      "2026-11-27T14:11Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "219002067",
-   "imo": "",
-   "nome": "ALSIN",
-   "tipo": "militare",
-   "bandiera": "DK",
-   "lat": 55.3314,
-   "lon": 11.1261,
-   "velocita_nodi": 0,
-   "rotta_gradi": 285,
-   "ora_utc": "2026-11-27T14:21Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "KORSOR",
-   "scia": [
-    [
-     11.1261,
-     55.3314,
-     "2026-11-27T14:21Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "246776000",
-   "imo": "9350460",
-   "nome": "AMADEUS TITANIUM",
-   "tipo": "petroliera/gasiera (AIS 83)",
-   "bandiera": "NL",
-   "lat": 54.4995,
-   "lon": 10.3445,
-   "velocita_nodi": 7.2,
-   "rotta_gradi": 70.2,
-   "ora_utc": "2026-11-27T14:18Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "DKCPH",
-   "scia": [
-    [
-     10.3445,
-     54.4995,
-     "2026-11-27T14:18Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "219355000",
-   "imo": "9318230",
-   "nome": "AMAK SWAN",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "DK",
-   "lat": 57.5944,
-   "lon": 11.6898,
-   "velocita_nodi": 0,
-   "rotta_gradi": 97,
-   "ora_utc": "2026-11-27T14:25Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SEGOT",
-   "scia": [
-    [
-     11.6815,
-     57.6733,
-     "2026-11-24T15:25Z"
     ],
     [
-     11.871,
-     57.6874,
-     "2026-11-25T14:58Z"
-    ],
-    [
-     11.0161,
-     57.6221,
-     "2026-11-26T14:28Z"
-    ],
-    [
-     11.6898,
-     57.5944,
-     "2026-11-27T14:25Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "265071000",
-   "imo": "9904041",
-   "nome": "ASTELLA",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "SE",
-   "lat": 56.0261,
-   "lon": 12.6976,
-   "velocita_nodi": 0,
-   "rotta_gradi": 262.3,
-   "ora_utc": "2026-11-27T14:25Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SEHEL",
-   "scia": [
-    [
-     12.6976,
-     56.0261,
-     "2026-11-27T14:25Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "266466000",
-   "imo": "9488839",
-   "nome": "ASTREA",
-   "tipo": "petroliera/gasiera (AIS 81)",
-   "bandiera": "SE",
-   "lat": 55.6705,
-   "lon": 12.6833,
-   "velocita_nodi": 5.6,
-   "rotta_gradi": 195,
-   "ora_utc": "2026-11-27T14:25Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "DKCPH",
-   "scia": [
-    [
-     11.0932,
-     55.6662,
-     "2026-11-26T14:29Z"
-    ],
-    [
-     12.6833,
-     55.6705,
-     "2026-11-27T14:25Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "236111974",
-   "imo": "9341316",
-   "nome": "ATLANTIC WIND",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "GI",
-   "lat": 56.5971,
-   "lon": 12.7096,
-   "velocita_nodi": 11.7,
-   "rotta_gradi": 242.9,
-   "ora_utc": "2026-11-27T14:20Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "DE HAM",
-   "scia": [
-    [
-     12.7096,
-     56.5971,
-     "2026-11-27T14:20Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "249960000",
-   "imo": "9508110",
-   "nome": "ATLANTIS ALHAMBRA",
-   "tipo": "petroliera/gasiera (AIS 88)",
-   "bandiera": "MT",
-   "lat": 57.6262,
-   "lon": 11.6853,
-   "velocita_nodi": 12,
-   "rotta_gradi": 27.7,
-   "ora_utc": "2026-11-27T14:21Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SE GOT",
-   "scia": [
-    [
-     11.6853,
-     57.6262,
-     "2026-11-27T14:21Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "667001451",
-   "imo": "9308821",
-   "nome": "BERRA",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "SL",
-   "lat": 56.1389,
-   "lon": 12.4618,
-   "velocita_nodi": 9.7,
-   "rotta_gradi": 127.9,
-   "ora_utc": "2026-11-27T14:19Z",
-   "area": "Stretti danesi",
-   "sanzionata": "sì: Regno Unito, Unione europea",
-   "fonte": "aisstream.io",
-   "flotta_ombra_probabile": true,
-   "destinazione": "GULF OF FINLAND",
-   "scia": [
-    [
-     12.4618,
-     56.1389,
-     "2026-11-27T14:19Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "257998000",
-   "imo": "9472529",
-   "nome": "BODIL KNUTSEN",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "NO",
-   "lat": 57.6819,
-   "lon": 11.788,
-   "velocita_nodi": 0,
-   "rotta_gradi": 266.3,
-   "ora_utc": "2026-11-27T14:25Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SEGOT",
-   "scia": [
-    [
-     11.788,
-     57.6819,
-     "2026-11-27T14:25Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "211876190",
-   "imo": "9280110",
-   "nome": "CAPELLA",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "DE",
-   "lat": 54.437,
-   "lon": 10.2206,
-   "velocita_nodi": 9.2,
-   "rotta_gradi": 204.2,
-   "ora_utc": "2026-11-27T14:24Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "NOK",
-   "scia": [
-    [
-     10.2206,
-     54.437,
-     "2026-11-27T14:24Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "220614000",
-   "imo": "9327487",
-   "nome": "COPENHAGEN",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "DK",
-   "lat": 57.6915,
-   "lon": 11.8746,
-   "velocita_nodi": 0,
-   "rotta_gradi": 89.5,
-   "ora_utc": "2026-11-27T14:23Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "DKSKA PEC 6",
-   "scia": [
-    [
-     11.8746,
-     57.6915,
-     "2026-11-27T14:23Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "244036000",
-   "imo": "9404625",
-   "nome": "CORAL LEAF",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "NL",
-   "lat": 57.586,
-   "lon": 11.6824,
-   "velocita_nodi": 0,
-   "rotta_gradi": 333.8,
-   "ora_utc": "2026-11-27T14:18Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SE GOT",
-   "scia": [
-    [
-     11.6824,
-     57.586,
-     "2026-11-27T14:18Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "219000417",
-   "imo": "",
-   "nome": "DNK NAVY MARIE MILJO",
-   "tipo": "militare",
-   "bandiera": "DK",
-   "lat": 55.3311,
-   "lon": 11.1279,
-   "velocita_nodi": 0,
-   "rotta_gradi": 59.6,
-   "ora_utc": "2026-11-27T14:20Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "",
-   "scia": [
-    [
-     11.1279,
-     55.3311,
-     "2026-11-27T14:20Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "538006497",
-   "imo": "9719525",
-   "nome": "DREAM VERMAX",
-   "tipo": "petroliera/gasiera (AIS 81)",
-   "bandiera": "MH",
-   "lat": 54.6255,
-   "lon": 11.116,
-   "velocita_nodi": 15.2,
-   "rotta_gradi": 302.5,
-   "ora_utc": "2026-11-27T14:25Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "PL GDN>NO KAR",
-   "scia": [
-    [
-     11.116,
-     54.6255,
-     "2026-11-27T14:25Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "636025354",
-   "imo": "9273351",
-   "nome": "ETERNAL",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "LR",
-   "lat": 57.6244,
-   "lon": 11.1719,
-   "velocita_nodi": 8.9,
-   "rotta_gradi": 116.3,
-   "ora_utc": "2026-11-27T14:18Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "KLAIPEDA,LITHUNIA",
-   "scia": [
-    [
-     11.1719,
-     57.6244,
-     "2026-11-27T14:18Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "352001365",
-   "imo": "9888144",
-   "nome": "EVA DIAMOND",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "PA",
-   "lat": 57.52,
-   "lon": 11.3347,
-   "velocita_nodi": 11.8,
-   "rotta_gradi": 138.4,
-   "ora_utc": "2026-11-27T14:17Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "KOTKA",
-   "scia": [
-    [
-     11.3347,
-     57.52,
-     "2026-11-27T14:17Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "265610040",
-   "imo": "9390458",
-   "nome": "FOX LUNA",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "SE",
-   "lat": 56.0605,
-   "lon": 12.6487,
-   "velocita_nodi": 12.9,
-   "rotta_gradi": 320.2,
-   "ora_utc": "2026-11-27T14:25Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SEGOT",
-   "scia": [
-    [
-     12.6487,
-     56.0605,
-     "2026-11-27T14:25Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "266203000",
-   "imo": "9333917",
-   "nome": "FOX SUNRISE",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "SE",
-   "lat": 57.6843,
-   "lon": 11.8467,
-   "velocita_nodi": 7.8,
-   "rotta_gradi": 256.7,
-   "ora_utc": "2026-11-27T14:19Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SEGOT",
-   "scia": [
-    [
-     11.8993,
-     57.6914,
-     "2026-11-26T14:22Z"
-    ],
-    [
-     11.8467,
-     57.6843,
-     "2026-11-27T14:19Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "265059000",
-   "imo": "9983956",
-   "nome": "FURE VYL",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "SE",
-   "lat": 57.575,
-   "lon": 11.6776,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 265.3,
-   "ora_utc": "2026-11-27T14:20Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SEGOT",
-   "scia": [
-    [
-     11.6776,
-     57.575,
-     "2026-11-27T14:20Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "211911000",
-   "imo": "",
-   "nome": "GERMAN WARSHIP F261",
-   "tipo": "militare",
-   "bandiera": "DE",
-   "lat": 57.7006,
-   "lon": 11.9305,
-   "velocita_nodi": 0,
-   "rotta_gradi": 0,
-   "ora_utc": "2026-11-27T14:23Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "0",
-   "scia": [
-    [
-     11.9305,
-     57.7006,
-     "2026-11-27T14:23Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "211912000",
-   "imo": "",
-   "nome": "GERMAN WARSHIP F262",
-   "tipo": "militare",
-   "bandiera": "DE",
-   "lat": 57.7005,
-   "lon": 11.9325,
-   "velocita_nodi": 0,
-   "rotta_gradi": 127.8,
-   "ora_utc": "2026-11-27T14:16Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "KORVETTE K130",
-   "scia": [
-    [
-     11.9325,
-     57.7005,
-     "2026-11-27T14:16Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "265582600",
-   "imo": "",
-   "nome": "HMS LINDESKAR",
-   "tipo": "militare",
-   "bandiera": "SE",
-   "lat": 57.7069,
-   "lon": 11.6618,
-   "velocita_nodi": 0,
-   "rotta_gradi": 319,
-   "ora_utc": "2026-11-27T14:20Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "",
-   "scia": [
-    [
-     11.8636,
-     57.6796,
-     "2026-11-24T15:23Z"
-    ],
-    [
-     11.8636,
-     57.6796,
-     "2026-11-25T15:01Z"
-    ],
-    [
-     11.8636,
-     57.6796,
-     "2026-11-26T14:31Z"
-    ],
-    [
-     11.6618,
-     57.7069,
-     "2026-11-27T14:20Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "212878000",
-   "imo": "9525572",
-   "nome": "KEY STREAM",
-   "tipo": "petroliera/gasiera (AIS 82)",
-   "bandiera": "CY",
-   "lat": 56.148,
-   "lon": 10.2242,
-   "velocita_nodi": 0,
-   "rotta_gradi": 123.7,
-   "ora_utc": "2026-11-27T14:20Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "NL RTM>DK AAR",
-   "scia": [
-    [
-     11.039,
-     55.0388,
-     "2026-11-26T14:28Z"
-    ],
-    [
-     10.2242,
-     56.148,
-     "2026-11-27T14:20Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "636021385",
-   "imo": "9935935",
-   "nome": "LARGO EMERALD",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "LR",
-   "lat": 57.0552,
-   "lon": 9.9577,
-   "velocita_nodi": 0.6,
-   "rotta_gradi": 68.6,
-   "ora_utc": "2026-11-27T14:18Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "DKAAL",
-   "scia": [
-    [
-     9.9577,
-     57.0552,
-     "2026-11-27T14:18Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "205769000",
-   "imo": "9474539",
-   "nome": "MARIANNE",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "BE",
-   "lat": 55.3434,
-   "lon": 12.6744,
-   "velocita_nodi": 13.3,
-   "rotta_gradi": 8.3,
-   "ora_utc": "2026-11-27T14:25Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "PLGDY>SESTE",
-   "scia": [
-    [
-     12.6744,
-     55.3434,
-     "2026-11-27T14:25Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "311002425",
-   "imo": "9306811",
-   "nome": "OCEAN SELENE",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "BS",
-   "lat": 54.9442,
-   "lon": 10.9227,
-   "velocita_nodi": 12,
-   "rotta_gradi": 220.9,
-   "ora_utc": "2026-11-27T14:24Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "EE TLL",
-   "scia": [
-    [
-     10.9227,
-     54.9442,
-     "2026-11-27T14:24Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "266472000",
-   "imo": "9310317",
-   "nome": "SAGAFJORD",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "SE",
-   "lat": 57.6828,
-   "lon": 11.6922,
-   "velocita_nodi": 0.1,
-   "rotta_gradi": 113.3,
-   "ora_utc": "2026-11-27T14:21Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "DKSKA",
-   "scia": [
-    [
-     11.7062,
-     57.5969,
-     "2026-11-25T15:01Z"
-    ],
-    [
-     11.8757,
-     57.6913,
-     "2026-11-26T14:32Z"
-    ],
-    [
-     11.6922,
-     57.6828,
-     "2026-11-27T14:21Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "266464000",
-   "imo": "9816529",
-   "nome": "SATURNUS",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "SE",
-   "lat": 55.6849,
-   "lon": 12.639,
-   "velocita_nodi": 0,
-   "rotta_gradi": 284.6,
-   "ora_utc": "2026-11-27T14:22Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "DKCPH  PEC-421",
-   "scia": [
-    [
-     12.639,
-     55.6849,
-     "2026-11-27T14:22Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "211129120",
-   "imo": "1044209",
-   "nome": "SEADEVIL",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "DE",
-   "lat": 57.5048,
-   "lon": 11.612,
-   "velocita_nodi": 12.7,
-   "rotta_gradi": 355.4,
-   "ora_utc": "2026-11-27T14:24Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SEGOT",
-   "scia": [
-    [
-     9.9582,
-     57.055,
-     "2026-11-26T14:22Z"
-    ],
-    [
-     11.612,
-     57.5048,
-     "2026-11-27T14:24Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "265550210",
-   "imo": "8327105",
-   "nome": "TANKSKAR",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "SE",
-   "lat": 57.6568,
-   "lon": 11.7552,
-   "velocita_nodi": 9,
-   "rotta_gradi": 73.1,
-   "ora_utc": "2026-11-27T14:21Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "GOTHENBURG",
-   "scia": [
-    [
-     11.7552,
-     57.6568,
-     "2026-11-27T14:21Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "219029880",
-   "imo": "9909651",
-   "nome": "TERN FORS",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "DK",
-   "lat": 57.6906,
-   "lon": 11.8734,
-   "velocita_nodi": 0,
-   "rotta_gradi": 8.7,
-   "ora_utc": "2026-11-27T14:18Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SEGOT --> FIVAA",
-   "scia": [
-    [
-     11.879,
-     57.6898,
-     "2026-11-24T15:25Z"
-    ],
-    [
-     11.692,
-     57.68,
-     "2026-11-25T14:59Z"
-    ],
-    [
-     11.6923,
-     57.6799,
-     "2026-11-26T14:32Z"
-    ],
-    [
-     11.8734,
-     57.6906,
-     "2026-11-27T14:18Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "219775000",
-   "imo": "9722390",
-   "nome": "TERNSUND",
-   "tipo": "petroliera/gasiera (AIS 89)",
-   "bandiera": "DK",
-   "lat": 55.1588,
-   "lon": 11.046,
-   "velocita_nodi": 10.8,
-   "rotta_gradi": 186.3,
-   "ora_utc": "2026-11-27T14:22Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "FI HMN",
-   "scia": [
-    [
-     11.046,
-     55.1588,
-     "2026-11-27T14:22Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "211212680",
-   "imo": "",
-   "nome": "TODENDORF",
-   "tipo": "militare",
-   "bandiera": "DE",
-   "lat": 54.3603,
-   "lon": 10.1471,
-   "velocita_nodi": 0,
-   "rotta_gradi": 289.7,
-   "ora_utc": "2026-11-27T14:23Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "KIEL",
-   "scia": [
-    [
-     10.1471,
-     54.3603,
-     "2026-11-27T14:23Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "248886000",
-   "imo": "9329306",
-   "nome": "TRANS FJELL",
-   "tipo": "petroliera/gasiera (AIS 82)",
-   "bandiera": "MT",
-   "lat": 56.0091,
-   "lon": 12.7097,
-   "velocita_nodi": 0,
-   "rotta_gradi": 48.9,
-   "ora_utc": "2026-11-27T14:18Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "DKHOR",
-   "scia": [
-    [
-     12.3444,
-     56.2125,
-     "2026-11-24T15:19Z"
-    ],
-    [
-     12.7278,
-     55.9792,
-     "2026-11-25T15:02Z"
-    ],
-    [
-     12.7259,
-     55.9786,
-     "2026-11-26T14:29Z"
-    ],
-    [
-     12.7097,
-     56.0091,
-     "2026-11-27T14:18Z"
-    ]
-   ]
-  },
-  {
-   "mmsi": "414476000",
-   "imo": "9843340",
-   "nome": "YUAN NAN HAI",
-   "tipo": "petroliera/gasiera (AIS 80)",
-   "bandiera": "CN",
-   "lat": 57.6379,
-   "lon": 10.6258,
-   "velocita_nodi": 0,
-   "rotta_gradi": 45.4,
-   "ora_utc": "2026-11-27T14:23Z",
-   "area": "Stretti danesi",
-   "sanzionata": "no",
-   "fonte": "aisstream.io",
-   "destinazione": "SKAW",
-   "scia": [
-    [
-     11.7881,
-     57.6819,
-     "2026-11-25T15:03Z"
-    ],
-    [
-     11.788,
-     57.682,
-     "2026-11-26T14:30Z"
-    ],
-    [
-     10.6258,
-     57.6379,
-     "2026-11-27T14:23Z"
+     24.65,
+     59.4625,
+     "2026-11-28T13:29Z"
     ]
    ]
   }
@@ -5975,6 +5211,7 @@
   }
  ],
  "errori": [
-  "DMA indice https://web.ais.dk/aisdata/ non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'web.ais.dk'. (_ssl.c:1011)>"
+  "DMA indice https://web.ais.dk/aisdata/ non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'web.ais.dk'. (_ssl.c:1011)>",
+  "aisstream.io errore: timed out during opening handshake"
  ]
 }
