@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T14:12Z",
- "date": "2026-11-29",
+ "updated": "2026-11-30T16:25Z",
+ "date": "2026-11-30",
  "overall": "red",
  "rule": "red: secret found, file unparsable/missing, or 3+ high problems; amber: any high or medium problem; green otherwise",
- "seconds": 55.3,
+ "seconds": 51.8,
  "summary": {
   "critical": 0,
   "high": 4,
-  "medium": 49,
-  "low": 3,
+  "medium": 65,
+  "low": 4,
   "info": 7
  },
  "checks": [
@@ -40,13 +40,13 @@
    "area": "schema",
    "name": "counts vs yesterday",
    "status": "red",
-   "detail": "compared with storico.json 2026-11-28: 1 drops > 20%"
+   "detail": "compared with storico.json 2026-11-29: 1 drops > 20%"
   },
   {
    "area": "errors",
    "name": "errori/errors arrays",
    "status": "amber",
-   "detail": "29 errors in 11 files"
+   "detail": "120 errors in 13 files"
   },
   {
    "area": "consistency",
@@ -82,13 +82,13 @@
    "area": "links",
    "name": "source links (rotating sample)",
    "status": "amber",
-   "detail": "162 of 15058 distinct links checked today: 22 blocked, 14 broken, 3 error, 123 ok; 13 confirmed broken, 1 failed once (rolling record)"
+   "detail": "164 of 14969 distinct links checked today: 3 blocked, 13 broken, 1 error, 147 ok; 13 confirmed broken, 0 failed once (rolling record)"
   },
   {
    "area": "smoke",
    "name": "browser smoke test",
    "status": "red",
-   "detail": "run 2026-11-29T14:12Z: 49 passed, 1 failed"
+   "detail": "run 2026-11-30T16:25Z: 49 passed, 1 failed"
   }
  ],
  "problems": [
@@ -96,14 +96,14 @@
    "severity": "high",
    "area": "freshness",
    "file": "docs/data/mercati.json",
-   "problem": "stale: updated 20 days ago (limit 8); newest data 2026-11-09 is 20 days old (limit 8) (cadence: manual market collections, about weekly)",
+   "problem": "stale: updated 21 days ago (limit 8); newest data 2026-11-09 is 21 days old (limit 8) (cadence: manual market collections, about weekly)",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
   },
   {
    "severity": "high",
    "area": "schema",
-   "file": "docs/data/notizie-testate.json",
-   "problem": "element count fell 1829 -> 1323 (-28%) vs storico.json 2026-11-28",
+   "file": "docs/data/navi.json",
+   "problem": "element count fell 132 -> 100 (-24%) vs storico.json 2026-11-29",
    "fix": "A collector probably broke silently (empty answer, changed format, missing key). Compare with yesterday's file in git and look at the step log."
   },
   {
@@ -117,14 +117,14 @@
    "severity": "high",
    "area": "validators",
    "file": "raccolta/simulatore/controlla.py",
-   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.89 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.08 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi",
+   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.88 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.09 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi",
    "fix": "Run the validator by hand, read its output and fix the curated input it names."
   },
   {
    "severity": "medium",
    "area": "consistency",
    "file": "gas-italia.json, report/hormuz-mar-rosso-2026-11.md",
-   "problem": "report figure: TransMed (Mazara) share of Italian gas entries, last 12 months (%): report/hormuz-mar-rosso-2026-11.md regex 'porta il ([0-9.,]+)% del gas importato' = 34; gas-italia.json quote_12_mesi[id=mazara].quota_ingressi_pct = 34.4. difference -0.4",
+   "problem": "report figure: TransMed (Mazara) share of Italian gas entries, last 12 months (%): report/hormuz-mar-rosso-2026-11.md regex 'porta il ([0-9.,]+)% del gas importato' = 34; gas-italia.json quote_12_mesi[id=mazara].quota_ingressi_pct = 34.5. difference -0.5",
    "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
   },
   {
@@ -194,7 +194,7 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/calendario.json",
-   "problem": "collector error: {\"fonte\": \"bls\", \"errore\": \"calendario ICS non raggiungibile (HTTP Error 403: Forbidden). Serve CONTATTO_EMAIL nello User-Agent? Uso le voci di riserva.\", \"quando\": \"2026-11-29T13:56Z\"}",
+   "problem": "collector error: {\"fonte\": \"bls\", \"errore\": \"calendario ICS non raggiungibile (HTTP Error 403: Forbidden). Serve CONTATTO_EMAIL nello User-Agent? Uso le voci di riserva.\", \"quando\": \"2026-11-30T16:05Z\"}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -235,8 +235,8 @@
   {
    "severity": "medium",
    "area": "errors",
-   "file": "docs/data/notizie-testate.json",
-   "problem": "collector error: france24_business (France 24): HTTPError: HTTP Error 403: Forbidden",
+   "file": "docs/data/navi.json",
+   "problem": "collector error: aisstream.io errore: timed out during opening handshake",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -300,6 +300,118 @@
    "area": "errors",
    "file": "docs/data/paesi.json",
    "problem": "collector error: IMF LP non scaricato: https://www.imf.org/external/datamapper/api/v1/LP: HTTP Error 403: Forbidden",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Rotterdam (port1114): Daily_Ports_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']}",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Rotterdam: nessun dato giornaliero, riuso il dato precedente (2026-11-20)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port57): Daily_Ports_Data: {'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port1424): Daily_Ports_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']}",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port178): Daily_Ports_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']}",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge): nessun dato giornaliero, riuso il dato precedente (2026-11-20)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Amburgo (port446): Daily_Ports_Data: {'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Amburgo: nessun dato giornaliero, riuso il dato precedente (2026-11-20)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "collector error: PortWatch Stretto di Hormuz (chokepoint6): Daily_Chokepoints_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (riuso il dato precedente)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "collector error: PortWatch Bab el-Mandeb (chokepoint4): Daily_Chokepoints_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (riuso il dato precedente)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "collector error: PortWatch Canale di Suez (chokepoint1): Daily_Chokepoints_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (riuso il dato precedente)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "collector error: PortWatch Canale di Panama (chokepoint2): Daily_Chokepoints_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (riuso il dato precedente)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "collector error: PortWatch Bosforo (chokepoint3): Daily_Chokepoints_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (riuso il dato precedente)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "collector error: PortWatch Stretto di Malacca (chokepoint5): Daily_Chokepoints_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (riuso il dato precedente)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "collector error: PortWatch Stretto di Gibilterra (chokepoint8): Daily_Chokepoints_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (riuso il dato precedente)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "collector error: PortWatch Capo di Buona Speranza (chokepoint7): Daily_Chokepoints_Data: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (riuso il dato precedente)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -460,15 +572,22 @@
    "severity": "medium",
    "area": "schema",
    "file": "docs/data/navi.json",
-   "problem": "source fields on 'elementi': link missing in 132/132, affidabilita missing in 132/132",
+   "problem": "source fields on 'elementi': link missing in 100/100, affidabilita missing in 100/100",
    "fix": "Add fonte/link/data_fonte/affidabilita to the points in the curated input of this collector (raccolta/AGENTI.md, Punti)."
   },
   {
    "severity": "low",
-   "area": "links",
-   "file": "docs/data/notizie.json",
-   "problem": "failed once (re-checked tomorrow): https://www.federalreserve.gov/feeds/press_all.xml (404)",
-   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "... and 61 more errors",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "low",
+   "area": "errors",
+   "file": "docs/data/portwatch.json",
+   "problem": "... and 14 more errors",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "low",
@@ -488,7 +607,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/aerei.json",
-   "problem": "9 warnings ('avvisi'), first: curati AE-C-20260929-15: last report 61 days old, the map will not draw it (limit 60 days)",
+   "problem": "9 warnings ('avvisi'), first: curati AE-C-20260929-15: last report 62 days old, the map will not draw it (limit 60 days)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -523,7 +642,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/stretti-dettaglio.json",
-   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (20 giorni): da ricontrollare a mano",
+   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (21 giorni): da ricontrollare a mano",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -540,10 +659,10 @@
    "cadence": "manual market collections, about weekly",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 20,
-   "data_age_days": 20,
+   "updated_age_days": 21,
+   "data_age_days": 21,
    "status": "stale",
-   "why": "updated 20 days ago (limit 8); newest data 2026-11-09 is 20 days old (limit 8)"
+   "why": "updated 21 days ago (limit 8); newest data 2026-11-09 is 21 days old (limit 8)"
   },
   {
    "file": "report.json",
@@ -562,7 +681,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 20,
+   "fails_in_a_row": 21,
    "first_failed": "2026-11-10T13:44Z",
    "confirmed": true
   },
@@ -573,7 +692,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 19,
+   "fails_in_a_row": 20,
    "first_failed": "2026-11-11T12:40Z",
    "confirmed": true
   },
@@ -584,7 +703,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 17,
+   "fails_in_a_row": 18,
    "first_failed": "2026-11-13T13:05Z",
    "confirmed": true
   },
@@ -595,7 +714,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 13,
+   "fails_in_a_row": 14,
    "first_failed": "2026-11-17T14:28Z",
    "confirmed": true
   },
@@ -607,7 +726,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 12,
+   "fails_in_a_row": 13,
    "first_failed": "2026-11-18T13:56Z",
    "confirmed": true
   },
@@ -618,7 +737,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 11,
+   "fails_in_a_row": 12,
    "first_failed": "2026-11-19T14:19Z",
    "confirmed": true
   },
@@ -629,7 +748,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 9,
+   "fails_in_a_row": 10,
    "first_failed": "2026-11-21T13:28Z",
    "confirmed": true
   },
@@ -640,7 +759,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 8,
+   "fails_in_a_row": 9,
    "first_failed": "2026-11-22T13:27Z",
    "confirmed": true
   },
@@ -651,7 +770,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-11-23T16:00Z",
    "confirmed": true
   },
@@ -662,7 +781,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 6,
+   "fails_in_a_row": 7,
    "first_failed": "2026-11-24T16:03Z",
    "confirmed": true
   },
@@ -673,7 +792,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 4,
+   "fails_in_a_row": 5,
    "first_failed": "2026-11-26T14:51Z",
    "confirmed": true
   },
@@ -684,7 +803,7 @@
    ],
    "code": 428,
    "detail": "",
-   "fails_in_a_row": 3,
+   "fails_in_a_row": 4,
    "first_failed": "2026-11-27T14:41Z",
    "confirmed": true
   },
@@ -696,20 +815,9 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 2,
+   "fails_in_a_row": 3,
    "first_failed": "2026-11-28T13:49Z",
    "confirmed": true
-  },
-  {
-   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "files": [
-    "notizie.json"
-   ],
-   "code": 404,
-   "detail": "",
-   "fails_in_a_row": 1,
-   "first_failed": "2026-11-29T14:12Z",
-   "confirmed": false
   }
  ],
  "mismatches": [
@@ -742,12 +850,12 @@
     {
      "file": "gas-italia.json",
      "path": "quote_12_mesi[id=mazara].quota_ingressi_pct",
-     "value": 34.4,
+     "value": 34.5,
      "date": null
     }
    ],
    "severity": "medium",
-   "note": "difference -0.4"
+   "note": "difference -0.5"
   },
   {
    "fact": "report figure: Dutch gas storage fill on 8 Nov 2026 (%), Northern Europe table",
@@ -798,28 +906,28 @@
    "validator": "simulatore",
    "script": "raccolta/simulatore/controlla.py",
    "exit": 1,
-   "seconds": 0.2,
-   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.89 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.08 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi"
+   "seconds": 0.1,
+   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.88 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.09 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi"
   },
   {
    "validator": "wind calendar --rigoroso (output redirected)",
    "script": "raccolta/eolico/calendario.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "Written /home/runner/work/monitor-geoeconomico/monitor-geoeconomico/raccolta/qualita/.tmp-wind-calendar.json (121 KB): 114 items, 8 next 90 days, 25 last 90 days, 4 unconfirmed, 0 RSS candidates, 0 warnings (0 validation)"
+   "tail": "Written /home/runner/work/monitor-geoeconomico/monitor-geoeconomico/raccolta/qualita/.tmp-wind-calendar.json (121 KB): 114 items, 8 next 90 days, 24 last 90 days, 4 unconfirmed, 0 RSS candidates, 0 warnings (0 validation)"
   },
   {
    "validator": "stretti-dettaglio --controlla",
    "script": "raccolta/stretti/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (20 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (20 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
+   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (21 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (21 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
   },
   {
    "validator": "basi-mondo --controlla",
    "script": "raccolta/basi/raccogli.py",
    "exit": 0,
-   "seconds": 1.1,
+   "seconds": 0.6,
    "tail": "AVVISO: 'Base delle Forze di autodifesa giapponesi a Gibuti' (JP) è a 0.0 km da 'Camp Lemonnier' (US) di fissi.json: tenuta, utilizzatore diverso | AVVISO: 'Base delle Forze di autodifesa giapponesi a Gibuti' (JP) è a 0.0 km da 'Forze francesi a Gibuti' (FR) di fissi.json: tenuta, utilizzatore diverso | basi valide: 181 su 181; errori 0, avvisi 4"
   },
   {
@@ -827,7 +935,7 @@
    "script": "raccolta/assicurazioni/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (66 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (67 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (530 giorni): cercarne una più recente"
+   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (67 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (68 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (531 giorni): cercarne una più recente"
   },
   {
    "validator": "ai-mondo / investimenti --valida",
@@ -847,28 +955,28 @@
    "validator": "supply-chain-ai --valida",
    "script": "raccolta/supply-chain-ai/raccogli.py",
    "exit": 0,
-   "seconds": 0.2,
-   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 2 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
+   "seconds": 0.1,
+   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 3 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
   },
   {
    "validator": "attacchi-russi --solo-valida",
    "script": "raccolta/ucraina/attacchi_russi.py",
    "exit": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "tail": "Curati: 192 validi, 0 scartati"
   }
  ],
  "counts": {
-  "aerei.json": 57,
+  "aerei.json": 76,
   "ai-mondo.json": 303,
   "ai.json": 66,
   "assicurazioni.json": 27,
-  "attacchi-analisti.json": 4285,
+  "attacchi-analisti.json": 4288,
   "attacchi-russi.json": 192,
-  "baltico-sicurezza.json": 130,
+  "baltico-sicurezza.json": 120,
   "basi-mondo.json": 181,
   "bunker-emissioni.json": 24,
-  "calendario.json": 209,
+  "calendario.json": 205,
   "cavi-incidenti.json": 14,
   "cavi.json": 714,
   "commercio.json": 38,
@@ -878,7 +986,7 @@
   "dossier.json": 1,
   "eolico-filiera.json": 19,
   "esposizione-nord.json": 10,
-  "eventi.json": 351,
+  "eventi.json": 353,
   "ferrovie.json": 49,
   "fissi.json": 192,
   "fronte-storico.json": 60,
@@ -899,10 +1007,10 @@
   "mercati.json": 1,
   "minerali.json": 25,
   "mobili.json": 138,
-  "navi.json": 132,
+  "navi.json": 100,
   "noli.json": 4,
-  "notizie-testate.json": 1323,
-  "notizie.json": 2035,
+  "notizie-testate.json": 1257,
+  "notizie.json": 1997,
   "nucleare.json": 167,
   "offshore-nord.json": 180,
   "paesi.json": 33,
@@ -927,6 +1035,6 @@
   "wind-calendar.json": 114,
   "world.json": 1896
  },
- "report": "report/qualita/2026-11-29.md",
+ "report": "report/qualita/2026-11-30.md",
  "errors": []
 }
