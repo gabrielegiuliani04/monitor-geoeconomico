@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T04:32Z",
+ "aggiornato": "2026-12-04T05:40Z",
  "fonti": [
   {
    "nome": "IEA, Strait of Hormuz Factsheet (febbraio 2026), su dati Kpler",
@@ -1370,13 +1370,13 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 250,
       "giorni": 30,
-      "totale": 23,
+      "totale": 22,
       "per_categoria": {
-       "attacco": 9,
+       "attacco": 8,
        "incidente": 8,
        "blackout": 1,
        "intercettazione": 4,
@@ -1455,7 +1455,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint6",
@@ -1477,19 +1477,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "imo": "7904580",
         "nome": "HORMUZ 2",
@@ -1522,14 +1522,14 @@
     {
      "id": "brent",
      "nome": "Petrolio Brent",
-     "ultimo": 92.65,
+     "ultimo": 90.06,
      "unita": "USD/barile",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": -2.26,
-      "1m": -11.57,
-      "ytd": 52.26,
-      "1a": 48.36
+      "1g": -5.53,
+      "1m": -13.07,
+      "ytd": 48.0,
+      "1a": 43.71
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -1537,14 +1537,14 @@
     {
      "id": "wti",
      "nome": "Petrolio WTI",
-     "ultimo": 86.78,
+     "ultimo": 84.21,
      "unita": "USD/barile",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": 0.43,
-      "1m": -10.04,
-      "ytd": 51.13,
-      "1a": 47.99
+      "1g": -3.2,
+      "1m": -12.36,
+      "ytd": 46.66,
+      "1a": 42.85
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -1552,14 +1552,14 @@
     {
      "id": "ttf",
      "nome": "Gas TTF (Europa)",
-     "ultimo": 87.31,
+     "ultimo": 81.64,
      "unita": "EUR/MWh",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": 4.26,
-      "1m": -7.96,
-      "ytd": 210.05,
-      "1a": 211.27
+      "1g": -6.73,
+      "1m": -10.87,
+      "ytd": 189.91,
+      "1a": 189.4
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -1567,14 +1567,14 @@
     {
      "id": "hh",
      "nome": "Gas Henry Hub (USA)",
-     "ultimo": 3.508,
+     "ultimo": 3.676,
      "unita": "USD/MMBtu",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": 0.66,
-      "1m": 22.83,
-      "ytd": -4.83,
-      "1a": -27.52
+      "1g": 3.49,
+      "1m": 26.98,
+      "ytd": -0.27,
+      "1a": -26.41
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -1914,15 +1914,14 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 350,
       "giorni": 30,
-      "totale": 7,
+      "totale": 6,
       "per_categoria": {
        "attacco": 4,
-       "lancio": 2,
-       "chiusura-passaggio": 1
+       "lancio": 2
       },
       "ultimi": [
        {
@@ -1972,14 +1971,6 @@
         "nome": "Attacco al mercato di al-Hadara, distretto di al-Waziiya (Taizz)",
         "affidabilita": "media",
         "distanza_km": 128
-       },
-       {
-        "id": "YT-20261107-09",
-        "data": "2026-11-03",
-        "categoria": "chiusura-passaggio",
-        "nome": "Bab el-Mandeb chiuso alle navi legate all'Arabia Saudita (secondo Montingelli)",
-        "affidabilita": "media",
-        "distanza_km": 8
        }
       ],
       "fonte": "docs/data/eventi.json",
@@ -1989,7 +1980,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint4",
@@ -2011,19 +2002,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -2044,14 +2035,14 @@
     {
      "id": "brent",
      "nome": "Petrolio Brent",
-     "ultimo": 92.65,
+     "ultimo": 90.06,
      "unita": "USD/barile",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": -2.26,
-      "1m": -11.57,
-      "ytd": 52.26,
-      "1a": 48.36
+      "1g": -5.53,
+      "1m": -13.07,
+      "ytd": 48.0,
+      "1a": 43.71
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -2059,14 +2050,14 @@
     {
      "id": "ttf",
      "nome": "Gas TTF (Europa)",
-     "ultimo": 87.31,
+     "ultimo": 81.64,
      "unita": "EUR/MWh",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": 4.26,
-      "1m": -7.96,
-      "ytd": 210.05,
-      "1a": 211.27
+      "1g": -6.73,
+      "1m": -10.87,
+      "ytd": 189.91,
+      "1a": 189.4
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -2392,7 +2383,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 200,
       "giorni": 30,
@@ -2406,7 +2397,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint1",
@@ -2428,19 +2419,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -2460,14 +2451,14 @@
     {
      "id": "brent",
      "nome": "Petrolio Brent",
-     "ultimo": 92.65,
+     "ultimo": 90.06,
      "unita": "USD/barile",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": -2.26,
-      "1m": -11.57,
-      "ytd": 52.26,
-      "1a": 48.36
+      "1g": -5.53,
+      "1m": -13.07,
+      "ytd": 48.0,
+      "1a": 43.71
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -2718,7 +2709,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 200,
       "giorni": 30,
@@ -2732,7 +2723,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint2",
@@ -2754,19 +2745,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -2786,14 +2777,14 @@
     {
      "id": "hh",
      "nome": "Gas Henry Hub (USA)",
-     "ultimo": 3.508,
+     "ultimo": 3.676,
      "unita": "USD/MMBtu",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": 0.66,
-      "1m": 22.83,
-      "ytd": -4.83,
-      "1a": -27.52
+      "1g": 3.49,
+      "1m": 26.98,
+      "ytd": -0.27,
+      "1a": -26.41
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -3047,7 +3038,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 400,
       "giorni": 30,
@@ -3080,7 +3071,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint5",
@@ -3102,19 +3093,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -3133,14 +3124,14 @@
     {
      "id": "brent",
      "nome": "Petrolio Brent",
-     "ultimo": 92.65,
+     "ultimo": 90.06,
      "unita": "USD/barile",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": -2.26,
-      "1m": -11.57,
-      "ytd": 52.26,
-      "1a": 48.36
+      "1g": -5.53,
+      "1m": -13.07,
+      "ytd": 48.0,
+      "1a": 43.71
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -3376,7 +3367,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 250,
       "giorni": 30,
@@ -3390,7 +3381,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint3",
@@ -3412,19 +3403,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -3444,14 +3435,14 @@
     {
      "id": "brent",
      "nome": "Petrolio Brent",
-     "ultimo": 92.65,
+     "ultimo": 90.06,
      "unita": "USD/barile",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": -2.26,
-      "1m": -11.57,
-      "ytd": 52.26,
-      "1a": 48.36
+      "1g": -5.53,
+      "1m": -13.07,
+      "ytd": 48.0,
+      "1a": 43.71
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -3602,7 +3593,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 200,
       "giorni": 30,
@@ -3616,7 +3607,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint8",
@@ -3638,19 +3629,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -3831,7 +3822,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 200,
       "giorni": 30,
@@ -3845,7 +3836,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint10",
@@ -3867,19 +3858,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -3899,14 +3890,14 @@
     {
      "id": "brent",
      "nome": "Petrolio Brent",
-     "ultimo": 92.65,
+     "ultimo": 90.06,
      "unita": "USD/barile",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": -2.26,
-      "1m": -11.57,
-      "ytd": 52.26,
-      "1a": 48.36
+      "1g": -5.53,
+      "1m": -13.07,
+      "ytd": 48.0,
+      "1a": 43.71
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -4068,7 +4059,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 250,
       "giorni": 30,
@@ -4093,7 +4084,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint11",
@@ -4115,13 +4106,13 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "id": "GPRC_TWN",
         "nome": "GPR mensile per Taiwan",
@@ -4140,7 +4131,7 @@
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -4324,7 +4315,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 200,
       "giorni": 30,
@@ -4338,7 +4329,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint7",
@@ -4360,19 +4351,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -4391,14 +4382,14 @@
     {
      "id": "brent",
      "nome": "Petrolio Brent",
-     "ultimo": 92.65,
+     "ultimo": 90.06,
      "unita": "USD/barile",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": -2.26,
-      "1m": -11.57,
-      "ytd": 52.26,
-      "1a": 48.36
+      "1g": -5.53,
+      "1m": -13.07,
+      "ytd": 48.0,
+      "1a": 43.71
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -4568,33 +4559,33 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "gas_italia": [
       {
        "id": "mazara",
        "nome": "Mazara del Vallo (TransMed / Transmed)",
-       "twh_12m": 221.8,
+       "twh_12m": 221.9,
        "quota_ingressi_pct": 34.5,
-       "ultimo_giorno": "2026-12-01",
-       "ultimo_gwh": 647.86,
-       "media_30g_gwh": 649.7,
+       "ultimo_giorno": "2026-12-02",
+       "ultimo_gwh": 623.87,
+       "media_30g_gwh": 650.2,
        "stato": "in-flusso",
        "fonte": "docs/data/gas-italia.json (ENTSOG)",
        "link": "docs/data/gas-italia.json",
-       "data_fonte": "2026-12-03T04:24Z"
+       "data_fonte": "2026-12-04T05:32Z"
       },
       {
        "id": "gela",
        "nome": "Gela (Greenstream)",
        "twh_12m": 4.9,
        "quota_ingressi_pct": 0.8,
-       "ultimo_giorno": "2026-12-01",
-       "ultimo_gwh": 16.65,
-       "media_30g_gwh": 34.6,
+       "ultimo_giorno": "2026-12-02",
+       "ultimo_gwh": 16.53,
+       "media_30g_gwh": 33.7,
        "stato": "in-flusso",
        "fonte": "docs/data/gas-italia.json (ENTSOG)",
        "link": "docs/data/gas-italia.json",
-       "data_fonte": "2026-12-03T04:24Z"
+       "data_fonte": "2026-12-04T05:32Z"
       }
      ],
      "eventi_vicini": {
@@ -4610,25 +4601,25 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -4649,14 +4640,14 @@
     {
      "id": "ttf",
      "nome": "Gas TTF (Europa)",
-     "ultimo": 87.31,
+     "ultimo": 81.64,
      "unita": "EUR/MWh",
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "var_pct": {
-      "1g": 4.26,
-      "1m": -7.96,
-      "ytd": 210.05,
-      "1a": 211.27
+      "1g": -6.73,
+      "1m": -10.87,
+      "ytd": 189.91,
+      "1a": 189.4
      },
      "fonte": "docs/data/prezzi.json",
      "link": "docs/data/prezzi.json"
@@ -4825,7 +4816,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 200,
       "giorni": 30,
@@ -4850,7 +4841,7 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "dato": {
         "tipo": "chokepoint",
         "id": "chokepoint28",
@@ -4872,19 +4863,19 @@
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -5034,7 +5025,7 @@
      }
     ],
     "automatico": {
-     "aggiornato": "2026-12-03",
+     "aggiornato": "2026-12-04",
      "eventi_vicini": {
       "raggio_km": 200,
       "giorni": 30,
@@ -5048,25 +5039,25 @@
       "portwatch.json": {
        "presente": true,
        "link": "docs/data/portwatch.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "noli.json": {
        "presente": true,
        "link": "docs/data/noli.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "gpr.json": {
        "presente": true,
        "link": "docs/data/gpr.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       },
       "sanzioni-navi.json": {
        "presente": true,
        "link": "docs/data/sanzioni-navi.json",
-       "aggiornato": "2026-12-03T04:10Z",
+       "aggiornato": "2026-12-04T05:29Z",
        "nota": "nessuna voce che nomini questo passaggio"
       }
      }
@@ -5163,23 +5154,23 @@
  ],
  "errori": [],
  "avvisi": [
-  "hormuz: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
-  "bab-el-mandeb: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
-  "suez: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
-  "panama: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
+  "hormuz: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
+  "bab-el-mandeb: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
+  "suez: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
+  "panama: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
   "panama: fatto del 2026-07-23 nello stato attuale ha più di 90 giorni",
-  "malacca: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
+  "malacca: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
   "malacca: fatto del 2026-08-01 nello stato attuale ha più di 90 giorni",
-  "stretti-turchi: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
-  "gibilterra: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
+  "stretti-turchi: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
+  "gibilterra: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
   "gibilterra: fatto del 2026-01-01 nello stato attuale ha più di 90 giorni",
-  "stretti-danesi: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
+  "stretti-danesi: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
   "stretti-danesi: fatto del 2026-08-25 nello stato attuale ha più di 90 giorni",
-  "taiwan: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
-  "capo: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
-  "canale-di-sicilia: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
-  "kerch: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
-  "lombok-sonda: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
+  "taiwan: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
+  "capo: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
+  "canale-di-sicilia: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
+  "kerch: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
+  "lombok-sonda: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
   "lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
  ]
 }

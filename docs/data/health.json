@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T04:33Z",
- "date": "2026-12-03",
+ "updated": "2026-12-04T05:41Z",
+ "date": "2026-12-04",
  "overall": "red",
  "rule": "red: secret found, file unparsable/missing, or 3+ high problems; amber: any high or medium problem; green otherwise",
- "seconds": 48.7,
+ "seconds": 37.2,
  "summary": {
   "critical": 0,
-  "high": 3,
-  "medium": 51,
-  "low": 6,
+  "high": 4,
+  "medium": 52,
+  "low": 4,
   "info": 7
  },
  "checks": [
@@ -40,25 +40,25 @@
    "area": "schema",
    "name": "counts vs yesterday",
    "status": "green",
-   "detail": "compared with storico.json 2026-12-01: 0 drops > 20%"
+   "detail": "compared with storico.json 2026-12-03: 0 drops > 20%"
   },
   {
    "area": "errors",
    "name": "errori/errors arrays",
    "status": "amber",
-   "detail": "30 errors in 13 files"
+   "detail": "29 errors in 12 files"
   },
   {
    "area": "consistency",
    "name": "same fact across data files",
    "status": "amber",
-   "detail": "113 comparisons, 2 disagree (2 distinct mismatches listed)"
+   "detail": "114 comparisons, 3 disagree (3 distinct mismatches listed)"
   },
   {
    "area": "consistency",
    "name": "key report figures vs data",
    "status": "amber",
-   "detail": "22 match, 2 differ, 3 not found in the report (fatti_chiave.json)"
+   "detail": "23 match, 4 differ, 0 not found in the report (fatti_chiave.json)"
   },
   {
    "area": "secrets",
@@ -82,21 +82,28 @@
    "area": "links",
    "name": "source links (rotating sample)",
    "status": "amber",
-   "detail": "163 of 15875 distinct links checked today: 2 blocked, 15 broken, 2 error, 144 ok; 12 confirmed broken, 3 failed once (rolling record)"
+   "detail": "165 of 16066 distinct links checked today: 7 blocked, 16 broken, 142 ok; 15 confirmed broken, 1 failed once (rolling record)"
   },
   {
    "area": "smoke",
    "name": "browser smoke test",
    "status": "red",
-   "detail": "run 2026-12-03T04:33Z: 49 passed, 1 failed"
+   "detail": "run 2026-12-04T05:41Z: 49 passed, 1 failed"
   }
  ],
  "problems": [
   {
    "severity": "high",
+   "area": "consistency",
+   "file": "docs/data/esposizione-nord.json",
+   "problem": "gas storage missing (stoccaggi_gas = null) for NL although scorte.json has AGSI+ data for them; the collector skips AGSI+ silently (warning only, errori[] stays empty)",
+   "fix": "raccolta/nord/raccogli.py reads GIE_API_KEY but the workflow provides AGSI_API_KEY: read AGSI_API_KEY (or reuse the values already in docs/data/scorte.json) and add the skip to errori[] so it is visible."
+  },
+  {
+   "severity": "high",
    "area": "freshness",
    "file": "docs/data/mercati.json",
-   "problem": "stale: updated 24 days ago (limit 8); newest data 2026-11-09 is 24 days old (limit 8) (cadence: manual market collections, about weekly)",
+   "problem": "stale: updated 25 days ago (limit 8); newest data 2026-11-09 is 25 days old (limit 8) (cadence: manual market collections, about weekly)",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
   },
   {
@@ -110,29 +117,8 @@
    "severity": "high",
    "area": "validators",
    "file": "raccolta/simulatore/controlla.py",
-   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.8 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.18 (eseguire --scrivi) | Esito: 2 errori, 3 avvisi",
+   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.8 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.18 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi",
    "fix": "Run the validator by hand, read its output and fix the curated input it names."
-  },
-  {
-   "severity": "medium",
-   "area": "consistency",
-   "file": "docs/data/scorte.json",
-   "problem": "key figure 'stoccaggio-nl-it': no value at elementi[id=gas_stoccaggio_pct_nl].serie on 2026-11-08",
-   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
-  },
-  {
-   "severity": "medium",
-   "area": "consistency",
-   "file": "docs/data/scorte.json",
-   "problem": "key figure 'ne-stoccaggio-nl': no value at elementi[id=gas_stoccaggio_pct_nl].serie on 2026-11-08",
-   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
-  },
-  {
-   "severity": "medium",
-   "area": "consistency",
-   "file": "docs/data/scorte.json",
-   "problem": "key figure 'igs-stoccaggio-fr': no value at elementi[id=gas_stoccaggio_pct_fr].serie on 2026-11-08",
-   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
   },
   {
    "severity": "medium",
@@ -154,6 +140,20 @@
    "file": "prezzi.json, supply-chain-ai.json",
    "problem": "TTF on 2026-11-27: prezzi.json serie[id=ttf].serie[2026-11-27] = 83.2 (2026-11-27); supply-chain-ai.json colli[11].indicatori[0] = 84.8 (2026-11-27). 1.9% apart; the file says it copies prezzi.json: it holds an earlier provisional reading",
    "fix": "Files disagree on the same fact: re-run the collector that copies the value (it read an older version) and make it read the value at run time, not from a cached copy."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "report/hormuz-mar-rosso-2026-11.md, scorte.json",
+   "problem": "report figure: Dutch gas storage fill on 8 Nov 2026 (%): report/hormuz-mar-rosso-2026-11.md regex 'e al ([0-9.,]+)% nei Paesi Bassi' = 63.5; scorte.json elementi[id=gas_stoccaggio_pct_nl].serie = 63.4 (2026-11-08). difference +0.1",
+   "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "report/northern-europe-2026-11.md, scorte.json",
+   "problem": "report figure: Dutch gas storage fill on 8 Nov 2026 (%), Northern Europe table: report/northern-europe-2026-11.md regex '\\| Netherlands \\| ([0-9.,]+)% \\(8 Nov 20' = 63.51; scorte.json elementi[id=gas_stoccaggio_pct_nl].serie = 63.4 (2026-11-08). difference +0.11",
+   "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
   },
   {
    "severity": "medium",
@@ -201,7 +201,7 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/calendario.json",
-   "problem": "collector error: {\"fonte\": \"bls\", \"errore\": \"calendario ICS non raggiungibile (HTTP Error 403: Forbidden). Serve CONTATTO_EMAIL nello User-Agent? Uso le voci di riserva.\", \"quando\": \"2026-12-03T04:23Z\"}",
+   "problem": "collector error: {\"fonte\": \"bls\", \"errore\": \"calendario ICS non raggiungibile (HTTP Error 403: Forbidden). Serve CONTATTO_EMAIL nello User-Agent? Uso le voci di riserva.\", \"quando\": \"2026-12-04T05:32Z\"}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -230,6 +230,13 @@
    "area": "errors",
    "file": "docs/data/navi.json",
    "problem": "collector error: DMA indice https://web.ais.dk/aisdata/ non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'web.ais.dk'. (_ssl.c:1011)>",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/navi.json",
+   "problem": "collector error: aisstream.io errore: timed out during opening handshake",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -300,20 +307,6 @@
    "area": "errors",
    "file": "docs/data/prezzi.json",
    "problem": "collector error: Tesoro USA: HTTP Error 404: Not Found",
-   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
-  },
-  {
-   "severity": "medium",
-   "area": "errors",
-   "file": "docs/data/scorte.json",
-   "problem": "collector error: AGSI+ FR: API key: [chiave nascosta]",
-   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
-  },
-  {
-   "severity": "medium",
-   "area": "errors",
-   "file": "docs/data/scorte.json",
-   "problem": "collector error: AGSI+ NL: API key: [chiave nascosta]",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -411,13 +404,6 @@
    "severity": "medium",
    "area": "links",
    "file": "docs/data/eventi.json",
-   "problem": "broken: https://www.reuters.com/world/middle-east/iran-oman-reach-understanding-coordinates-route-through-hormuz-iran-ministry-2026-08-05/ (401)",
-   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
-  },
-  {
-   "severity": "medium",
-   "area": "links",
-   "file": "docs/data/eventi.json",
    "problem": "broken: https://www.reuters.com/world/asia-pacific/iranian-strait-authority-says-sinokor-vessels-will-face-legal-action-2026-10-27/ (401)",
    "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
   },
@@ -426,6 +412,27 @@
    "area": "links",
    "file": "docs/data/eventi.json",
    "problem": "broken: https://www.reuters.com/world/asia-pacific/two-confirmed-dead-after-taiwan-panasonic-factory-fire-2026-11-05/ (401)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "medium",
+   "area": "links",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "broken: https://www.ansa.it/sito/notizie/economia/2026/12/01/istat-prezzi-alla-produzione-dei-servizi-nel-iii-trimestre-5-annuo_8d76739b-d368-401e-86a1-94416f23d2fc.html (404)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "medium",
+   "area": "links",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "broken: https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories (401)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "medium",
+   "area": "links",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "broken: https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories (401)",
    "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
   },
   {
@@ -465,9 +472,16 @@
   },
   {
    "severity": "medium",
+   "area": "links",
+   "file": "docs/data/ucraina-storico.json",
+   "problem": "broken: https://www.nn.ru/text/incidents/2024/08/14/73955750/ (428)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "medium",
    "area": "schema",
    "file": "docs/data/navi.json",
-   "problem": "source fields on 'elementi': link missing in 119/119, affidabilita missing in 119/119",
+   "problem": "source fields on 'elementi': link missing in 100/100, affidabilita missing in 100/100",
    "fix": "Add fonte/link/data_fonte/affidabilita to the points in the curated input of this collector (raccolta/AGENTI.md, Punti)."
   },
   {
@@ -481,21 +495,7 @@
    "severity": "low",
    "area": "links",
    "file": "docs/data/notizie-testate.json",
-   "problem": "failed once (re-checked tomorrow): https://www.ansa.it/sito/notizie/economia/2026/12/01/istat-prezzi-alla-produzione-dei-servizi-nel-iii-trimestre-5-annuo_8d76739b-d368-401e-86a1-94416f23d2fc.html (404)",
-   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
-  },
-  {
-   "severity": "low",
-   "area": "links",
-   "file": "docs/data/notizie-testate.json",
-   "problem": "failed once (re-checked tomorrow): https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories (401)",
-   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
-  },
-  {
-   "severity": "low",
-   "area": "links",
-   "file": "docs/data/notizie-testate.json",
-   "problem": "failed once (re-checked tomorrow): https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories (401)",
+   "problem": "failed once (re-checked tomorrow): https://www.ansa.it/sito/notizie/politica/2026/12/01/ferma-condanna-di-meloni-per-attacchi-contro-luoghi-di-culto-cristiani-in-cisgiordania_8e45855c-1308-4469-999f-924f54038e9d.html (404)",
    "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
   },
   {
@@ -516,7 +516,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/aerei.json",
-   "problem": "10 warnings ('avvisi'), first: curati AE-C-20260929-15: last report 65 days old, the map will not draw it (limit 60 days)",
+   "problem": "11 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 61 days old, the map will not draw it (limit 60 days)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -551,7 +551,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/stretti-dettaglio.json",
-   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano",
+   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -568,10 +568,10 @@
    "cadence": "manual market collections, about weekly",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 24,
-   "data_age_days": 24,
+   "updated_age_days": 25,
+   "data_age_days": 25,
    "status": "stale",
-   "why": "updated 24 days ago (limit 8); newest data 2026-11-09 is 24 days old (limit 8)"
+   "why": "updated 25 days ago (limit 8); newest data 2026-11-09 is 25 days old (limit 8)"
   },
   {
    "file": "report.json",
@@ -590,7 +590,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 23,
+   "fails_in_a_row": 24,
    "first_failed": "2026-11-10T13:44Z",
    "confirmed": true
   },
@@ -601,7 +601,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 22,
+   "fails_in_a_row": 23,
    "first_failed": "2026-11-11T12:40Z",
    "confirmed": true
   },
@@ -612,7 +612,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 20,
+   "fails_in_a_row": 21,
    "first_failed": "2026-11-13T13:05Z",
    "confirmed": true
   },
@@ -623,7 +623,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 16,
+   "fails_in_a_row": 17,
    "first_failed": "2026-11-17T14:28Z",
    "confirmed": true
   },
@@ -635,7 +635,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 15,
+   "fails_in_a_row": 16,
    "first_failed": "2026-11-18T13:56Z",
    "confirmed": true
   },
@@ -646,19 +646,8 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 14,
+   "fails_in_a_row": 15,
    "first_failed": "2026-11-19T14:19Z",
-   "confirmed": true
-  },
-  {
-   "url": "https://www.reuters.com/world/middle-east/iran-oman-reach-understanding-coordinates-route-through-hormuz-iran-ministry-2026-08-05/",
-   "files": [
-    "eventi.json"
-   ],
-   "code": 401,
-   "detail": "",
-   "fails_in_a_row": 12,
-   "first_failed": "2026-11-21T13:28Z",
    "confirmed": true
   },
   {
@@ -668,7 +657,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 11,
+   "fails_in_a_row": 12,
    "first_failed": "2026-11-22T13:27Z",
    "confirmed": true
   },
@@ -679,7 +668,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 10,
+   "fails_in_a_row": 11,
    "first_failed": "2026-11-23T16:00Z",
    "confirmed": true
   },
@@ -690,7 +679,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 9,
+   "fails_in_a_row": 10,
    "first_failed": "2026-11-24T16:03Z",
    "confirmed": true
   },
@@ -701,7 +690,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-11-26T14:51Z",
    "confirmed": true
   },
@@ -713,8 +702,19 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 5,
+   "fails_in_a_row": 6,
    "first_failed": "2026-11-28T13:49Z",
+   "confirmed": true
+  },
+  {
+   "url": "https://www.nn.ru/text/incidents/2024/08/14/73955750/",
+   "files": [
+    "ucraina-storico.json"
+   ],
+   "code": 428,
+   "detail": "",
+   "fails_in_a_row": 5,
+   "first_failed": "2026-11-27T14:41Z",
    "confirmed": true
   },
   {
@@ -724,9 +724,9 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 1,
+   "fails_in_a_row": 2,
    "first_failed": "2026-12-03T04:33Z",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "url": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
@@ -735,9 +735,9 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 1,
+   "fails_in_a_row": 2,
    "first_failed": "2026-12-03T04:33Z",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
@@ -746,8 +746,19 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 1,
+   "fails_in_a_row": 2,
    "first_failed": "2026-12-03T04:33Z",
+   "confirmed": true
+  },
+  {
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/01/ferma-condanna-di-meloni-per-attacchi-contro-luoghi-di-culto-cristiani-in-cisgiordania_8e45855c-1308-4469-999f-924f54038e9d.html",
+   "files": [
+    "notizie-testate.json"
+   ],
+   "code": 404,
+   "detail": "",
+   "fails_in_a_row": 1,
+   "first_failed": "2026-12-04T05:41Z",
    "confirmed": false
   }
  ],
@@ -793,6 +804,45 @@
    "note": "1.9% apart; the file says it copies prezzi.json: it holds an earlier provisional reading"
   },
   {
+   "fact": "gas storage by country",
+   "severity": "high",
+   "values": [
+    {
+     "file": "scorte.json",
+     "value": "present",
+     "countries": [
+      "NL"
+     ]
+    },
+    {
+     "file": "esposizione-nord.json",
+     "value": null,
+     "countries": [
+      "NL"
+     ]
+    }
+   ],
+   "note": "esposizione-nord.json has stoccaggi_gas = null"
+  },
+  {
+   "fact": "report figure: Dutch gas storage fill on 8 Nov 2026 (%)",
+   "values": [
+    {
+     "file": "report/hormuz-mar-rosso-2026-11.md",
+     "path": "regex 'e al ([0-9.,]+)% nei Paesi Bassi'",
+     "value": 63.5
+    },
+    {
+     "file": "scorte.json",
+     "path": "elementi[id=gas_stoccaggio_pct_nl].serie",
+     "value": 63.4,
+     "date": "2026-11-08"
+    }
+   ],
+   "severity": "medium",
+   "note": "difference +0.1"
+  },
+  {
    "fact": "report figure: TransMed (Mazara) share of Italian gas entries, last 12 months (%)",
    "values": [
     {
@@ -809,6 +859,24 @@
    ],
    "severity": "medium",
    "note": "difference -0.5"
+  },
+  {
+   "fact": "report figure: Dutch gas storage fill on 8 Nov 2026 (%), Northern Europe table",
+   "values": [
+    {
+     "file": "report/northern-europe-2026-11.md",
+     "path": "regex '\\| Netherlands \\| ([0-9.,]+)% \\(8 Nov 20'",
+     "value": 63.51
+    },
+    {
+     "file": "scorte.json",
+     "path": "elementi[id=gas_stoccaggio_pct_nl].serie",
+     "value": 63.4,
+     "date": "2026-11-08"
+    }
+   ],
+   "severity": "medium",
+   "note": "difference +0.11"
   },
   {
    "fact": "report figure: Rotterdam port calls, 7-day mean to 30 Oct 2026, change on a year (%)",
@@ -842,7 +910,7 @@
    "script": "raccolta/simulatore/controlla.py",
    "exit": 1,
    "seconds": 0.1,
-   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.8 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.18 (eseguire --scrivi) | Esito: 2 errori, 3 avvisi"
+   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.8 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.18 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi"
   },
   {
    "validator": "wind calendar --rigoroso (output redirected)",
@@ -856,13 +924,13 @@
    "script": "raccolta/stretti/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (24 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
+   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (25 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
   },
   {
    "validator": "basi-mondo --controlla",
    "script": "raccolta/basi/raccogli.py",
    "exit": 0,
-   "seconds": 0.9,
+   "seconds": 0.6,
    "tail": "AVVISO: 'Base delle Forze di autodifesa giapponesi a Gibuti' (JP) è a 0.0 km da 'Camp Lemonnier' (US) di fissi.json: tenuta, utilizzatore diverso | AVVISO: 'Base delle Forze di autodifesa giapponesi a Gibuti' (JP) è a 0.0 km da 'Forze francesi a Gibuti' (FR) di fissi.json: tenuta, utilizzatore diverso | basi valide: 181 su 181; errori 0, avvisi 4"
   },
   {
@@ -870,48 +938,48 @@
    "script": "raccolta/assicurazioni/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (70 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (71 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (534 giorni): cercarne una più recente"
+   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (71 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (72 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (535 giorni): cercarne una più recente"
   },
   {
    "validator": "ai-mondo / investimenti --valida",
    "script": "raccolta/ai/raccogli.py",
    "exit": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "tail": "Validated 303 points, 66 ai.json points and 64 flows: 0 problems"
   },
   {
    "validator": "italia-impatti --valida",
    "script": "raccolta/italia/raccogli.py",
    "exit": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "tail": "scioperi.json ha più di 20 giorni: aggiornare l'elenco di riserva."
   },
   {
    "validator": "supply-chain-ai --valida",
    "script": "raccolta/supply-chain-ai/raccogli.py",
    "exit": 0,
-   "seconds": 0.2,
-   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 6 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
+   "seconds": 0.1,
+   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 7 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
   },
   {
    "validator": "attacchi-russi --solo-valida",
    "script": "raccolta/ucraina/attacchi_russi.py",
    "exit": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "tail": "Curati: 192 validi, 0 scartati"
   }
  ],
  "counts": {
-  "aerei.json": 65,
+  "aerei.json": 63,
   "ai-mondo.json": 303,
   "ai.json": 66,
   "assicurazioni.json": 27,
-  "attacchi-analisti.json": 4302,
+  "attacchi-analisti.json": 4308,
   "attacchi-russi.json": 192,
-  "baltico-sicurezza.json": 113,
+  "baltico-sicurezza.json": 119,
   "basi-mondo.json": 181,
   "bunker-emissioni.json": 24,
-  "calendario.json": 207,
+  "calendario.json": 205,
   "cavi-incidenti.json": 14,
   "cavi.json": 714,
   "commercio.json": 38,
@@ -921,7 +989,7 @@
   "dossier.json": 1,
   "eolico-filiera.json": 19,
   "esposizione-nord.json": 10,
-  "eventi.json": 349,
+  "eventi.json": 344,
   "ferrovie.json": 49,
   "fissi.json": 192,
   "fronte-storico.json": 60,
@@ -942,10 +1010,10 @@
   "mercati.json": 1,
   "minerali.json": 25,
   "mobili.json": 138,
-  "navi.json": 119,
+  "navi.json": 100,
   "noli.json": 4,
-  "notizie-testate.json": 2249,
-  "notizie.json": 2012,
+  "notizie-testate.json": 2412,
+  "notizie.json": 2042,
   "nucleare.json": 167,
   "offshore-nord.json": 180,
   "paesi.json": 33,
@@ -958,7 +1026,7 @@
   "rischio.json": 18,
   "rotte.json": 239,
   "sanzioni-navi.json": 2029,
-  "scorte.json": 42,
+  "scorte.json": 46,
   "simulatore.json": 9,
   "stretti-dettaglio.json": 13,
   "stretti.json": 16,
@@ -970,6 +1038,6 @@
   "wind-calendar.json": 114,
   "world.json": 1896
  },
- "report": "report/qualita/2026-12-03.md",
+ "report": "report/qualita/2026-12-04.md",
  "errors": []
 }
