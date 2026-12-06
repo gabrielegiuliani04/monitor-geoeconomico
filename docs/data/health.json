@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T14:01Z",
- "date": "2026-12-05",
+ "updated": "2026-12-06T14:18Z",
+ "date": "2026-12-06",
  "overall": "red",
  "rule": "red: secret found, file unparsable/missing, or 3+ high problems; amber: any high or medium problem; green otherwise",
- "seconds": 45.8,
+ "seconds": 51.2,
  "summary": {
   "critical": 0,
-  "high": 3,
-  "medium": 47,
-  "low": 4,
+  "high": 4,
+  "medium": 55,
+  "low": 3,
   "info": 7
  },
  "checks": [
@@ -39,14 +39,14 @@
   {
    "area": "schema",
    "name": "counts vs yesterday",
-   "status": "green",
-   "detail": "compared with storico.json 2026-12-04: 0 drops > 20%"
+   "status": "red",
+   "detail": "compared with storico.json 2026-12-05: 1 drops > 20%"
   },
   {
    "area": "errors",
    "name": "errori/errors arrays",
    "status": "amber",
-   "detail": "27 errors in 11 files"
+   "detail": "30 errors in 12 files"
   },
   {
    "area": "consistency",
@@ -58,7 +58,7 @@
    "area": "consistency",
    "name": "key report figures vs data",
    "status": "amber",
-   "detail": "23 match, 4 differ, 0 not found in the report (fatti_chiave.json)"
+   "detail": "18 match, 4 differ, 5 not found in the report (fatti_chiave.json)"
   },
   {
    "area": "secrets",
@@ -82,13 +82,13 @@
    "area": "links",
    "name": "source links (rotating sample)",
    "status": "amber",
-   "detail": "162 of 15850 distinct links checked today: 6 blocked, 13 broken, 1 error, 142 ok; 12 confirmed broken, 1 failed once (rolling record)"
+   "detail": "162 of 15553 distinct links checked today: 7 blocked, 12 broken, 143 ok; 12 confirmed broken, 0 failed once (rolling record)"
   },
   {
    "area": "smoke",
    "name": "browser smoke test",
    "status": "red",
-   "detail": "run 2026-12-05T14:01Z: 49 passed, 1 failed"
+   "detail": "run 2026-12-06T14:18Z: 49 passed, 1 failed"
   }
  ],
  "problems": [
@@ -96,8 +96,15 @@
    "severity": "high",
    "area": "freshness",
    "file": "docs/data/mercati.json",
-   "problem": "stale: updated 26 days ago (limit 8); newest data 2026-11-09 is 26 days old (limit 8) (cadence: manual market collections, about weekly)",
+   "problem": "stale: updated 27 days ago (limit 8); newest data 2026-11-09 is 27 days old (limit 8) (cadence: manual market collections, about weekly)",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
+  },
+  {
+   "severity": "high",
+   "area": "schema",
+   "file": "docs/data/navi.json",
+   "problem": "element count fell 137 -> 109 (-20%) vs storico.json 2026-12-05",
+   "fix": "A collector probably broke silently (empty answer, changed format, missing key). Compare with yesterday's file in git and look at the step log."
   },
   {
    "severity": "high",
@@ -110,8 +117,43 @@
    "severity": "high",
    "area": "validators",
    "file": "raccolta/simulatore/controlla.py",
-   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.88 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.09 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi",
+   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.88 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.09 (eseguire --scrivi) | Esito: 2 errori, 3 avvisi",
    "fix": "Run the validator by hand, read its output and fix the curated input it names."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "docs/data/scorte.json",
+   "problem": "key figure 'stoccaggio-it-pct': no value at elementi[id=gas_stoccaggio_pct_it].serie on 2026-11-08",
+   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "docs/data/scorte.json",
+   "problem": "key figure 'stoccaggio-it-twh': no value at elementi[id=gas_stoccaggio_twh_it].serie on 2026-11-08",
+   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "docs/data/scorte.json",
+   "problem": "key figure 'igs-stoccaggio-it': no value at elementi[id=gas_stoccaggio_pct_it].serie on 2026-11-08",
+   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "docs/data/scorte.json",
+   "problem": "key figure 'igs-stoccaggio-it-twh': no value at elementi[id=gas_stoccaggio_twh_it].serie on 2026-11-08",
+   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "docs/data/scorte.json",
+   "problem": "key figure 'igs-stoccaggio-at': no value at elementi[id=gas_stoccaggio_pct_at].serie on 2026-11-08",
+   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
   },
   {
    "severity": "medium",
@@ -194,7 +236,7 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/calendario.json",
-   "problem": "collector error: {\"fonte\": \"bls\", \"errore\": \"calendario ICS non raggiungibile (HTTP Error 403: Forbidden). Serve CONTATTO_EMAIL nello User-Agent? Uso le voci di riserva.\", \"quando\": \"2026-12-05T13:51Z\"}",
+   "problem": "collector error: {\"fonte\": \"bls\", \"errore\": \"calendario ICS non raggiungibile (HTTP Error 403: Forbidden). Serve CONTATTO_EMAIL nello User-Agent? Uso le voci di riserva.\", \"quando\": \"2026-12-06T14:09Z\"}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -223,6 +265,13 @@
    "area": "errors",
    "file": "docs/data/navi.json",
    "problem": "collector error: DMA indice https://web.ais.dk/aisdata/ non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'web.ais.dk'. (_ssl.c:1011)>",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/navi.json",
+   "problem": "collector error: aisstream.io errore: timed out during opening handshake",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -286,6 +335,20 @@
    "area": "errors",
    "file": "docs/data/paesi.json",
    "problem": "collector error: IMF LP non scaricato: https://www.imf.org/external/datamapper/api/v1/LP: HTTP Error 403: Forbidden",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/scorte.json",
+   "problem": "collector error: AGSI+ IT: API key: [chiave nascosta]",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/scorte.json",
+   "problem": "collector error: AGSI+ AT: API key: [chiave nascosta]",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -396,6 +459,13 @@
   {
    "severity": "medium",
    "area": "links",
+   "file": "docs/data/eventi.json",
+   "problem": "broken: https://www.reuters.com/world/drones-strike-two-ships-bulgarias-black-sea-zone-president-2026-10-06/ (401)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "medium",
+   "area": "links",
    "file": "docs/data/ucraina-storico.json",
    "problem": "broken: https://www.reuters.com/world/europe/ukraine-launches-drones-moscow-other-regions-russian-officials-say-2024-08-31/ (401)",
    "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
@@ -430,16 +500,9 @@
   },
   {
    "severity": "medium",
-   "area": "links",
-   "file": "docs/data/ucraina-storico.json",
-   "problem": "broken: https://www.nn.ru/text/incidents/2024/08/14/73955750/ (428)",
-   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
-  },
-  {
-   "severity": "medium",
    "area": "schema",
    "file": "docs/data/navi.json",
-   "problem": "source fields on 'elementi': link missing in 137/137, affidabilita missing in 137/137",
+   "problem": "source fields on 'elementi': link missing in 109/109, affidabilita missing in 109/109",
    "fix": "Add fonte/link/data_fonte/affidabilita to the points in the curated input of this collector (raccolta/AGENTI.md, Punti)."
   },
   {
@@ -448,13 +511,6 @@
    "file": "eolico-filiera.json, prezzi.json",
    "problem": "BRENT on 2026-11-27: prezzi.json serie[id=brent].serie[2026-11-27] = 95.44 (2026-11-27); eolico-filiera.json prezzi_collegati.serie[2] = 90.84 (2026-11-27). 4.8% apart; different source or intraday reading (tolerance 2.5%)",
    "fix": "Files disagree on the same fact: re-run the collector that copies the value (it read an older version) and make it read the value at run time, not from a cached copy."
-  },
-  {
-   "severity": "low",
-   "area": "links",
-   "file": "docs/data/eventi.json",
-   "problem": "failed once (re-checked tomorrow): https://www.reuters.com/world/drones-strike-two-ships-bulgarias-black-sea-zone-president-2026-10-06/ (401)",
-   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
   },
   {
    "severity": "low",
@@ -474,7 +530,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/aerei.json",
-   "problem": "11 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 62 days old, the map will not draw it (limit 60 days)",
+   "problem": "13 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 63 days old, the map will not draw it (limit 60 days)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -509,7 +565,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/stretti-dettaglio.json",
-   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (26 giorni): da ricontrollare a mano",
+   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (27 giorni): da ricontrollare a mano",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -526,10 +582,10 @@
    "cadence": "manual market collections, about weekly",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 26,
-   "data_age_days": 26,
+   "updated_age_days": 27,
+   "data_age_days": 27,
    "status": "stale",
-   "why": "updated 26 days ago (limit 8); newest data 2026-11-09 is 26 days old (limit 8)"
+   "why": "updated 27 days ago (limit 8); newest data 2026-11-09 is 27 days old (limit 8)"
   },
   {
    "file": "report.json",
@@ -548,7 +604,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 25,
+   "fails_in_a_row": 26,
    "first_failed": "2026-11-10T13:44Z",
    "confirmed": true
   },
@@ -559,7 +615,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 24,
+   "fails_in_a_row": 25,
    "first_failed": "2026-11-11T12:40Z",
    "confirmed": true
   },
@@ -570,7 +626,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 22,
+   "fails_in_a_row": 23,
    "first_failed": "2026-11-13T13:05Z",
    "confirmed": true
   },
@@ -581,7 +637,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 18,
+   "fails_in_a_row": 19,
    "first_failed": "2026-11-17T14:28Z",
    "confirmed": true
   },
@@ -593,7 +649,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 17,
+   "fails_in_a_row": 18,
    "first_failed": "2026-11-18T13:56Z",
    "confirmed": true
   },
@@ -604,7 +660,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 16,
+   "fails_in_a_row": 17,
    "first_failed": "2026-11-19T14:19Z",
    "confirmed": true
   },
@@ -615,7 +671,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 13,
+   "fails_in_a_row": 14,
    "first_failed": "2026-11-22T13:27Z",
    "confirmed": true
   },
@@ -626,7 +682,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 12,
+   "fails_in_a_row": 13,
    "first_failed": "2026-11-23T16:00Z",
    "confirmed": true
   },
@@ -637,7 +693,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 11,
+   "fails_in_a_row": 12,
    "first_failed": "2026-11-24T16:03Z",
    "confirmed": true
   },
@@ -648,7 +704,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 9,
+   "fails_in_a_row": 10,
    "first_failed": "2026-11-26T14:51Z",
    "confirmed": true
   },
@@ -660,19 +716,8 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-11-28T13:49Z",
-   "confirmed": true
-  },
-  {
-   "url": "https://www.nn.ru/text/incidents/2024/08/14/73955750/",
-   "files": [
-    "ucraina-storico.json"
-   ],
-   "code": 428,
-   "detail": "",
-   "fails_in_a_row": 6,
-   "first_failed": "2026-11-27T14:41Z",
    "confirmed": true
   },
   {
@@ -682,9 +727,9 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 1,
+   "fails_in_a_row": 2,
    "first_failed": "2026-12-05T14:01Z",
-   "confirmed": false
+   "confirmed": true
   }
  ],
  "mismatches": [
@@ -814,7 +859,7 @@
    "script": "raccolta/simulatore/controlla.py",
    "exit": 1,
    "seconds": 0.2,
-   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.88 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.09 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi"
+   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.88 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.09 (eseguire --scrivi) | Esito: 2 errori, 3 avvisi"
   },
   {
    "validator": "wind calendar --rigoroso (output redirected)",
@@ -828,7 +873,7 @@
    "script": "raccolta/stretti/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (26 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (26 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
+   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (27 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (27 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
   },
   {
    "validator": "basi-mondo --controlla",
@@ -842,7 +887,7 @@
    "script": "raccolta/assicurazioni/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (72 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (73 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (536 giorni): cercarne una più recente"
+   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (73 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (74 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (537 giorni): cercarne una più recente"
   },
   {
    "validator": "ai-mondo / investimenti --valida",
@@ -863,7 +908,7 @@
    "script": "raccolta/supply-chain-ai/raccogli.py",
    "exit": 0,
    "seconds": 0.2,
-   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 8 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
+   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 9 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
   },
   {
    "validator": "attacchi-russi --solo-valida",
@@ -874,16 +919,16 @@
   }
  ],
  "counts": {
-  "aerei.json": 55,
+  "aerei.json": 52,
   "ai-mondo.json": 303,
   "ai.json": 66,
   "assicurazioni.json": 27,
-  "attacchi-analisti.json": 4320,
+  "attacchi-analisti.json": 4323,
   "attacchi-russi.json": 192,
-  "baltico-sicurezza.json": 118,
+  "baltico-sicurezza.json": 119,
   "basi-mondo.json": 181,
   "bunker-emissioni.json": 24,
-  "calendario.json": 204,
+  "calendario.json": 203,
   "cavi-incidenti.json": 14,
   "cavi.json": 714,
   "commercio.json": 38,
@@ -914,10 +959,10 @@
   "mercati.json": 1,
   "minerali.json": 25,
   "mobili.json": 138,
-  "navi.json": 137,
+  "navi.json": 109,
   "noli.json": 4,
-  "notizie-testate.json": 2197,
-  "notizie.json": 1998,
+  "notizie-testate.json": 1804,
+  "notizie.json": 2036,
   "nucleare.json": 167,
   "offshore-nord.json": 180,
   "paesi.json": 33,
@@ -930,7 +975,7 @@
   "rischio.json": 18,
   "rotte.json": 239,
   "sanzioni-navi.json": 2029,
-  "scorte.json": 46,
+  "scorte.json": 42,
   "simulatore.json": 9,
   "stretti-dettaglio.json": 13,
   "stretti.json": 16,
@@ -942,6 +987,6 @@
   "wind-calendar.json": 114,
   "world.json": 1896
  },
- "report": "report/qualita/2026-12-05.md",
+ "report": "report/qualita/2026-12-06.md",
  "errors": []
 }
