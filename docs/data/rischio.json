@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-07T16:26Z",
- "data_riferimento": "2026-12-07",
+ "aggiornato": "2026-12-09T18:42Z",
+ "data_riferimento": "2026-12-09",
  "metodo": "report/metodo-rischio.md",
  "nota": "Cruscotto del rischio: probabilità di disruption (1–5) × impatto (1–5) = punteggio 1–25. Ogni indicatore ha valore, soglie, stato, fonte e data. È una valutazione con regole esplicite, non una previsione: vedi il metodo per cosa il punteggio NON dice.",
  "regole": {
@@ -40,15 +40,15 @@
   },
   {
    "file": "eventi.json",
-   "aggiornato": "2026-12-07T16:18Z"
+   "aggiornato": "2026-12-09T18:32Z"
   },
   {
    "file": "gas-italia.json",
-   "aggiornato": "2026-12-07T16:17Z"
+   "aggiornato": "2026-12-09T18:30Z"
   },
   {
    "file": "gpr.json",
-   "aggiornato": "2026-12-07T16:01Z"
+   "aggiornato": "2026-12-09T18:17Z"
   },
   {
    "file": "ibrido.json",
@@ -56,11 +56,11 @@
   },
   {
    "file": "navi.json",
-   "aggiornato": "2026-12-07T16:16Z"
+   "aggiornato": "2026-12-09T18:30Z"
   },
   {
    "file": "noli.json",
-   "aggiornato": "2026-12-07T16:01Z"
+   "aggiornato": "2026-12-09T18:17Z"
   },
   {
    "file": "paesi.json",
@@ -68,19 +68,19 @@
   },
   {
    "file": "portwatch.json",
-   "aggiornato": "2026-12-07T16:01Z"
+   "aggiornato": "2026-12-09T18:17Z"
   },
   {
    "file": "prezzi.json",
-   "aggiornato": "2026-12-05T02:58Z"
+   "aggiornato": "2026-12-09T05:57Z"
   },
   {
    "file": "scorte.json",
-   "aggiornato": "2026-12-07T16:05Z"
+   "aggiornato": "2026-12-09T18:19Z"
   },
   {
    "file": "ucraina-storico.json",
-   "aggiornato": "2026-12-07T16:18Z"
+   "aggiornato": "2026-12-09T18:31Z"
   }
  ],
  "unita": [
@@ -96,9 +96,9 @@
    "livello": "critico",
    "tendenza": "stabile",
    "punteggio_7g_fa": 22.5,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
-   "regola_disruption": "Transiti, Stretto di Hormuz (media 7 gg): 1,7 navi/g contro 85,5 (media del 2025, prima della guerra): -98,0%",
+   "regola_disruption": "Transiti, Stretto di Hormuz (media 7 gg): 2,7 navi/g contro 85,5 (media del 2025, prima della guerra): -96,8%",
    "copertura": 1.0,
    "pesi_usati": {
     "probabilita": {
@@ -118,9 +118,9 @@
     {
      "nome": "Transiti, Stretto di Hormuz (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -98.0,
+     "valore": -96.83,
      "unita": "% sul riferimento",
-     "testo": "1,7 navi/g contro 85,5 (media del 2025, prima della guerra): -98,0%",
+     "testo": "2,7 navi/g contro 85,5 (media del 2025, prima della guerra): -96,8%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -131,11 +131,11 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": true,
-     "media7": 1.7,
+     "media7": 2.7,
      "riferimento": 85.5,
      "peso": 0.35,
      "punti": 5,
@@ -145,10 +145,10 @@
     {
      "nome": "Eventi entro 150 km (ultimi 30 gg)",
      "gruppo": "minaccia",
-     "valore": 10,
+     "valore": 0,
      "unita": "eventi",
-     "testo": "10 eventi: 2026-11-08 Raid USA a Qeshm (Nariman); 2026-11-08 Tre petroliere, rivendicazione; 2026-11-07 Esplosioni a Qeshm",
-     "stato": "rosso",
+     "testo": "0 eventi",
+     "stato": "verde",
      "soglie": {
       "verde": "meno di 1",
       "giallo": "1–2",
@@ -157,16 +157,12 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
-     "ids": [
-      "X-20261109-10",
-      "X-20261109-09",
-      "X-20261108-06"
-     ],
+     "ids": [],
      "peso": 0.3,
-     "punti": 5,
+     "punti": 1,
      "asse": "probabilita",
      "domanda": "Ci sono attacchi o incidenti vicino?"
     },
@@ -196,9 +192,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -10.27,
+     "valore": -12.69,
      "unita": "% sulla media 90 gg",
-     "testo": "91,44 USD/barile contro 101,90 di media 90 gg: -10,3%",
+     "testo": "88,45 USD/barile contro 101,31 di media 90 gg: -12,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -208,7 +204,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.067,
@@ -219,9 +215,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -3.62,
+     "valore": -9.82,
      "unita": "% sulla media 90 gg",
-     "testo": "80,88 EUR/MWh contro 83,92 di media 90 gg: -3,6%",
+     "testo": "75,56 EUR/MWh contro 83,79 di media 90 gg: -9,8%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -231,7 +227,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.067,
@@ -380,9 +376,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 44.55,
+     "valore": 42.8,
      "unita": "% su un anno",
-     "testo": "91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -392,7 +388,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.1,
@@ -403,9 +399,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 198.56,
+     "valore": 174.86,
      "unita": "% su un anno",
-     "testo": "80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -415,7 +411,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.1,
@@ -424,12 +420,12 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La disruption è già in corso (Transiti, Stretto di Hormuz (media 7 gg): 1,7 navi/g contro 85,5 (media del 2025, prima della guerra): -98,0%): per regola la probabilità è 5. L'impatto (4,5/5) è alto per «Mancanza di alternative» (4/5: gli oleodotti di aggiramento portano al massimo 5,5–7 mb/g; il GNL non ha alternative); «Peso di ciò che passa» (5/5: circa 20 mb/g di petrolio (un quarto del petrolio via mare) e il 20% del GNL mondiale nel 2025). Rispetto a 7 giorni fa il punteggio è stabile (22,5 → 22,5).",
+   "perche": "La disruption è già in corso (Transiti, Stretto di Hormuz (media 7 gg): 2,7 navi/g contro 85,5 (media del 2025, prima della guerra): -96,8%): per regola la probabilità è 5. L'impatto (4,5/5) è alto per «Mancanza di alternative» (4/5: gli oleodotti di aggiramento portano al massimo 5,5–7 mb/g; il GNL non ha alternative); «Peso di ciò che passa» (5/5: circa 20 mb/g di petrolio (un quarto del petrolio via mare) e il 20% del GNL mondiale nel 2025). Rispetto a 7 giorni fa il punteggio è stabile (22,5 → 22,5).",
    "cosa_osservare": [
     "Fine della disruption: «Transiti, Stretto di Hormuz (media 7 gg)» sopra −30% del riferimento (circa 59,8 navi/g) per due settimane di fila.",
     "Scorte petrolifere di emergenza Italia – giorni contro la media 5 anni: 77,9 giorni equivalenti il 2026-09-01 contro 89,7 di media 5 anni: -13,1%.",
     "Strategic Petroleum Reserve (SPR) USA contro la media 5 anni: 270,5 milioni di barili il 2026-11-27 contro 429,3 di media 5 anni: -37,0%.",
-    "In agenda il 2026-12-08: EIA: Short-Term Energy Outlook (STEO) (calendario.json).",
+    "In agenda il 2026-12-09: EIA: rapporto settimanale sul petrolio (WPSR), scorte USA (calendario.json).",
     "Scenari a 3 mesi: oggi i segnali sono più coerenti con lo scenario «Stallo armato» (raccolta/rischio/scenari.json)."
    ],
    "esposti": [
@@ -467,9 +463,9 @@
    "livello": "alto",
    "tendenza": "stabile",
    "punteggio_7g_fa": 19.0,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
-   "regola_disruption": "Transiti, Bab el-Mandeb (media 7 gg): 25,4 navi/g contro 74,6 (media gen.–ott. 2023, prima degli attacchi houthi): -65,9%",
+   "regola_disruption": "Transiti, Bab el-Mandeb (media 7 gg): 30,0 navi/g contro 74,6 (media gen.–ott. 2023, prima degli attacchi houthi): -59,8%",
    "copertura": 1.0,
    "pesi_usati": {
     "probabilita": {
@@ -489,9 +485,9 @@
     {
      "nome": "Transiti, Bab el-Mandeb (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -65.91,
+     "valore": -59.78,
      "unita": "% sul riferimento",
-     "testo": "25,4 navi/g contro 74,6 (media gen.–ott. 2023, prima degli attacchi houthi): -65,9%",
+     "testo": "30,0 navi/g contro 74,6 (media gen.–ott. 2023, prima degli attacchi houthi): -59,8%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -502,11 +498,11 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": true,
-     "media7": 25.4,
+     "media7": 30.0,
      "riferimento": 74.6,
      "peso": 0.35,
      "punti": 5,
@@ -528,7 +524,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -563,9 +559,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -10.27,
+     "valore": -12.69,
      "unita": "% sulla media 90 gg",
-     "testo": "91,44 USD/barile contro 101,90 di media 90 gg: -10,3%",
+     "testo": "88,45 USD/barile contro 101,31 di media 90 gg: -12,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -575,7 +571,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -678,9 +674,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 44.55,
+     "valore": 42.8,
      "unita": "% su un anno",
-     "testo": "91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -690,7 +686,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -699,7 +695,7 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La disruption è già in corso (Transiti, Bab el-Mandeb (media 7 gg): 25,4 navi/g contro 74,6 (media gen.–ott. 2023, prima degli attacchi houthi): -65,9%): per regola la probabilità è 5. L'impatto (3,8/5) è alto per «Peso di ciò che passa» (4/5: 8,1 mb/g nel 2° trimestre 2026 per il greggio saudita deviato a Yanbu; con Suez circa il 12% del petrolio via mare); «Petrolio Brent contro un anno prima» (91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (19,0 → 19,0).",
+   "perche": "La disruption è già in corso (Transiti, Bab el-Mandeb (media 7 gg): 30,0 navi/g contro 74,6 (media gen.–ott. 2023, prima degli attacchi houthi): -59,8%): per regola la probabilità è 5. L'impatto (3,8/5) è alto per «Peso di ciò che passa» (4/5: 8,1 mb/g nel 2° trimestre 2026 per il greggio saudita deviato a Yanbu; con Suez circa il 12% del petrolio via mare); «Petrolio Brent contro un anno prima» (88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (19,0 → 19,0).",
    "cosa_osservare": [
     "Fine della disruption: «Transiti, Bab el-Mandeb (media 7 gg)» sopra −30% del riferimento (circa 52,2 navi/g) per due settimane di fila.",
     "Scorte petrolifere di emergenza Italia – giorni contro la media 5 anni: 77,9 giorni equivalenti il 2026-09-01 contro 89,7 di media 5 anni: -13,1%."
@@ -737,7 +733,7 @@
    "livello": "medio",
    "tendenza": "in aumento",
    "punteggio_7g_fa": 9.1,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -759,9 +755,9 @@
     {
      "nome": "Transiti, Canale di Suez (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -42.77,
+     "valore": -35.39,
      "unita": "% sul riferimento",
-     "testo": "42,1 navi/g contro 73,6 (media gen.–ott. 2023, prima degli attacchi houthi): -42,8%",
+     "testo": "47,6 navi/g contro 73,6 (media gen.–ott. 2023, prima degli attacchi houthi): -35,4%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -772,11 +768,11 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 42.1,
+     "media7": 47.6,
      "riferimento": 73.6,
      "peso": 0.35,
      "punti": 5,
@@ -798,7 +794,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -833,9 +829,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -10.27,
+     "valore": -12.69,
      "unita": "% sulla media 90 gg",
-     "testo": "91,44 USD/barile contro 101,90 di media 90 gg: -10,3%",
+     "testo": "88,45 USD/barile contro 101,31 di media 90 gg: -12,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -845,7 +841,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -948,9 +944,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 44.55,
+     "valore": 42.8,
      "unita": "% su un anno",
-     "testo": "91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -960,7 +956,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -969,9 +965,9 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (2,8/5) è spinta da «Transiti, Canale di Suez (media 7 gg)» (42,1 navi/g contro 73,6 (media gen.–ott. 2023, prima degli attacchi houthi): -42,8%) e da «Premio del nolo Shanghai–Genova su Shanghai–Rotterdam (Drewry WCI)» (Genova 5.577 $ contro Rotterdam 3.994 $ per FEU: +39,6%). L'impatto (3,8/5) è alto per «Peso di ciò che passa» (4/5: dal 12 al 15% del commercio mondiale; principale via Asia–Mediterraneo per i porti italiani); «Petrolio Brent contro un anno prima» (91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è in aumento (9,1 → 10,6).",
+   "perche": "La probabilità (2,8/5) è spinta da «Transiti, Canale di Suez (media 7 gg)» (47,6 navi/g contro 73,6 (media gen.–ott. 2023, prima degli attacchi houthi): -35,4%) e da «Premio del nolo Shanghai–Genova su Shanghai–Rotterdam (Drewry WCI)» (Genova 5.577 $ contro Rotterdam 3.994 $ per FEU: +39,6%). L'impatto (3,8/5) è alto per «Peso di ciò che passa» (4/5: dal 12 al 15% del commercio mondiale; principale via Asia–Mediterraneo per i porti italiani); «Petrolio Brent contro un anno prima» (88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è in aumento (9,1 → 10,6).",
    "cosa_osservare": [
-    "Transiti, Canale di Suez (media 7 gg): oggi -42,8%; sotto −50% scatta la regola della disruption in corso.",
+    "Transiti, Canale di Suez (media 7 gg): oggi -35,4%; sotto −50% scatta la regola della disruption in corso.",
     "Scorte petrolifere di emergenza Italia – giorni contro la media 5 anni: 77,9 giorni equivalenti il 2026-09-01 contro 89,7 di media 5 anni: -13,1%."
    ],
    "esposti": [
@@ -999,13 +995,13 @@
    "tipo": "passaggio",
    "lat": 9.15,
    "lon": -79.75,
-   "probabilita": 2.1,
+   "probabilita": 1.9,
    "impatto": 1.6,
-   "punteggio": 3.4,
+   "punteggio": 3.0,
    "livello": "basso",
-   "tendenza": "in aumento",
-   "punteggio_7g_fa": 1.9,
-   "data_7g_fa": "2026-11-30",
+   "tendenza": "stabile",
+   "punteggio_7g_fa": 3.0,
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -1027,9 +1023,9 @@
     {
      "nome": "Transiti, Canale di Panama (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -20.59,
+     "valore": -18.41,
      "unita": "% sul riferimento",
-     "testo": "27,0 navi/g contro 34,0 (stessi 7 giorni di un anno prima): -20,6%",
+     "testo": "27,9 navi/g contro 34,1 (stessi 7 giorni di un anno prima): -18,4%",
      "stato": "giallo",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -1040,12 +1036,12 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 27.0,
-     "riferimento": 34.0,
+     "media7": 27.9,
+     "riferimento": 34.1,
      "peso": 0.35,
      "punti": 3,
      "asse": "probabilita",
@@ -1066,7 +1062,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -1101,10 +1097,10 @@
     {
      "nome": "Gas Henry Hub (USA) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": 15.09,
+     "valore": 14.61,
      "unita": "% sulla media 90 gg",
-     "testo": "3,55 USD/MMBtu contro 3,09 di media 90 gg: +15,1%",
-     "stato": "rosso",
+     "testo": "3,58 USD/MMBtu contro 3,12 di media 90 gg: +14,6%",
+     "stato": "giallo",
      "soglie": {
       "verde": "meno di +5%",
       "giallo": "+5% / +15%",
@@ -1113,11 +1109,11 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/NG%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
-     "punti": 5,
+     "punti": 3,
      "asse": "probabilita",
      "domanda": "Il mercato lo prezza?"
     },
@@ -1216,9 +1212,9 @@
     {
      "nome": "Gas Henry Hub (USA) contro un anno prima",
      "gruppo": "costo",
-     "valore": -29.82,
+     "valore": -21.8,
      "unita": "% su un anno",
-     "testo": "3,55 USD/MMBtu, -29,8% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "3,58 USD/MMBtu, -21,8% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +10%",
@@ -1228,7 +1224,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/NG%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -1237,9 +1233,10 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (2,1/5) è spinta da «Transiti, Canale di Panama (media 7 gg)» (27,0 navi/g contro 34,0 (stessi 7 giorni di un anno prima): -20,6%) e da «Gas Henry Hub (USA) contro la media 90 gg» (3,55 USD/MMBtu contro 3,09 di media 90 gg: +15,1%). L'impatto è contenuto (1,6/5): nessuna voce di impatto è in rosso. Rispetto a 7 giorni fa il punteggio è in aumento (1,9 → 3,4).",
+   "perche": "La probabilità (1,9/5) è spinta da «Transiti, Canale di Panama (media 7 gg)» (27,9 navi/g contro 34,1 (stessi 7 giorni di un anno prima): -18,4%) e da «Gas Henry Hub (USA) contro la media 90 gg» (3,58 USD/MMBtu contro 3,12 di media 90 gg: +14,6%). L'impatto è contenuto (1,6/5): nessuna voce di impatto è in rosso. Rispetto a 7 giorni fa il punteggio è stabile (3,0 → 3,0).",
    "cosa_osservare": [
-    "Transiti, Canale di Panama (media 7 gg): oggi -20,6%; sotto −50% scatta la regola della disruption in corso."
+    "Transiti, Canale di Panama (media 7 gg): oggi -18,4%; sotto −50% scatta la regola della disruption in corso.",
+    "Gas Henry Hub (USA) contro la media 90 gg: oggi 3,58 USD/MMBtu contro 3,12 di media 90 gg: +14,6%; diventa rosso con oltre +15%."
    ],
    "esposti": [
     "Stati Uniti (container, soia e mais)",
@@ -1270,7 +1267,7 @@
    "livello": "medio",
    "tendenza": "stabile",
    "punteggio_7g_fa": 7.7,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -1292,9 +1289,9 @@
     {
      "nome": "Transiti, Stretto di Malacca (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -4.46,
+     "valore": -9.23,
      "unita": "% sul riferimento",
-     "testo": "214,3 navi/g contro 224,3 (stessi 7 giorni di un anno prima): -4,5%",
+     "testo": "219,1 navi/g contro 241,4 (stessi 7 giorni di un anno prima): -9,2%",
      "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -1305,12 +1302,12 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 214.3,
-     "riferimento": 224.3,
+     "media7": 219.1,
+     "riferimento": 241.4,
      "peso": 0.35,
      "punti": 1,
      "asse": "probabilita",
@@ -1319,9 +1316,9 @@
     {
      "nome": "Eventi entro 150 km (ultimi 30 gg)",
      "gruppo": "minaccia",
-     "valore": 3,
+     "valore": 4,
      "unita": "eventi",
-     "testo": "3 eventi: 2026-12-03 Robbery: Patron; 2026-11-20 Robbery: Delta Maria; 2026-11-10 Robbery: Salsa",
+     "testo": "4 eventi: 2026-12-07 Robbery: Aquila; 2026-12-03 Robbery: Patron; 2026-11-20 Robbery: Delta Maria",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di 1",
@@ -1331,13 +1328,13 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [
+      "EV-RECAAP-2026-12-07-aquila",
       "EV-RECAAP-2026-12-03-patron",
-      "EV-RECAAP-2026-11-20-delta-maria",
-      "EV-RECAAP-2026-11-10-salsa"
+      "EV-RECAAP-2026-11-20-delta-maria"
      ],
      "peso": 0.3,
      "punti": 5,
@@ -1370,9 +1367,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -10.27,
+     "valore": -12.69,
      "unita": "% sulla media 90 gg",
-     "testo": "91,44 USD/barile contro 101,90 di media 90 gg: -10,3%",
+     "testo": "88,45 USD/barile contro 101,31 di media 90 gg: -12,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -1382,7 +1379,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -1485,9 +1482,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 44.55,
+     "valore": 42.8,
      "unita": "% su un anno",
-     "testo": "91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -1497,7 +1494,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -1506,7 +1503,7 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (2,2/5) è spinta da «Eventi entro 150 km (ultimi 30 gg)» (3 eventi: 2026-12-03 Robbery: Patron; 2026-11-20 Robbery: Delta Maria; 2026-11-10 Robbery: Salsa). L'impatto (3,5/5) è alto per «Peso di ciò che passa» (4/5: 23,2 mb/g di petrolio (29% del petrolio via mare); con lo Stretto di Taiwan quasi metà del commercio via mare); «Petrolio Brent contro un anno prima» (91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (7,7 → 7,7).",
+   "perche": "La probabilità (2,2/5) è spinta da «Eventi entro 150 km (ultimi 30 gg)» (4 eventi: 2026-12-07 Robbery: Aquila; 2026-12-03 Robbery: Patron; 2026-11-20 Robbery: Delta Maria). L'impatto (3,5/5) è alto per «Peso di ciò che passa» (4/5: 23,2 mb/g di petrolio (29% del petrolio via mare); con lo Stretto di Taiwan quasi metà del commercio via mare); «Petrolio Brent contro un anno prima» (88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (7,7 → 7,7).",
    "cosa_osservare": [
     "Scorte petrolifere di emergenza Italia – giorni contro la media 5 anni: 77,9 giorni equivalenti il 2026-09-01 contro 89,7 di media 5 anni: -13,1%."
    ],
@@ -1537,11 +1534,11 @@
    "impatto": 3.3,
    "punteggio": 16.5,
    "livello": "alto",
-   "tendenza": "in aumento",
-   "punteggio_7g_fa": 11.9,
-   "data_7g_fa": "2026-11-30",
+   "tendenza": "stabile",
+   "punteggio_7g_fa": 16.5,
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
-   "regola_disruption": "Transiti, Bosforo (media 7 gg): 43,4 navi/g contro 103,7 (stessi 7 giorni di un anno prima): -58,1%",
+   "regola_disruption": "Transiti, Bosforo (media 7 gg): 35,6 navi/g contro 84,7 (stessi 7 giorni di un anno prima): -58,0%",
    "copertura": 1.0,
    "pesi_usati": {
     "probabilita": {
@@ -1561,9 +1558,9 @@
     {
      "nome": "Transiti, Bosforo (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -58.13,
+     "valore": -58.01,
      "unita": "% sul riferimento",
-     "testo": "43,4 navi/g contro 103,7 (stessi 7 giorni di un anno prima): -58,1%",
+     "testo": "35,6 navi/g contro 84,7 (stessi 7 giorni di un anno prima): -58,0%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -1574,12 +1571,12 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": true,
-     "media7": 43.4,
-     "riferimento": 103.7,
+     "media7": 35.6,
+     "riferimento": 84.7,
      "peso": 0.35,
      "punti": 5,
      "asse": "probabilita",
@@ -1588,10 +1585,10 @@
     {
      "nome": "Eventi entro 150 km (ultimi 30 gg)",
      "gruppo": "minaccia",
-     "valore": 2,
+     "valore": 0,
      "unita": "eventi",
-     "testo": "2 eventi: 2026-11-08 Rete elettrica, Odesa; 2026-11-07 Nave colpita, Mar Nero",
-     "stato": "giallo",
+     "testo": "0 eventi",
+     "stato": "verde",
      "soglie": {
       "verde": "meno di 1",
       "giallo": "1–2",
@@ -1600,15 +1597,12 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
-     "ids": [
-      "X-20261108-16",
-      "GI-20261107-09"
-     ],
+     "ids": [],
      "peso": 0.3,
-     "punti": 3,
+     "punti": 1,
      "asse": "probabilita",
      "domanda": "Ci sono attacchi o incidenti vicino?"
     },
@@ -1661,9 +1655,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -10.27,
+     "valore": -12.69,
      "unita": "% sulla media 90 gg",
-     "testo": "91,44 USD/barile contro 101,90 di media 90 gg: -10,3%",
+     "testo": "88,45 USD/barile contro 101,31 di media 90 gg: -12,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -1673,7 +1667,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -1776,9 +1770,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 44.55,
+     "valore": 42.8,
      "unita": "% su un anno",
-     "testo": "91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -1788,7 +1782,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -1797,10 +1791,9 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La disruption è già in corso (Transiti, Bosforo (media 7 gg): 43,4 navi/g contro 103,7 (stessi 7 giorni di un anno prima): -58,1%): per regola la probabilità è 5. L'impatto (3,3/5) è alto per «Mancanza di alternative» (4/5: per il greggio CPC non c'è un'alternativa vera); «Petrolio Brent contro un anno prima» (91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è in aumento (11,9 → 16,5).",
+   "perche": "La disruption è già in corso (Transiti, Bosforo (media 7 gg): 35,6 navi/g contro 84,7 (stessi 7 giorni di un anno prima): -58,0%): per regola la probabilità è 5. L'impatto (3,3/5) è alto per «Mancanza di alternative» (4/5: per il greggio CPC non c'è un'alternativa vera); «Petrolio Brent contro un anno prima» (88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (16,5 → 16,5).",
    "cosa_osservare": [
-    "Fine della disruption: «Transiti, Bosforo (media 7 gg)» sopra −30% del riferimento (circa 72,6 navi/g) per due settimane di fila.",
-    "Eventi entro 150 km (ultimi 30 gg): oggi 2 eventi: 2026-11-08 Rete elettrica, Odesa; 2026-11-07 Nave colpita, Mar Nero; diventa rosso con 3 o più.",
+    "Fine della disruption: «Transiti, Bosforo (media 7 gg)» sopra −30% del riferimento (circa 59,3 navi/g) per due settimane di fila.",
     "Scorte petrolifere di emergenza Italia – giorni contro la media 5 anni: 77,9 giorni equivalenti il 2026-09-01 contro 89,7 di media 5 anni: -13,1%.",
     "In agenda il 2026-12-17: Consiglio europeo, Bruxelles (17-18 dicembre) (calendario.json)."
    ],
@@ -1834,9 +1827,9 @@
    "impatto": 4.2,
    "punteggio": 5.9,
    "livello": "basso",
-   "tendenza": "in calo",
-   "punteggio_7g_fa": 8.0,
-   "data_7g_fa": "2026-11-30",
+   "tendenza": "stabile",
+   "punteggio_7g_fa": 5.0,
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -1858,9 +1851,9 @@
     {
      "nome": "Transiti, Stretto di Gibilterra (media 7 gg)",
      "gruppo": "flussi",
-     "valore": 1.6,
+     "valore": -1.77,
      "unita": "% sul riferimento",
-     "testo": "135,9 navi/g contro 133,7 (stessi 7 giorni di un anno prima): +1,6%",
+     "testo": "134,7 navi/g contro 137,1 (stessi 7 giorni di un anno prima): -1,8%",
      "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -1871,12 +1864,12 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 135.9,
-     "riferimento": 133.7,
+     "media7": 134.7,
+     "riferimento": 137.1,
      "peso": 0.35,
      "punti": 1,
      "asse": "probabilita",
@@ -1897,7 +1890,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -1932,9 +1925,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -3.62,
+     "valore": -9.82,
      "unita": "% sulla media 90 gg",
-     "testo": "80,88 EUR/MWh contro 83,92 di media 90 gg: -3,6%",
+     "testo": "75,56 EUR/MWh contro 83,79 di media 90 gg: -9,8%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -1944,7 +1937,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -2024,9 +2017,9 @@
     {
      "nome": "Stoccaggi gas Italia – riempimento contro la media 5 anni",
      "gruppo": "scorte",
-     "valore": -7.8,
+     "valore": -8.0,
      "unita": "% sulla media 5 anni",
-     "testo": "79,5 % il 2026-12-05 contro 86,1 di media 5 anni: -7,8%",
+     "testo": "78,5 % il 2026-12-07 contro 85,3 di media 5 anni: -8,0%",
      "stato": "giallo",
      "soglie": {
       "verde": "≥ −5% sulla media 5 anni",
@@ -2036,7 +2029,7 @@
      "fonte": "GIE AGSI+",
      "link": "https://agsi.gie.eu/",
      "file": "scorte.json",
-     "data": "2026-12-05",
+     "data": "2026-12-07",
      "tipo": "dato",
      "nota": "Obiettivo UE 90% fra 1 ottobre e 1 dicembre (con deroghe).",
      "peso": 0.25,
@@ -2047,9 +2040,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 198.56,
+     "valore": 174.86,
      "unita": "% su un anno",
-     "testo": "80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -2059,7 +2052,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -2068,9 +2061,9 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (1,4/5) è spinta da «Nolo Cina–Mediterraneo (FBX13): variazione settimanale» (6.663 (USD per container da 40 piedi), +20,0% sulla settimana). L'impatto (4,2/5) è alto per «Peso di ciò che passa» (4/5: 132–135 transiti al giorno; porta del GNL statunitense che ha sostituito quello qatarino in Italia); «Mancanza di alternative» (5/5: nessuna alternativa marittima per il Mediterraneo occidentale). Rispetto a 7 giorni fa il punteggio è in calo (8,0 → 5,9).",
+   "perche": "La probabilità (1,4/5) è spinta da «Nolo Cina–Mediterraneo (FBX13): variazione settimanale» (6.663 (USD per container da 40 piedi), +20,0% sulla settimana). L'impatto (4,2/5) è alto per «Peso di ciò che passa» (4/5: 132–135 transiti al giorno; porta del GNL statunitense che ha sostituito quello qatarino in Italia); «Mancanza di alternative» (5/5: nessuna alternativa marittima per il Mediterraneo occidentale). Rispetto a 7 giorni fa il punteggio è stabile (5,0 → 5,9).",
    "cosa_osservare": [
-    "Stoccaggi gas Italia – riempimento contro la media 5 anni: 79,5 % il 2026-12-05 contro 86,1 di media 5 anni: -7,8%."
+    "Stoccaggi gas Italia – riempimento contro la media 5 anni: 78,5 % il 2026-12-07 contro 85,3 di media 5 anni: -8,0%."
    ],
    "esposti": [
     "Italia e Spagna: GNL atlantico e container",
@@ -2095,13 +2088,13 @@
    "tipo": "passaggio",
    "lat": 55.5,
    "lon": 11.3,
-   "probabilita": 2.3,
+   "probabilita": 1.6,
    "impatto": 4.1,
-   "punteggio": 9.4,
+   "punteggio": 6.6,
    "livello": "medio",
-   "tendenza": "stabile",
+   "tendenza": "in calo",
    "punteggio_7g_fa": 9.4,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -2123,10 +2116,10 @@
     {
      "nome": "Transiti, Stretti danesi (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -24.42,
+     "valore": -1.53,
      "unita": "% sul riferimento",
-     "testo": "37,1 navi/g contro 49,1 (stessi 7 giorni di un anno prima): -24,4%",
-     "stato": "giallo",
+     "testo": "45,9 navi/g contro 46,6 (stessi 7 giorni di un anno prima): -1,5%",
+     "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
       "giallo": "tra −10% e −30%",
@@ -2136,14 +2129,14 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 37.1,
-     "riferimento": 49.1,
+     "media7": 45.9,
+     "riferimento": 46.6,
      "peso": 0.35,
-     "punti": 3,
+     "punti": 1,
      "asse": "probabilita",
      "domanda": "I flussi calano?"
     },
@@ -2162,7 +2155,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -2174,9 +2167,9 @@
     {
      "nome": "Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)",
      "gruppo": "minaccia",
-     "valore": 39,
+     "valore": 34,
      "unita": "navi",
-     "testo": "39 navi nella fotografia AIS di oggi",
+     "testo": "34 navi nella fotografia AIS di oggi",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di 10",
@@ -2186,7 +2179,7 @@
      "fonte": "Digitraffic (Fintraffic), aisstream.io; incrocio con liste sanzioni",
      "link": "https://www.digitraffic.fi/",
      "file": "navi.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Fotografia di un momento, non una media; copertura buona solo nel Golfo di Finlandia. Le soglie sono una valutazione da ricalibrare con lo storico. Rischio: ancore trascinate su cavi e condotte.",
      "peso": 0.15,
@@ -2220,9 +2213,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -10.27,
+     "valore": -12.69,
      "unita": "% sulla media 90 gg",
-     "testo": "91,44 USD/barile contro 101,90 di media 90 gg: -10,3%",
+     "testo": "88,45 USD/barile contro 101,31 di media 90 gg: -12,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -2232,7 +2225,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -2335,9 +2328,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 44.55,
+     "valore": 42.8,
      "unita": "% su un anno",
-     "testo": "91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -2347,7 +2340,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -2356,9 +2349,8 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (2,3/5) è spinta da «Transiti, Stretti danesi (media 7 gg)» (37,1 navi/g contro 49,1 (stessi 7 giorni di un anno prima): -24,4%) e da «Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)» (39 navi nella fotografia AIS di oggi). L'impatto (4,1/5) è alto per «Mancanza di alternative» (4/5: il petrolio russo del Baltico non ha alternative marittime); «Petrolio Brent contro un anno prima» (91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (9,4 → 9,4).",
+   "perche": "La probabilità (1,6/5) è spinta da «Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)» (34 navi nella fotografia AIS di oggi). L'impatto (4,1/5) è alto per «Mancanza di alternative» (4/5: il petrolio russo del Baltico non ha alternative marittime); «Petrolio Brent contro un anno prima» (88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è in calo (9,4 → 6,6).",
    "cosa_osservare": [
-    "Transiti, Stretti danesi (media 7 gg): oggi -24,4%; sotto −50% scatta la regola della disruption in corso.",
     "Strategic Petroleum Reserve (SPR) USA contro la media 5 anni: 270,5 milioni di barili il 2026-11-27 contro 429,3 di media 5 anni: -37,0%.",
     "Scorte petrolifere di emergenza Paesi Bassi – giorni contro la media 5 anni: 78,6 giorni equivalenti il 2026-09-01 contro 99,8 di media 5 anni: -21,3%.",
     "In agenda il 2026-12-17: Consiglio europeo, Bruxelles (17-18 dicembre) (calendario.json).",
@@ -2396,7 +2388,7 @@
    "livello": "basso",
    "tendenza": "in calo",
    "punteggio_7g_fa": 6.2,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 0.78,
@@ -2416,9 +2408,9 @@
     {
      "nome": "Transiti, Stretto di Taiwan (media 7 gg)",
      "gruppo": "flussi",
-     "valore": 0.9,
+     "valore": 3.33,
      "unita": "% sul riferimento",
-     "testo": "223,0 navi/g contro 221,0 (stessi 7 giorni di un anno prima): +0,9%",
+     "testo": "234,9 navi/g contro 227,3 (stessi 7 giorni di un anno prima): +3,3%",
      "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -2429,12 +2421,12 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 223.0,
-     "riferimento": 221.0,
+     "media7": 234.9,
+     "riferimento": 227.3,
      "peso": 0.35,
      "punti": 1,
      "asse": "probabilita",
@@ -2455,7 +2447,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -2479,7 +2471,7 @@
      "fonte": "Stampa e operatori, curati dall'agente CAVI",
      "link": "",
      "file": "cavi-incidenti.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Raggio 300 km. La causa è spesso solo un'ipotesi: un guasto naturale conta come un sabotaggio.",
      "peso": 0.15,
@@ -2635,7 +2627,7 @@
    "livello": "medio",
    "tendenza": "stabile",
    "punteggio_7g_fa": 6.1,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -2657,9 +2649,9 @@
     {
      "nome": "Transiti, Capo di Buona Speranza (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -22.48,
+     "valore": -18.52,
      "unita": "% sul riferimento",
-     "testo": "71,4 navi/g contro 92,1 (stessi 7 giorni di un anno prima): -22,5%",
+     "testo": "69,1 navi/g contro 84,9 (stessi 7 giorni di un anno prima): -18,5%",
      "stato": "giallo",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -2670,12 +2662,12 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 71.4,
-     "riferimento": 92.1,
+     "media7": 69.1,
+     "riferimento": 84.9,
      "peso": 0.35,
      "punti": 3,
      "asse": "probabilita",
@@ -2696,7 +2688,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -2731,9 +2723,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -10.27,
+     "valore": -12.69,
      "unita": "% sulla media 90 gg",
-     "testo": "91,44 USD/barile contro 101,90 di media 90 gg: -10,3%",
+     "testo": "88,45 USD/barile contro 101,31 di media 90 gg: -12,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -2743,7 +2735,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -2846,9 +2838,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 44.55,
+     "valore": 42.8,
      "unita": "% su un anno",
-     "testo": "91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -2858,7 +2850,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -2867,9 +2859,9 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (2,1/5) è spinta da «Transiti, Capo di Buona Speranza (media 7 gg)» (71,4 navi/g contro 92,1 (stessi 7 giorni di un anno prima): -22,5%) e da «Nolo Cina–Nord Europa (FBX11): variazione settimanale» (4.071 (USD per container da 40 piedi), +15,6% sulla settimana). L'impatto (3,2/5) è alto per «Petrolio Brent contro un anno prima» (91,44 USD/barile, +44,5% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (6,1 → 6,7).",
+   "perche": "La probabilità (2,1/5) è spinta da «Transiti, Capo di Buona Speranza (media 7 gg)» (69,1 navi/g contro 84,9 (stessi 7 giorni di un anno prima): -18,5%) e da «Nolo Cina–Nord Europa (FBX11): variazione settimanale» (4.071 (USD per container da 40 piedi), +15,6% sulla settimana). L'impatto (3,2/5) è alto per «Petrolio Brent contro un anno prima» (88,45 USD/barile, +42,8% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (6,1 → 6,7).",
    "cosa_osservare": [
-    "Transiti, Capo di Buona Speranza (media 7 gg): oggi -22,5%; sotto −50% scatta la regola della disruption in corso.",
+    "Transiti, Capo di Buona Speranza (media 7 gg): oggi -18,5%; sotto −50% scatta la regola della disruption in corso.",
     "Scorte petrolifere di emergenza Italia – giorni contro la media 5 anni: 77,9 giorni equivalenti il 2026-09-01 contro 89,7 di media 5 anni: -13,1%."
    ],
    "esposti": [
@@ -2901,7 +2893,7 @@
    "livello": "basso",
    "tendenza": "stabile",
    "punteggio_7g_fa": 4.0,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -2923,9 +2915,9 @@
     {
      "nome": "Gas da Mazara e Gela (media 7 gg)",
      "gruppo": "flussi",
-     "valore": 3.94,
+     "valore": 0.27,
      "unita": "% sulla media annua",
-     "testo": "646,3 GWh/g contro una media annua di 621,7: +3,9%",
+     "testo": "624,7 GWh/g contro una media annua di 623,0: +0,3%",
      "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sulla media annua",
@@ -2936,11 +2928,11 @@
      "fonte": "ENTSOG Transparency Platform (dati Snam Rete Gas)",
      "link": "https://transparency.entsog.eu/",
      "file": "gas-italia.json",
-     "data": "2026-12-06",
+     "data": "2026-12-08",
      "tipo": "dato",
      "nota": "A settembre 2026 il TransMed scese a circa −37% senza causa documentata.",
      "disruption": false,
-     "media7": 646.3,
+     "media7": 624.7,
      "peso": 0.35,
      "punti": 1,
      "asse": "probabilita",
@@ -2961,7 +2953,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -2985,7 +2977,7 @@
      "fonte": "Stampa e operatori, curati dall'agente CAVI",
      "link": "",
      "file": "cavi-incidenti.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Raggio 300 km. La causa è spesso solo un'ipotesi: un guasto naturale conta come un sabotaggio.",
      "peso": 0.15,
@@ -3019,9 +3011,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -3.62,
+     "valore": -9.82,
      "unita": "% sulla media 90 gg",
-     "testo": "80,88 EUR/MWh contro 83,92 di media 90 gg: -3,6%",
+     "testo": "75,56 EUR/MWh contro 83,79 di media 90 gg: -9,8%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -3031,7 +3023,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -3088,9 +3080,9 @@
     {
      "nome": "Stoccaggi gas Italia – riempimento contro la media 5 anni",
      "gruppo": "scorte",
-     "valore": -7.8,
+     "valore": -8.0,
      "unita": "% sulla media 5 anni",
-     "testo": "79,5 % il 2026-12-05 contro 86,1 di media 5 anni: -7,8%",
+     "testo": "78,5 % il 2026-12-07 contro 85,3 di media 5 anni: -8,0%",
      "stato": "giallo",
      "soglie": {
       "verde": "≥ −5% sulla media 5 anni",
@@ -3100,7 +3092,7 @@
      "fonte": "GIE AGSI+",
      "link": "https://agsi.gie.eu/",
      "file": "scorte.json",
-     "data": "2026-12-05",
+     "data": "2026-12-07",
      "tipo": "dato",
      "nota": "Obiettivo UE 90% fra 1 ottobre e 1 dicembre (con deroghe).",
      "peso": 0.25,
@@ -3111,9 +3103,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 198.56,
+     "valore": 174.86,
      "unita": "% su un anno",
-     "testo": "80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -3123,7 +3115,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -3134,7 +3126,7 @@
    ],
    "perche": "Nessun indicatore anticipatore è in allerta: probabilità 1,0/5. L'impatto (4,0/5) è alto per «Peso di ciò che passa» (4/5: un terzo del gas italiano (TransMed), 29 cavi dati, il futuro ELMED); «Mancanza di alternative» (4/5: il gas algerino non ha un'altra via verso l'Italia: l'alternativa è altro GNL). Rispetto a 7 giorni fa il punteggio è stabile (4,0 → 4,0).",
    "cosa_osservare": [
-    "Stoccaggi gas Italia – riempimento contro la media 5 anni: 79,5 % il 2026-12-05 contro 86,1 di media 5 anni: -7,8%."
+    "Stoccaggi gas Italia – riempimento contro la media 5 anni: 78,5 % il 2026-12-07 contro 85,3 di media 5 anni: -8,0%."
    ],
    "esposti": [
     "Italia: gas, cavi dati (Mazara, Palermo, Catania)",
@@ -3167,9 +3159,9 @@
    "livello": "medio",
    "tendenza": "stabile",
    "punteggio_7g_fa": 9.5,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
-   "regola_disruption": "Transiti, Stretto di Kerch (media 7 gg): 0,4 navi/g contro 18,7 (stessi 7 giorni di un anno prima): -97,7%",
+   "regola_disruption": "Transiti, Stretto di Kerch (media 7 gg): 0,3 navi/g contro 11,4 (stessi 7 giorni di un anno prima): -97,5%",
    "copertura": 0.8,
    "pesi_usati": {
     "probabilita": {
@@ -3187,9 +3179,9 @@
     {
      "nome": "Transiti, Stretto di Kerch (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -97.71,
+     "valore": -97.5,
      "unita": "% sul riferimento",
-     "testo": "0,4 navi/g contro 18,7 (stessi 7 giorni di un anno prima): -97,7%",
+     "testo": "0,3 navi/g contro 11,4 (stessi 7 giorni di un anno prima): -97,5%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -3200,12 +3192,12 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": true,
-     "media7": 0.4,
-     "riferimento": 18.7,
+     "media7": 0.3,
+     "riferimento": 11.4,
      "peso": 0.438,
      "punti": 5,
      "asse": "probabilita",
@@ -3226,7 +3218,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -3351,9 +3343,9 @@
      "domanda": "Quanto cuscinetto c'è?"
     }
    ],
-   "perche": "La disruption è già in corso (Transiti, Stretto di Kerch (media 7 gg): 0,4 navi/g contro 18,7 (stessi 7 giorni di un anno prima): -97,7%): per regola la probabilità è 5. L'impatto è contenuto (1,9/5): nessuna voce di impatto è in rosso. Rispetto a 7 giorni fa il punteggio è stabile (9,5 → 9,5).",
+   "perche": "La disruption è già in corso (Transiti, Stretto di Kerch (media 7 gg): 0,3 navi/g contro 11,4 (stessi 7 giorni di un anno prima): -97,5%): per regola la probabilità è 5. L'impatto è contenuto (1,9/5): nessuna voce di impatto è in rosso. Rispetto a 7 giorni fa il punteggio è stabile (9,5 → 9,5).",
    "cosa_osservare": [
-    "Fine della disruption: «Transiti, Stretto di Kerch (media 7 gg)» sopra −30% del riferimento (circa 13,1 navi/g) per due settimane di fila.",
+    "Fine della disruption: «Transiti, Stretto di Kerch (media 7 gg)» sopra −30% del riferimento (circa 8,0 navi/g) per due settimane di fila.",
     "In agenda il 2026-12-17: Consiglio europeo, Bruxelles (17-18 dicembre) (calendario.json)."
    ],
    "esposti": [
@@ -3383,7 +3375,7 @@
    "livello": "basso",
    "tendenza": "stabile",
    "punteggio_7g_fa": 4.3,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -3405,9 +3397,9 @@
     {
      "nome": "Gas TransMed a Mazara del Vallo (media 7 gg)",
      "gruppo": "flussi",
-     "valore": 4.14,
+     "valore": 1.14,
      "unita": "% sulla media annua",
-     "testo": "633,7 GWh/g contro una media annua di 608,5: +4,1%",
+     "testo": "616,7 GWh/g contro una media annua di 609,8: +1,1%",
      "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sulla media annua",
@@ -3418,11 +3410,11 @@
      "fonte": "ENTSOG Transparency Platform (dati Snam Rete Gas)",
      "link": "https://transparency.entsog.eu/",
      "file": "gas-italia.json",
-     "data": "2026-12-06",
+     "data": "2026-12-08",
      "tipo": "dato",
      "nota": "A settembre 2026 il TransMed scese a circa −37% senza causa documentata.",
      "disruption": false,
-     "media7": 633.7,
+     "media7": 616.7,
      "peso": 0.35,
      "punti": 1,
      "asse": "probabilita",
@@ -3443,7 +3435,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -3467,7 +3459,7 @@
      "fonte": "Stampa e operatori, curati dall'agente CAVI",
      "link": "",
      "file": "cavi-incidenti.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Raggio 300 km. La causa è spesso solo un'ipotesi: un guasto naturale conta come un sabotaggio.",
      "peso": 0.15,
@@ -3501,9 +3493,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -3.62,
+     "valore": -9.82,
      "unita": "% sulla media 90 gg",
-     "testo": "80,88 EUR/MWh contro 83,92 di media 90 gg: -3,6%",
+     "testo": "75,56 EUR/MWh contro 83,79 di media 90 gg: -9,8%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -3513,7 +3505,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -3549,7 +3541,7 @@
      "gruppo": "peso",
      "valore": 34.4,
      "unita": "%",
-     "testo": "34,4% degli ingressi da gasdotti e GNL (222,5 TWh)",
+     "testo": "34,4% degli ingressi da gasdotti e GNL (222,9 TWh)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno del 10%",
@@ -3559,7 +3551,7 @@
      "fonte": "ENTSOG Transparency Platform (dati Snam)",
      "link": "https://transparency.entsog.eu/",
      "file": "gas-italia.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "",
      "peso": 0.175,
@@ -3593,9 +3585,9 @@
     {
      "nome": "Stoccaggi gas Italia – riempimento contro la media 5 anni",
      "gruppo": "scorte",
-     "valore": -7.8,
+     "valore": -8.0,
      "unita": "% sulla media 5 anni",
-     "testo": "79,5 % il 2026-12-05 contro 86,1 di media 5 anni: -7,8%",
+     "testo": "78,5 % il 2026-12-07 contro 85,3 di media 5 anni: -8,0%",
      "stato": "giallo",
      "soglie": {
       "verde": "≥ −5% sulla media 5 anni",
@@ -3605,7 +3597,7 @@
      "fonte": "GIE AGSI+",
      "link": "https://agsi.gie.eu/",
      "file": "scorte.json",
-     "data": "2026-12-05",
+     "data": "2026-12-07",
      "tipo": "dato",
      "nota": "Obiettivo UE 90% fra 1 ottobre e 1 dicembre (con deroghe).",
      "peso": 0.25,
@@ -3616,9 +3608,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 198.56,
+     "valore": 174.86,
      "unita": "% su un anno",
-     "testo": "80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -3628,7 +3620,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -3637,9 +3629,9 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "Nessun indicatore anticipatore è in allerta: probabilità 1,0/5. L'impatto (4,3/5) è alto per «Mancanza di alternative» (4/5: solo più GNL, limitato dalla capacità dei rigassificatori (21,8 Mt/a)); «Gas TTF (Europa) contro un anno prima» (80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (4,3 → 4,3).",
+   "perche": "Nessun indicatore anticipatore è in allerta: probabilità 1,0/5. L'impatto (4,3/5) è alto per «Mancanza di alternative» (4/5: solo più GNL, limitato dalla capacità dei rigassificatori (21,8 Mt/a)); «Gas TTF (Europa) contro un anno prima» (75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (4,3 → 4,3).",
    "cosa_osservare": [
-    "Stoccaggi gas Italia – riempimento contro la media 5 anni: 79,5 % il 2026-12-05 contro 86,1 di media 5 anni: -7,8%.",
+    "Stoccaggi gas Italia – riempimento contro la media 5 anni: 78,5 % il 2026-12-07 contro 85,3 di media 5 anni: -8,0%.",
     "In agenda il 2026-12-17: Consiglio europeo, Bruxelles (17-18 dicembre) (calendario.json).",
     "Scenari a 3 mesi: oggi i segnali sono più coerenti con lo scenario «Flussi regolari, inverno caro» (raccolta/rischio/scenari.json)."
    ],
@@ -3669,13 +3661,13 @@
    "tipo": "corridoio",
    "lat": 58.0,
    "lon": 20.5,
-   "probabilita": 2.3,
+   "probabilita": 1.6,
    "impatto": 3.9,
-   "punteggio": 9.0,
+   "punteggio": 6.2,
    "livello": "medio",
-   "tendenza": "stabile",
+   "tendenza": "in calo",
    "punteggio_7g_fa": 9.0,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 1.0,
@@ -3697,10 +3689,10 @@
     {
      "nome": "Transiti, Stretti danesi (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -24.42,
+     "valore": -1.53,
      "unita": "% sul riferimento",
-     "testo": "37,1 navi/g contro 49,1 (stessi 7 giorni di un anno prima): -24,4%",
-     "stato": "giallo",
+     "testo": "45,9 navi/g contro 46,6 (stessi 7 giorni di un anno prima): -1,5%",
+     "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
       "giallo": "tra −10% e −30%",
@@ -3710,14 +3702,14 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 37.1,
-     "riferimento": 49.1,
+     "media7": 45.9,
+     "riferimento": 46.6,
      "peso": 0.35,
-     "punti": 3,
+     "punti": 1,
      "asse": "probabilita",
      "domanda": "I flussi calano?"
     },
@@ -3736,7 +3728,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -3760,7 +3752,7 @@
      "fonte": "Stampa e operatori, curati dall'agente CAVI",
      "link": "",
      "file": "cavi-incidenti.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Raggio 300 km. La causa è spesso solo un'ipotesi: un guasto naturale conta come un sabotaggio.",
      "peso": 0.1,
@@ -3771,9 +3763,9 @@
     {
      "nome": "Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)",
      "gruppo": "minaccia",
-     "valore": 39,
+     "valore": 34,
      "unita": "navi",
-     "testo": "39 navi nella fotografia AIS di oggi",
+     "testo": "34 navi nella fotografia AIS di oggi",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di 10",
@@ -3783,7 +3775,7 @@
      "fonte": "Digitraffic (Fintraffic), aisstream.io; incrocio con liste sanzioni",
      "link": "https://www.digitraffic.fi/",
      "file": "navi.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Fotografia di un momento, non una media; copertura buona solo nel Golfo di Finlandia. Le soglie sono una valutazione da ricalibrare con lo storico. Rischio: ancore trascinate su cavi e condotte.",
      "peso": 0.1,
@@ -3817,9 +3809,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -3.62,
+     "valore": -9.82,
      "unita": "% sulla media 90 gg",
-     "testo": "80,88 EUR/MWh contro 83,92 di media 90 gg: -3,6%",
+     "testo": "75,56 EUR/MWh contro 83,79 di media 90 gg: -9,8%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -3829,7 +3821,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -3886,9 +3878,9 @@
     {
      "nome": "Stoccaggi gas Germania – riempimento contro la media 5 anni",
      "gruppo": "scorte",
-     "valore": -41.0,
+     "valore": -42.0,
      "unita": "% sulla media 5 anni",
-     "testo": "48,0 % il 2026-12-05 contro 81,2 di media 5 anni: -41,0%",
+     "testo": "46,6 % il 2026-12-07 contro 80,4 di media 5 anni: -42,0%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −5% sulla media 5 anni",
@@ -3898,7 +3890,7 @@
      "fonte": "GIE AGSI+",
      "link": "https://agsi.gie.eu/",
      "file": "scorte.json",
-     "data": "2026-12-05",
+     "data": "2026-12-07",
      "tipo": "dato",
      "nota": "Obiettivo UE 90% fra 1 ottobre e 1 dicembre (con deroghe).",
      "peso": 0.125,
@@ -3909,9 +3901,9 @@
     {
      "nome": "Stoccaggi gas Paesi Bassi – riempimento contro la media 5 anni",
      "gruppo": "scorte",
-     "valore": -27.7,
+     "valore": -27.9,
      "unita": "% sulla media 5 anni",
-     "testo": "52,2 % il 2026-12-05 contro 72,2 di media 5 anni: -27,7%",
+     "testo": "51,3 % il 2026-12-07 contro 71,1 di media 5 anni: -27,9%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −5% sulla media 5 anni",
@@ -3921,7 +3913,7 @@
      "fonte": "GIE AGSI+",
      "link": "https://agsi.gie.eu/",
      "file": "scorte.json",
-     "data": "2026-12-05",
+     "data": "2026-12-07",
      "tipo": "dato",
      "nota": "Obiettivo UE 90% fra 1 ottobre e 1 dicembre (con deroghe).",
      "peso": 0.125,
@@ -3932,9 +3924,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 198.56,
+     "valore": 174.86,
      "unita": "% su un anno",
-     "testo": "80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -3944,7 +3936,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -3953,12 +3945,11 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (2,3/5) è spinta da «Transiti, Stretti danesi (media 7 gg)» (37,1 navi/g contro 49,1 (stessi 7 giorni di un anno prima): -24,4%) e da «Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)» (39 navi nella fotografia AIS di oggi). L'impatto (3,9/5) è alto per «Gas TTF (Europa) contro un anno prima» (80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)); «Stoccaggi gas Germania – riempimento contro la media 5 anni» (48,0 % il 2026-12-05 contro 81,2 di media 5 anni: -41,0%). Rispetto a 7 giorni fa il punteggio è stabile (9,0 → 9,0).",
+   "perche": "La probabilità (1,6/5) è spinta da «Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)» (34 navi nella fotografia AIS di oggi) e da «Incidenti a cavi e condotte sottomarine (ultimi 12 mesi)» (1 incidente: 2025-12-31 Golfo di Finlandia: cavi Elisa e Arelion Helsinki-Tallinn danneggiati… (causa: ancora e catena del cargo Fitburg (da San Pietroburgo verso Israele)…)). L'impatto (3,9/5) è alto per «Gas TTF (Europa) contro un anno prima» (75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)); «Stoccaggi gas Germania – riempimento contro la media 5 anni» (46,6 % il 2026-12-07 contro 80,4 di media 5 anni: -42,0%). Rispetto a 7 giorni fa il punteggio è in calo (9,0 → 6,2).",
    "cosa_osservare": [
-    "Transiti, Stretti danesi (media 7 gg): oggi -24,4%; sotto −50% scatta la regola della disruption in corso.",
     "Incidenti a cavi e condotte sottomarine (ultimi 12 mesi): oggi 1 incidente: 2025-12-31 Golfo di Finlandia: cavi Elisa e Arelion Helsinki-Tallinn…; diventa rosso con 2 o più.",
-    "Stoccaggi gas Germania – riempimento contro la media 5 anni: 48,0 % il 2026-12-05 contro 81,2 di media 5 anni: -41,0%.",
-    "Stoccaggi gas Paesi Bassi – riempimento contro la media 5 anni: 52,2 % il 2026-12-05 contro 72,2 di media 5 anni: -27,7%.",
+    "Stoccaggi gas Germania – riempimento contro la media 5 anni: 46,6 % il 2026-12-07 contro 80,4 di media 5 anni: -42,0%.",
+    "Stoccaggi gas Paesi Bassi – riempimento contro la media 5 anni: 51,3 % il 2026-12-07 contro 71,1 di media 5 anni: -27,9%.",
     "In agenda il 2026-12-17: Consiglio europeo, Bruxelles (17-18 dicembre) (calendario.json).",
     "In agenda il 2027: Italia: elezioni politiche (Camera e Senato) - data non fissata (calendario.json).",
     "In agenda il 2027: Polonia: elezioni parlamentari (Sejm e Senato) - data non fissata (calendario.json).",
@@ -3998,9 +3989,9 @@
    "livello": "alto",
    "tendenza": "stabile",
    "punteggio_7g_fa": 18.0,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
-   "regola_disruption": "Portacontainer, Bab el-Mandeb (media 7 gg): 6,7 portacontainer/g contro 16,1 (stessa settimana del 2023, prima degli attacchi houthi): -58,4%",
+   "regola_disruption": "Portacontainer, Bab el-Mandeb (media 7 gg): 5,4 portacontainer/g contro 14,6 (stessa settimana del 2023, prima degli attacchi houthi): -63,0%",
    "copertura": 0.78,
    "pesi_usati": {
     "probabilita": {
@@ -4018,9 +4009,9 @@
     {
      "nome": "Portacontainer, Bab el-Mandeb (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -58.4,
+     "valore": -63.0,
      "unita": "% sul riferimento",
-     "testo": "6,7 portacontainer/g contro 16,1 (stessa settimana del 2023, prima degli attacchi houthi): -58,4%",
+     "testo": "5,4 portacontainer/g contro 14,6 (stessa settimana del 2023, prima degli attacchi houthi): -63,0%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −10%",
@@ -4031,7 +4022,7 @@
      "fonte": "IMF PortWatch",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Valore già calcolato nel file (nessuna serie per tipo): nello storico ricostruito resta uguale.",
      "disruption": true,
@@ -4043,10 +4034,10 @@
     {
      "nome": "Portacontainer, Canale di Suez (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -21.3,
+     "valore": -5.7,
      "unita": "% sul riferimento",
-     "testo": "13,7 portacontainer/g contro 17,4 (stessa settimana del 2023, prima degli attacchi houthi): -21,3%",
-     "stato": "giallo",
+     "testo": "16,6 portacontainer/g contro 17,6 (stessa settimana del 2023, prima degli attacchi houthi): -5,7%",
+     "stato": "verde",
      "soglie": {
       "verde": "≥ −10%",
       "giallo": "tra −10% e −30%",
@@ -4056,12 +4047,12 @@
      "fonte": "IMF PortWatch",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Valore già calcolato nel file (nessuna serie per tipo): nello storico ricostruito resta uguale.",
      "disruption": false,
      "peso": 0.175,
-     "punti": 3,
+     "punti": 1,
      "asse": "probabilita",
      "domanda": "I flussi calano?"
     },
@@ -4080,7 +4071,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -4104,7 +4095,7 @@
      "fonte": "Stampa e operatori, curati dall'agente CAVI",
      "link": "",
      "file": "cavi-incidenti.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Raggio 300 km. La causa è spesso solo un'ipotesi: un guasto naturale conta come un sabotaggio.",
      "peso": 0.15,
@@ -4251,10 +4242,9 @@
      "domanda": "Ci sono alternative?"
     }
    ],
-   "perche": "La disruption è già in corso (Portacontainer, Bab el-Mandeb (media 7 gg): 6,7 portacontainer/g contro 16,1 (stessa settimana del 2023, prima degli attacchi houthi): -58,4%): per regola la probabilità è 5. L'impatto (3,6/5) è alto per «Peso di ciò che passa» (4/5: 12–15% del commercio mondiale; tutti i 6 cavi attivi Italia–Asia passano dal Mar Rosso). Rispetto a 7 giorni fa il punteggio è stabile (18,0 → 18,0).",
+   "perche": "La disruption è già in corso (Portacontainer, Bab el-Mandeb (media 7 gg): 5,4 portacontainer/g contro 14,6 (stessa settimana del 2023, prima degli attacchi houthi): -63,0%): per regola la probabilità è 5. L'impatto (3,6/5) è alto per «Peso di ciò che passa» (4/5: 12–15% del commercio mondiale; tutti i 6 cavi attivi Italia–Asia passano dal Mar Rosso). Rispetto a 7 giorni fa il punteggio è stabile (18,0 → 18,0).",
    "cosa_osservare": [
     "Fine della disruption: «Portacontainer, Bab el-Mandeb (media 7 gg)» sopra −30% del riferimento per due settimane di fila.",
-    "Portacontainer, Canale di Suez (media 7 gg): oggi -21,3%; sotto −50% scatta la regola della disruption in corso.",
     "Nolo CCFI Mediterraneo: variazione settimanale: oggi 2.696 (punti indice), +7,4% sulla settimana; diventa rosso con oltre +10%.",
     "Scenari a 3 mesi: oggi i segnali sono più coerenti con lo scenario «Ritorno graduale sotto minaccia» (raccolta/rischio/scenari.json)."
    ],
@@ -4288,7 +4278,7 @@
    "livello": "critico",
    "tendenza": "stabile",
    "punteggio_7g_fa": 24.0,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": "Petroliere e metaniere, Stretto di Hormuz (media 7 gg): 0,4 navi/g contro 48,2 (media del 2025, prima della guerra): -99,1%",
    "copertura": 1.0,
@@ -4323,7 +4313,7 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": true,
@@ -4337,10 +4327,10 @@
     {
      "nome": "Eventi entro 150 km (ultimi 30 gg)",
      "gruppo": "minaccia",
-     "valore": 10,
+     "valore": 0,
      "unita": "eventi",
-     "testo": "10 eventi: 2026-11-08 Raid USA a Qeshm (Nariman); 2026-11-08 Tre petroliere, rivendicazione; 2026-11-07 Esplosioni a Qeshm",
-     "stato": "rosso",
+     "testo": "0 eventi",
+     "stato": "verde",
      "soglie": {
       "verde": "meno di 1",
       "giallo": "1–2",
@@ -4349,16 +4339,12 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
-     "ids": [
-      "X-20261109-10",
-      "X-20261109-09",
-      "X-20261108-06"
-     ],
+     "ids": [],
      "peso": 0.3,
-     "punti": 5,
+     "punti": 1,
      "asse": "probabilita",
      "domanda": "Ci sono attacchi o incidenti vicino?"
     },
@@ -4388,9 +4374,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -3.62,
+     "valore": -9.82,
      "unita": "% sulla media 90 gg",
-     "testo": "80,88 EUR/MWh contro 83,92 di media 90 gg: -3,6%",
+     "testo": "75,56 EUR/MWh contro 83,79 di media 90 gg: -9,8%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -4400,7 +4386,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -4480,9 +4466,9 @@
     {
      "nome": "Stoccaggi gas Italia – riempimento contro la media 5 anni",
      "gruppo": "scorte",
-     "valore": -7.8,
+     "valore": -8.0,
      "unita": "% sulla media 5 anni",
-     "testo": "79,5 % il 2026-12-05 contro 86,1 di media 5 anni: -7,8%",
+     "testo": "78,5 % il 2026-12-07 contro 85,3 di media 5 anni: -8,0%",
      "stato": "giallo",
      "soglie": {
       "verde": "≥ −5% sulla media 5 anni",
@@ -4492,7 +4478,7 @@
      "fonte": "GIE AGSI+",
      "link": "https://agsi.gie.eu/",
      "file": "scorte.json",
-     "data": "2026-12-05",
+     "data": "2026-12-07",
      "tipo": "dato",
      "nota": "Obiettivo UE 90% fra 1 ottobre e 1 dicembre (con deroghe).",
      "peso": 0.083,
@@ -4503,9 +4489,9 @@
     {
      "nome": "Stoccaggi gas Germania – riempimento contro la media 5 anni",
      "gruppo": "scorte",
-     "valore": -41.0,
+     "valore": -42.0,
      "unita": "% sulla media 5 anni",
-     "testo": "48,0 % il 2026-12-05 contro 81,2 di media 5 anni: -41,0%",
+     "testo": "46,6 % il 2026-12-07 contro 80,4 di media 5 anni: -42,0%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −5% sulla media 5 anni",
@@ -4515,7 +4501,7 @@
      "fonte": "GIE AGSI+",
      "link": "https://agsi.gie.eu/",
      "file": "scorte.json",
-     "data": "2026-12-05",
+     "data": "2026-12-07",
      "tipo": "dato",
      "nota": "Obiettivo UE 90% fra 1 ottobre e 1 dicembre (con deroghe).",
      "peso": 0.083,
@@ -4526,9 +4512,9 @@
     {
      "nome": "Stoccaggi gas Paesi Bassi – riempimento contro la media 5 anni",
      "gruppo": "scorte",
-     "valore": -27.7,
+     "valore": -27.9,
      "unita": "% sulla media 5 anni",
-     "testo": "52,2 % il 2026-12-05 contro 72,2 di media 5 anni: -27,7%",
+     "testo": "51,3 % il 2026-12-07 contro 71,1 di media 5 anni: -27,9%",
      "stato": "rosso",
      "soglie": {
       "verde": "≥ −5% sulla media 5 anni",
@@ -4538,7 +4524,7 @@
      "fonte": "GIE AGSI+",
      "link": "https://agsi.gie.eu/",
      "file": "scorte.json",
-     "data": "2026-12-05",
+     "data": "2026-12-07",
      "tipo": "dato",
      "nota": "Obiettivo UE 90% fra 1 ottobre e 1 dicembre (con deroghe).",
      "peso": 0.083,
@@ -4549,9 +4535,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 198.56,
+     "valore": 174.86,
      "unita": "% su un anno",
-     "testo": "80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -4561,7 +4547,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-04",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -4570,12 +4556,12 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La disruption è già in corso (Petroliere e metaniere, Stretto di Hormuz (media 7 gg): 0,4 navi/g contro 48,2 (media del 2025, prima della guerra): -99,1%): per regola la probabilità è 5. L'impatto (4,8/5) è alto per «Mancanza di alternative» (5/5: nessuna: solo il gasdotto Dolphin verso Emirati e Oman, con poca capacità libera); «Gas TTF (Europa) contro un anno prima» (80,88 EUR/MWh, +198,6% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (24,0 → 24,0).",
+   "perche": "La disruption è già in corso (Petroliere e metaniere, Stretto di Hormuz (media 7 gg): 0,4 navi/g contro 48,2 (media del 2025, prima della guerra): -99,1%): per regola la probabilità è 5. L'impatto (4,8/5) è alto per «Mancanza di alternative» (5/5: nessuna: solo il gasdotto Dolphin verso Emirati e Oman, con poca capacità libera); «Gas TTF (Europa) contro un anno prima» (75,56 EUR/MWh, +174,9% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (24,0 → 24,0).",
    "cosa_osservare": [
     "Fine della disruption: «Petroliere e metaniere, Stretto di Hormuz (media 7 gg)» sopra −30% del riferimento (circa 33,7 navi/g) per due settimane di fila.",
-    "Stoccaggi gas Italia – riempimento contro la media 5 anni: 79,5 % il 2026-12-05 contro 86,1 di media 5 anni: -7,8%.",
-    "Stoccaggi gas Germania – riempimento contro la media 5 anni: 48,0 % il 2026-12-05 contro 81,2 di media 5 anni: -41,0%.",
-    "Stoccaggi gas Paesi Bassi – riempimento contro la media 5 anni: 52,2 % il 2026-12-05 contro 72,2 di media 5 anni: -27,7%.",
+    "Stoccaggi gas Italia – riempimento contro la media 5 anni: 78,5 % il 2026-12-07 contro 85,3 di media 5 anni: -8,0%.",
+    "Stoccaggi gas Germania – riempimento contro la media 5 anni: 46,6 % il 2026-12-07 contro 80,4 di media 5 anni: -42,0%.",
+    "Stoccaggi gas Paesi Bassi – riempimento contro la media 5 anni: 51,3 % il 2026-12-07 contro 71,1 di media 5 anni: -27,9%.",
     "In agenda il 2026-12-17: Consiglio europeo, Bruxelles (17-18 dicembre) (calendario.json)."
    ],
    "esposti": [
@@ -4605,13 +4591,13 @@
    "tipo": "corridoio",
    "lat": 49.0,
    "lon": 31.5,
-   "probabilita": 2.3,
+   "probabilita": 1.4,
    "impatto": 3.4,
-   "punteggio": 7.8,
-   "livello": "medio",
+   "punteggio": 4.8,
+   "livello": "basso",
    "tendenza": "in calo",
    "punteggio_7g_fa": 9.5,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 0.5,
@@ -4652,10 +4638,10 @@
     {
      "nome": "Ondate di attacchi di massa contro la rete (ultimi 30 gg)",
      "gruppo": "minaccia",
-     "valore": 1,
+     "valore": 0,
      "unita": "ondate",
-     "testo": "1 ondata: 2026-11-07 Attacchi del 7 novembre 2026 su Kyiv e centro",
-     "stato": "giallo",
+     "testo": "0 ondate",
+     "stato": "verde",
      "soglie": {
       "verde": "nessuna",
       "giallo": "1",
@@ -4664,21 +4650,21 @@
      "fonte": "Ondate curate dall'agente UCRAINA (DiXi Group, Ukrenergo, stampa)",
      "link": "",
      "file": "ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Elenco curato a mano: dipende dall'aggiornamento dell'agente.",
      "peso": 0.222,
-     "punti": 3,
+     "punti": 1,
      "asse": "probabilita",
      "domanda": "Ci sono attacchi o incidenti vicino?"
     },
     {
      "nome": "Attacchi e blackout sulla rete elettrica ucraina (ultimi 30 gg)",
      "gruppo": "minaccia",
-     "valore": 14,
+     "valore": 3,
      "unita": "eventi",
-     "testo": "14 eventi, di cui 2 blackout",
-     "stato": "rosso",
+     "testo": "3 eventi, di cui 0 blackout",
+     "stato": "giallo",
      "soglie": {
       "verde": "nessuno",
       "giallo": "1–4",
@@ -4687,11 +4673,11 @@
      "fonte": "Agenzie, DTEK, Ukrenergo, OSINT",
      "link": "",
      "file": "eventi.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Il file degli eventi copre una finestra recente: il conteggio è un minimo.",
      "peso": 0.222,
-     "punti": 5,
+     "punti": 3,
      "asse": "probabilita",
      "domanda": "Ci sono attacchi o incidenti vicino?"
     },
@@ -4788,9 +4774,9 @@
      "domanda": "Ci sono alternative?"
     }
    ],
-   "perche": "La probabilità (2,3/5) è spinta da «Attacchi e blackout sulla rete elettrica ucraina (ultimi 30 gg)» (14 eventi, di cui 2 blackout) e da «Ondate di attacchi di massa contro la rete (ultimi 30 gg)» (1 ondata: 2026-11-07 Attacchi del 7 novembre 2026 su Kyiv e centro). L'impatto (3,4/5) è alto per «Mancanza di alternative» (4/5: poche: generazione distribuita e import dall'UE, limitati dalla capacità di rete). Rispetto a 7 giorni fa il punteggio è in calo (9,5 → 7,8). Attenzione: le domande con dati coprono solo il 50% dei pesi.",
+   "perche": "La probabilità (1,4/5) è spinta da «Attacchi e blackout sulla rete elettrica ucraina (ultimi 30 gg)» (3 eventi, di cui 0 blackout). L'impatto (3,4/5) è alto per «Mancanza di alternative» (4/5: poche: generazione distribuita e import dall'UE, limitati dalla capacità di rete). Rispetto a 7 giorni fa il punteggio è in calo (9,5 → 4,8). Attenzione: le domande con dati coprono solo il 50% dei pesi.",
    "cosa_osservare": [
-    "Ondate di attacchi di massa contro la rete (ultimi 30 gg): oggi 1 ondata: 2026-11-07 Attacchi del 7 novembre 2026 su Kyiv e centro; diventa rosso con 2 o più.",
+    "Attacchi e blackout sulla rete elettrica ucraina (ultimi 30 gg): oggi 3 eventi, di cui 0 blackout; diventa rosso con 5 o più.",
     "In agenda il 2026-12-17: Consiglio europeo, Bruxelles (17-18 dicembre) (calendario.json)."
    ],
    "esposti": [
@@ -4824,7 +4810,7 @@
    "livello": "medio",
    "tendenza": "in calo",
    "punteggio_7g_fa": 8.0,
-   "data_7g_fa": "2026-11-30",
+   "data_7g_fa": "2026-12-01",
    "storico_ricostruito": false,
    "regola_disruption": null,
    "copertura": 0.78,
@@ -4844,9 +4830,9 @@
     {
      "nome": "Transiti, Stretto di Taiwan (media 7 gg)",
      "gruppo": "flussi",
-     "valore": 0.9,
+     "valore": 3.33,
      "unita": "% sul riferimento",
-     "testo": "223,0 navi/g contro 221,0 (stessi 7 giorni di un anno prima): +0,9%",
+     "testo": "234,9 navi/g contro 227,3 (stessi 7 giorni di un anno prima): +3,3%",
      "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sul riferimento",
@@ -4857,12 +4843,12 @@
      "fonte": "IMF PortWatch (FMI e Università di Oxford), dati AIS",
      "link": "https://portwatch.imf.org/",
      "file": "portwatch.json",
-     "data": "2026-11-29",
+     "data": "2026-12-06",
      "tipo": "dato",
      "nota": "Conta solo le navi con l'AIS acceso; dati con circa una settimana di ritardo.",
      "disruption": false,
-     "media7": 223.0,
-     "riferimento": 221.0,
+     "media7": 234.9,
+     "riferimento": 227.3,
      "peso": 0.35,
      "punti": 1,
      "asse": "probabilita",
@@ -4883,7 +4869,7 @@
      "fonte": "UKMTO, CENTCOM, agenzie, OSINT (affidabilità alta o media)",
      "link": "",
      "file": "eventi.json, ibrido.json, ucraina-storico.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Esclusi eventi ad affidabilità bassa, esercitazioni, falsi allarmi. I file degli eventi coprono finestre recenti: un conteggio basso può voler dire poca raccolta.",
      "ids": [],
@@ -4907,7 +4893,7 @@
      "fonte": "Stampa e operatori, curati dall'agente CAVI",
      "link": "",
      "file": "cavi-incidenti.json",
-     "data": "2026-12-07",
+     "data": "2026-12-09",
      "tipo": "dato",
      "nota": "Raggio 300 km. La causa è spesso solo un'ipotesi: un guasto naturale conta come un sabotaggio.",
      "peso": 0.15,
@@ -5062,37 +5048,37 @@
      "id": "hormuz-base",
      "nome": "Stallo armato",
      "tipo": "base",
-     "segnali_attivi": 4,
+     "segnali_attivi": 2,
      "segnali_valutabili": 4,
-     "quota": 1.0,
+     "quota": 0.5,
      "segnali": [
       {
        "descrizione": "Hormuz sotto 10 navi al giorno (PortWatch, media 7 gg)",
        "metrica": "transiti.hormuz.media7",
-       "valore": 1.7,
+       "valore": 2.7,
        "condizione": "< 10",
        "attivo": true
       },
       {
        "descrizione": "Brent tra 90 e 115 $",
        "metrica": "prezzo.brent",
-       "valore": 91.44,
+       "valore": 88.45,
        "condizione": "tra [90, 115]",
-       "attivo": true
+       "attivo": false
       },
       {
        "descrizione": "TTF tra 75 e 105 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 80.88,
+       "valore": 75.56,
        "condizione": "tra [75, 105]",
        "attivo": true
       },
       {
        "descrizione": "Attacchi o incidenti entro 150 km da Hormuz negli ultimi 30 giorni (almeno 1)",
        "metrica": "eventi.hormuz.30g",
-       "valore": 10,
+       "valore": 0,
        "condizione": ">= 1",
-       "attivo": true
+       "attivo": false
       }
      ]
     },
@@ -5107,35 +5093,35 @@
       {
        "descrizione": "Hormuz sotto 5 navi al giorno",
        "metrica": "transiti.hormuz.media7",
-       "valore": 1.7,
+       "valore": 2.7,
        "condizione": "< 5",
        "attivo": true
       },
       {
        "descrizione": "Bab el-Mandeb sotto 20 navi al giorno",
        "metrica": "transiti.bab.media7",
-       "valore": 25.4,
+       "valore": 30.0,
        "condizione": "< 20",
        "attivo": false
       },
       {
        "descrizione": "Suez sotto 35 navi al giorno",
        "metrica": "transiti.suez.media7",
-       "valore": 42.1,
+       "valore": 47.6,
        "condizione": "< 35",
        "attivo": false
       },
       {
        "descrizione": "Brent sopra 118,35 $",
        "metrica": "prezzo.brent",
-       "valore": 91.44,
+       "valore": 88.45,
        "condizione": "> 118.35",
        "attivo": false
       },
       {
        "descrizione": "TTF sopra 103,94 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 80.88,
+       "valore": 75.56,
        "condizione": "> 103.94",
        "attivo": false
       },
@@ -5159,21 +5145,21 @@
       {
        "descrizione": "Hormuz sopra 20 navi al giorno",
        "metrica": "transiti.hormuz.media7",
-       "valore": 1.7,
+       "valore": 2.7,
        "condizione": "> 20",
        "attivo": false
       },
       {
        "descrizione": "Brent sotto 85 $",
        "metrica": "prezzo.brent",
-       "valore": 91.44,
+       "valore": 88.45,
        "condizione": "< 85",
        "attivo": false
       },
       {
        "descrizione": "TTF sotto 70 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 80.88,
+       "valore": 75.56,
        "condizione": "< 70",
        "attivo": false
       },
@@ -5204,14 +5190,14 @@
       {
        "descrizione": "Suez tra 40 e 50 navi al giorno",
        "metrica": "transiti.suez.media7",
-       "valore": 42.1,
+       "valore": 47.6,
        "condizione": "tra [40, 50]",
        "attivo": true
       },
       {
        "descrizione": "Bab el-Mandeb tra 25 e 35 navi al giorno",
        "metrica": "transiti.bab.media7",
-       "valore": 25.4,
+       "valore": 30.0,
        "condizione": "tra [25, 35]",
        "attivo": true
       },
@@ -5249,14 +5235,14 @@
       {
        "descrizione": "Bab el-Mandeb sotto 20 navi al giorno",
        "metrica": "transiti.bab.media7",
-       "valore": 25.4,
+       "valore": 30.0,
        "condizione": "< 20",
        "attivo": false
       },
       {
        "descrizione": "Suez sotto 35 navi al giorno",
        "metrica": "transiti.suez.media7",
-       "valore": 42.1,
+       "valore": 47.6,
        "condizione": "< 35",
        "attivo": false
       },
@@ -5287,14 +5273,14 @@
       {
        "descrizione": "Suez sopra 50 navi al giorno",
        "metrica": "transiti.suez.media7",
-       "valore": 42.1,
+       "valore": 47.6,
        "condizione": "> 50",
        "attivo": false
       },
       {
        "descrizione": "Bab el-Mandeb sopra 35 navi al giorno",
        "metrica": "transiti.bab.media7",
-       "valore": 25.4,
+       "valore": 30.0,
        "condizione": "> 35",
        "attivo": false
       },
@@ -5325,9 +5311,9 @@
      "id": "baltico-base",
      "nome": "Pressione ibrida senza danni gravi",
      "tipo": "base",
-     "segnali_attivi": 3,
+     "segnali_attivi": 2,
      "segnali_valutabili": 3,
-     "quota": 1.0,
+     "quota": 0.67,
      "segnali": [
       {
        "descrizione": "Nessun incidente a cavi o condotte negli ultimi 30 giorni",
@@ -5339,16 +5325,16 @@
       {
        "descrizione": "Flotta ombra visibile tra 20 e 60 petroliere",
        "metrica": "navi.flotta_ombra_baltico",
-       "valore": 39,
+       "valore": 34,
        "condizione": "tra [20, 60]",
        "attivo": true
       },
       {
        "descrizione": "Stretti danesi tra −30% e −10% su un anno",
        "metrica": "transiti.danesi.var_anno",
-       "valore": -24.42,
+       "valore": -1.53,
        "condizione": "tra [-30, -10]",
-       "attivo": true
+       "attivo": false
       }
      ]
     },
@@ -5377,14 +5363,14 @@
       {
        "descrizione": "Flotta ombra visibile oltre 60 petroliere",
        "metrica": "navi.flotta_ombra_baltico",
-       "valore": 39,
+       "valore": 34,
        "condizione": "> 60",
        "attivo": false
       },
       {
        "descrizione": "Stretti danesi sotto −30% su un anno",
        "metrica": "transiti.danesi.var_anno",
-       "valore": -24.42,
+       "valore": -1.53,
        "condizione": "< -30",
        "attivo": false
       }
@@ -5394,14 +5380,14 @@
      "id": "baltico-migliorativo",
      "nome": "Deterrenza efficace",
      "tipo": "migliorativo",
-     "segnali_attivi": 0,
+     "segnali_attivi": 1,
      "segnali_valutabili": 3,
-     "quota": 0.0,
+     "quota": 0.33,
      "segnali": [
       {
        "descrizione": "Flotta ombra visibile sotto 20 petroliere",
        "metrica": "navi.flotta_ombra_baltico",
-       "valore": 39,
+       "valore": 34,
        "condizione": "< 20",
        "attivo": false
       },
@@ -5415,9 +5401,9 @@
       {
        "descrizione": "Stretti danesi sopra −10% su un anno",
        "metrica": "transiti.danesi.var_anno",
-       "valore": -24.42,
+       "valore": -1.53,
        "condizione": "> -10",
-       "attivo": false
+       "attivo": true
       }
      ]
     }
@@ -5439,21 +5425,21 @@
       {
        "descrizione": "Mazara tra 550 e 700 GWh/g (media 7 gg)",
        "metrica": "gas.mazara.media7",
-       "valore": 633.7,
+       "valore": 616.7,
        "condizione": "tra [550, 700]",
        "attivo": true
       },
       {
        "descrizione": "Stoccaggi Italia entro −10% dalla media 5 anni",
        "metrica": "scorte.gas_stoccaggio_pct_it.scarto5",
-       "valore": -7.8,
+       "valore": -8.0,
        "condizione": ">= -10",
        "attivo": true
       },
       {
        "descrizione": "TTF tra 75 e 105 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 80.88,
+       "valore": 75.56,
        "condizione": "tra [75, 105]",
        "attivo": true
       }
@@ -5470,21 +5456,21 @@
       {
        "descrizione": "Mazara sotto 420 GWh/g (media 7 gg)",
        "metrica": "gas.mazara.media7",
-       "valore": 633.7,
+       "valore": 616.7,
        "condizione": "< 420",
        "attivo": false
       },
       {
        "descrizione": "Stoccaggi Italia oltre −15% sotto la media 5 anni",
        "metrica": "scorte.gas_stoccaggio_pct_it.scarto5",
-       "valore": -7.8,
+       "valore": -8.0,
        "condizione": "< -15",
        "attivo": false
       },
       {
        "descrizione": "TTF sopra 103,94 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 80.88,
+       "valore": 75.56,
        "condizione": "> 103.94",
        "attivo": false
       },
@@ -5515,21 +5501,21 @@
       {
        "descrizione": "Mazara sopra 650 GWh/g (media 7 gg)",
        "metrica": "gas.mazara.media7",
-       "valore": 633.7,
+       "valore": 616.7,
        "condizione": "> 650",
        "attivo": false
       },
       {
        "descrizione": "Stoccaggi Italia entro −5% dalla media 5 anni",
        "metrica": "scorte.gas_stoccaggio_pct_it.scarto5",
-       "valore": -7.8,
+       "valore": -8.0,
        "condizione": ">= -5",
        "attivo": false
       },
       {
        "descrizione": "TTF sotto 70 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 80.88,
+       "valore": 75.56,
        "condizione": "< 70",
        "attivo": false
       }
