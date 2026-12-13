@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12T20:26Z",
- "date": "2026-12-12",
+ "updated": "2026-12-13T19:48Z",
+ "date": "2026-12-13",
  "overall": "red",
  "rule": "red: secret found, file unparsable/missing, or 3+ high problems; amber: any high or medium problem; green otherwise",
- "seconds": 47.0,
+ "seconds": 42.7,
  "summary": {
   "critical": 0,
-  "high": 18,
-  "medium": 51,
-  "low": 4,
+  "high": 4,
+  "medium": 53,
+  "low": 5,
   "info": 7
  },
  "checks": [
@@ -21,8 +21,8 @@
   {
    "area": "freshness",
    "name": "files against cadence",
-   "status": "red",
-   "detail": "48 ok, 18 stale, 0 missing, 1 undated (report.json); 0 lagging series inside files"
+   "status": "amber",
+   "detail": "63 ok, 3 stale, 0 missing, 1 undated (report.json); 0 lagging series inside files"
   },
   {
    "area": "schema",
@@ -39,20 +39,20 @@
   {
    "area": "schema",
    "name": "counts vs yesterday",
-   "status": "green",
-   "detail": "compared with storico.json 2026-12-11: 0 drops > 20%"
+   "status": "red",
+   "detail": "compared with storico.json 2026-12-12: 1 drops > 20%"
   },
   {
    "area": "errors",
    "name": "errori/errors arrays",
    "status": "amber",
-   "detail": "29 errors in 13 files"
+   "detail": "33 errors in 12 files"
   },
   {
    "area": "consistency",
    "name": "same fact across data files",
    "status": "amber",
-   "detail": "114 comparisons, 2 disagree (2 distinct mismatches listed)"
+   "detail": "114 comparisons, 0 disagree (0 distinct mismatches listed)"
   },
   {
    "area": "consistency",
@@ -82,127 +82,29 @@
    "area": "links",
    "name": "source links (rotating sample)",
    "status": "amber",
-   "detail": "165 of 15532 distinct links checked today: 28 blocked, 14 broken, 1 error, 122 ok; 14 confirmed broken, 0 failed once (rolling record)"
+   "detail": "165 of 15315 distinct links checked today: 27 blocked, 16 broken, 122 ok; 14 confirmed broken, 2 failed once (rolling record)"
   },
   {
    "area": "smoke",
    "name": "browser smoke test",
    "status": "red",
-   "detail": "run 2026-12-12T20:26Z: 49 passed, 1 failed"
+   "detail": "run 2026-12-13T19:48Z: 49 passed, 1 failed"
   }
  ],
  "problems": [
   {
    "severity": "high",
    "area": "freshness",
-   "file": "docs/data/ai-mondo.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/assicurazioni.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/basi-mondo.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/cavi-incidenti.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/cavi.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/eolico-filiera.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/ferrovie.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/idrogeno.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/interconnessioni.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/investimenti.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
    "file": "docs/data/mercati.json",
-   "problem": "stale: updated 33 days ago (limit 8); newest data 2026-11-09 is 33 days old (limit 8) (cadence: manual market collections, about weekly)",
+   "problem": "stale: updated 34 days ago (limit 8); newest data 2026-11-09 is 34 days old (limit 8) (cadence: manual market collections, about weekly)",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
   },
   {
    "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/nucleare.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/paesi.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/rete-elettrica.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/supply-chain-ai.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "freshness",
-   "file": "docs/data/webcam.json",
-   "problem": "stale: updated 13 days ago (limit 9) (cadence: weekly (aggiorna-settimanale.yml))",
-   "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
+   "area": "schema",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "element count fell 1999 -> 1513 (-24%) vs storico.json 2026-12-12",
+   "fix": "A collector probably broke silently (empty answer, changed format, missing key). Compare with yesterday's file in git and look at the step log."
   },
   {
    "severity": "high",
@@ -215,7 +117,7 @@
    "severity": "high",
    "area": "validators",
    "file": "raccolta/simulatore/controlla.py",
-   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.94 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.04 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi",
+   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.93 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.05 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi",
    "fix": "Run the validator by hand, read its output and fix the curated input it names."
   },
   {
@@ -235,13 +137,6 @@
   {
    "severity": "medium",
    "area": "consistency",
-   "file": "prezzi.json, supply-chain-ai.json",
-   "problem": "TTF on 2026-11-27: prezzi.json serie[id=ttf].serie[2026-11-27] = 83.2 (2026-11-27); supply-chain-ai.json colli[11].indicatori[0] = 84.8 (2026-11-27). 1.9% apart; the file says it copies prezzi.json: it holds an earlier provisional reading",
-   "fix": "Files disagree on the same fact: re-run the collector that copies the value (it read an older version) and make it read the value at run time, not from a cached copy."
-  },
-  {
-   "severity": "medium",
-   "area": "consistency",
    "file": "report/hormuz-mar-rosso-2026-11.md, scorte.json",
    "problem": "report figure: Dutch gas storage fill on 8 Nov 2026 (%): report/hormuz-mar-rosso-2026-11.md regex 'e al ([0-9.,]+)% nei Paesi Bassi' = 63.5; scorte.json elementi[id=gas_stoccaggio_pct_nl].serie = 63.4 (2026-11-08). difference +0.1",
    "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
@@ -252,6 +147,20 @@
    "file": "report/northern-europe-2026-11.md, scorte.json",
    "problem": "report figure: Dutch gas storage fill on 8 Nov 2026 (%), Northern Europe table: report/northern-europe-2026-11.md regex '\\| Netherlands \\| ([0-9.,]+)% \\(8 Nov 20' = 63.51; scorte.json elementi[id=gas_stoccaggio_pct_nl].serie = 63.4 (2026-11-08). difference +0.11",
    "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/ai-mondo.json",
+   "problem": "collector error: Epoch AI: new site without coordinates, not mapped: 'China Unicom Hohhot' (China). Add it to raccolta/ai/epoch_coordinate.json",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/ai-mondo.json",
+   "problem": "collector error: Epoch AI: new site without coordinates, not mapped: 'China Mobile Horinger' (China). Add it to raccolta/ai/epoch_coordinate.json",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
@@ -299,7 +208,7 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/calendario.json",
-   "problem": "collector error: {\"fonte\": \"EIA WPSR tabella 1\", \"errore\": \"HTTP Error 403: Forbidden\", \"quando\": \"2026-12-12T20:15Z\"}",
+   "problem": "collector error: {\"fonte\": \"EIA WPSR tabella 1\", \"errore\": \"HTTP Error 403: Forbidden\", \"quando\": \"2026-12-13T19:39Z\"}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -355,63 +264,77 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/paesi.json",
-   "problem": "collector error: IMF metadati non letti: https://www.imf.org/external/datamapper/api/v1/indicators: HTTP Error 403: Forbidden",
+   "problem": "collector error: Comtrade ES fornitori di greggio/GNL: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=724&period=2025&flowCode=M&cmdCode=2709%2C271111: HTTP Error 403: Quota Exceeded",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/paesi.json",
-   "problem": "collector error: IMF NGDPD non scaricato: https://www.imf.org/external/datamapper/api/v1/NGDPD: HTTP Error 403: Forbidden",
+   "problem": "collector error: Comtrade NL 2025 export totale: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=528&period=2025&flowCode=X&cmdCode=TOTAL: HTTP Error 403: Quota Exceeded",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/paesi.json",
-   "problem": "collector error: IMF NGDP_RPCH non scaricato: https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH: HTTP Error 403: Forbidden",
+   "problem": "collector error: Comtrade NL 2024 export totale: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=528&period=2024&flowCode=X&cmdCode=TOTAL: HTTP Error 403: Quota Exceeded",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/paesi.json",
-   "problem": "collector error: IMF PCPIPCH non scaricato: https://www.imf.org/external/datamapper/api/v1/PCPIPCH: HTTP Error 403: Forbidden",
+   "problem": "collector error: Comtrade NL 2023 export totale: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=528&period=2023&flowCode=X&cmdCode=TOTAL: HTTP Error 403: Quota Exceeded",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/paesi.json",
-   "problem": "collector error: IMF GGXWDG_NGDP non scaricato: https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP: HTTP Error 403: Forbidden",
+   "problem": "collector error: Comtrade PL 2025 export totale: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=616&period=2025&flowCode=X&cmdCode=TOTAL: HTTP Error 403: Quota Exceeded",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/paesi.json",
-   "problem": "collector error: IMF BCA_NGDPD non scaricato: https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD: HTTP Error 403: Forbidden",
+   "problem": "collector error: Comtrade PL 2024 export totale: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=616&period=2024&flowCode=X&cmdCode=TOTAL: HTTP Error 403: Quota Exceeded",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/paesi.json",
-   "problem": "collector error: IMF LP non scaricato: https://www.imf.org/external/datamapper/api/v1/LP: HTTP Error 403: Forbidden",
+   "problem": "collector error: Comtrade PL 2023 export totale: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=616&period=2023&flowCode=X&cmdCode=TOTAL: HTTP Error 403: Quota Exceeded",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/paesi.json",
+   "problem": "collector error: Comtrade NO 2025 export totale: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=579&period=2025&flowCode=X&cmdCode=TOTAL: HTTP Error 403: Quota Exceeded",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/webcam.json",
-   "problem": "collector error: palermo-porto: non_raggiungibile (HTTP 429)",
+   "problem": "collector error: dover-porto: non_raggiungibile (HTTP 429)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/webcam.json",
-   "problem": "collector error: deal-downs: non_raggiungibile (HTTP 429)",
+   "problem": "collector error: pireo-porto: non_raggiungibile (HTTP 429)",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/webcam.json",
+   "problem": "collector error: birzebbuga-freeport: non_raggiungibile (HTTP 429)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -419,13 +342,6 @@
    "area": "errors",
    "file": "docs/data/webcam.json",
    "problem": "collector error: istanbul-ibb: non_raggiungibile (URLError: <urlopen error timed out>)",
-   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
-  },
-  {
-   "severity": "medium",
-   "area": "errors",
-   "file": "docs/data/webcam.json",
-   "problem": "collector error: istanbul-corno-oro: non_raggiungibile (HTTP 429)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -453,14 +369,14 @@
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/fissi.json",
-   "problem": "stale: updated 37 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 38 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/fronte.json",
-   "problem": "stale: updated 37 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 38 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
@@ -572,22 +488,29 @@
    "severity": "medium",
    "area": "schema",
    "file": "docs/data/navi.json",
-   "problem": "source fields on 'elementi': link missing in 123/123, affidabilita missing in 123/123",
+   "problem": "source fields on 'elementi': link missing in 117/117, affidabilita missing in 117/117",
    "fix": "Add fonte/link/data_fonte/affidabilita to the points in the curated input of this collector (raccolta/AGENTI.md, Punti)."
   },
   {
    "severity": "low",
-   "area": "consistency",
-   "file": "eolico-filiera.json, prezzi.json",
-   "problem": "BRENT on 2026-11-27: prezzi.json serie[id=brent].serie[2026-11-27] = 95.44 (2026-11-27); eolico-filiera.json prezzi_collegati.serie[2] = 90.84 (2026-11-27). 4.8% apart; different source or intraday reading (tolerance 2.5%)",
-   "fix": "Files disagree on the same fact: re-run the collector that copies the value (it read an older version) and make it read the value at run time, not from a cached copy."
+   "area": "errors",
+   "file": "docs/data/paesi.json",
+   "problem": "... and 2 more errors",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "low",
-   "area": "errors",
-   "file": "docs/data/eventi.json",
-   "problem": "collector error: GDACS: HTTP Error 400: Bad Request",
-   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+   "area": "links",
+   "file": "docs/data/basi-mondo.json",
+   "problem": "failed once (re-checked tomorrow): https://en.wikipedia.org/wiki/Camp_Simba (404)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "low",
+   "area": "links",
+   "file": "docs/data/iran.json",
+   "problem": "failed once (re-checked tomorrow): https://www.globalsecurity.org/military/ops/iran-overhead.htm (402)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
   },
   {
    "severity": "low",
@@ -607,14 +530,14 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/aerei.json",
-   "problem": "16 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 69 days old, the map will not draw it (limit 60 days)",
+   "problem": "16 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 70 days old, the map will not draw it (limit 60 days)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "info",
    "area": "errors",
    "file": "docs/data/assicurazioni.json",
-   "problem": "5 warnings ('avvisi'), first: premi/golfo-hormuz: ultima quotazione pubblica del 2026-10-07 (53 giorni): cercarne una più recente",
+   "problem": "5 warnings ('avvisi'), first: premi/golfo-hormuz: ultima quotazione pubblica del 2026-10-07 (67 giorni): cercarne una più recente",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -642,7 +565,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/stretti-dettaglio.json",
-   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (33 giorni): da ricontrollare a mano",
+   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (34 giorni): da ricontrollare a mano",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -655,140 +578,32 @@
  ],
  "stale": [
   {
-   "file": "ai-mondo.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:09Z",
-   "newest_data_date": "2026-12-01",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "assicurazioni.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:10Z",
-   "newest_data_date": "2026-11-29",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "basi-mondo.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:10Z",
-   "newest_data_date": "2026-11-09",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "cavi-incidenti.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T12:34Z",
-   "newest_data_date": "2026-11-05",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "cavi.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T12:34Z",
-   "newest_data_date": "2026-11-29",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "eolico-filiera.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:10Z",
-   "newest_data_date": "2026-11-28",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "ferrovie.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:09Z",
-   "newest_data_date": "2026-10-28",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
    "file": "fissi.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-05",
    "newest_data_date": "2026-11-07",
-   "updated_age_days": 37,
+   "updated_age_days": 38,
    "status": "stale",
-   "why": "updated 37 days ago (limit 35)"
+   "why": "updated 38 days ago (limit 35)"
   },
   {
    "file": "fronte.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-05",
    "newest_data_date": null,
-   "updated_age_days": 37,
+   "updated_age_days": 38,
    "status": "stale",
-   "why": "updated 37 days ago (limit 35)"
-  },
-  {
-   "file": "idrogeno.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:10Z",
-   "newest_data_date": "2026-11-27",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "interconnessioni.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:06Z",
-   "newest_data_date": "2026-11-29",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "investimenti.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:09Z",
-   "newest_data_date": "2026-11-29",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
+   "why": "updated 38 days ago (limit 35)"
   },
   {
    "file": "mercati.json",
    "cadence": "manual market collections, about weekly",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 33,
-   "data_age_days": 33,
+   "updated_age_days": 34,
+   "data_age_days": 34,
    "status": "stale",
-   "why": "updated 33 days ago (limit 8); newest data 2026-11-09 is 33 days old (limit 8)"
-  },
-  {
-   "file": "nucleare.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:06Z",
-   "newest_data_date": "2026-11-08",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "paesi.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T12:34Z",
-   "newest_data_date": "2026-11-29",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
+   "why": "updated 34 days ago (limit 8); newest data 2026-11-09 is 34 days old (limit 8)"
   },
   {
    "file": "report.json",
@@ -797,33 +612,6 @@
    "newest_data_date": "2026-11-09",
    "status": "undated",
    "why": "no 'aggiornato'/'updated' field"
-  },
-  {
-   "file": "rete-elettrica.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:06Z",
-   "newest_data_date": "2026-11-29",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "supply-chain-ai.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:09Z",
-   "newest_data_date": "2026-11-29",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
-  },
-  {
-   "file": "webcam.json",
-   "cadence": "weekly (aggiorna-settimanale.yml)",
-   "updated": "2026-11-29T13:09Z",
-   "newest_data_date": "2026-11-29",
-   "updated_age_days": 13,
-   "status": "stale",
-   "why": "updated 13 days ago (limit 9)"
   }
  ],
  "broken_links": [
@@ -834,7 +622,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 31,
+   "fails_in_a_row": 32,
    "first_failed": "2026-11-10T13:44Z",
    "confirmed": true
   },
@@ -845,7 +633,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 30,
+   "fails_in_a_row": 31,
    "first_failed": "2026-11-11T12:40Z",
    "confirmed": true
   },
@@ -856,7 +644,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 28,
+   "fails_in_a_row": 29,
    "first_failed": "2026-11-13T13:05Z",
    "confirmed": true
   },
@@ -867,7 +655,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 24,
+   "fails_in_a_row": 25,
    "first_failed": "2026-11-17T14:28Z",
    "confirmed": true
   },
@@ -879,7 +667,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 23,
+   "fails_in_a_row": 24,
    "first_failed": "2026-11-18T13:56Z",
    "confirmed": true
   },
@@ -890,7 +678,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 22,
+   "fails_in_a_row": 23,
    "first_failed": "2026-11-19T14:19Z",
    "confirmed": true
   },
@@ -901,7 +689,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 19,
+   "fails_in_a_row": 20,
    "first_failed": "2026-11-22T13:27Z",
    "confirmed": true
   },
@@ -912,7 +700,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 18,
+   "fails_in_a_row": 19,
    "first_failed": "2026-11-23T16:00Z",
    "confirmed": true
   },
@@ -923,7 +711,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 17,
+   "fails_in_a_row": 18,
    "first_failed": "2026-11-24T16:03Z",
    "confirmed": true
   },
@@ -934,7 +722,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 15,
+   "fails_in_a_row": 16,
    "first_failed": "2026-11-26T14:51Z",
    "confirmed": true
   },
@@ -946,7 +734,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 13,
+   "fails_in_a_row": 14,
    "first_failed": "2026-11-28T13:49Z",
    "confirmed": true
   },
@@ -957,7 +745,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-12-05T14:01Z",
    "confirmed": true
   },
@@ -968,7 +756,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 4,
+   "fails_in_a_row": 5,
    "first_failed": "2026-12-09T18:44Z",
    "confirmed": true
   },
@@ -979,52 +767,34 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 4,
+   "fails_in_a_row": 5,
    "first_failed": "2026-12-09T18:44Z",
    "confirmed": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Camp_Simba",
+   "files": [
+    "basi-mondo.json"
+   ],
+   "code": 404,
+   "detail": "",
+   "fails_in_a_row": 1,
+   "first_failed": "2026-12-13T19:48Z",
+   "confirmed": false
+  },
+  {
+   "url": "https://www.globalsecurity.org/military/ops/iran-overhead.htm",
+   "files": [
+    "iran.json"
+   ],
+   "code": 402,
+   "detail": "",
+   "fails_in_a_row": 1,
+   "first_failed": "2026-12-13T19:48Z",
+   "confirmed": false
   }
  ],
  "mismatches": [
-  {
-   "fact": "BRENT on 2026-11-27",
-   "values": [
-    {
-     "file": "prezzi.json",
-     "path": "serie[id=brent].serie[2026-11-27]",
-     "value": 95.44,
-     "date": "2026-11-27"
-    },
-    {
-     "file": "eolico-filiera.json",
-     "path": "prezzi_collegati.serie[2]",
-     "value": 90.84,
-     "date": "2026-11-27",
-     "source": ""
-    }
-   ],
-   "severity": "low",
-   "note": "4.8% apart; different source or intraday reading (tolerance 2.5%)"
-  },
-  {
-   "fact": "TTF on 2026-11-27",
-   "values": [
-    {
-     "file": "prezzi.json",
-     "path": "serie[id=ttf].serie[2026-11-27]",
-     "value": 83.2,
-     "date": "2026-11-27"
-    },
-    {
-     "file": "supply-chain-ai.json",
-     "path": "colli[11].indicatori[0]",
-     "value": 84.8,
-     "date": "2026-11-27",
-     "source": "Yahoo Finance (prezzi.json)"
-    }
-   ],
-   "severity": "medium",
-   "note": "1.9% apart; the file says it copies prezzi.json: it holds an earlier provisional reading"
-  },
   {
    "fact": "report figure: Dutch gas storage fill on 8 Nov 2026 (%)",
    "values": [
@@ -1111,7 +881,7 @@
    "script": "raccolta/simulatore/controlla.py",
    "exit": 1,
    "seconds": 0.2,
-   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.94 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.04 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi"
+   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.93 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.05 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi"
   },
   {
    "validator": "wind calendar --rigoroso (output redirected)",
@@ -1125,7 +895,7 @@
    "script": "raccolta/stretti/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (33 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (33 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
+   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (34 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (34 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
   },
   {
    "validator": "basi-mondo --controlla",
@@ -1139,7 +909,7 @@
    "script": "raccolta/assicurazioni/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (79 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (80 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (543 giorni): cercarne una più recente"
+   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (80 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (81 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (544 giorni): cercarne una più recente"
   },
   {
    "validator": "ai-mondo / investimenti --valida",
@@ -1160,7 +930,7 @@
    "script": "raccolta/supply-chain-ai/raccogli.py",
    "exit": 0,
    "seconds": 0.2,
-   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 15 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
+   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 16 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
   },
   {
    "validator": "attacchi-russi --solo-valida",
@@ -1171,18 +941,18 @@
   }
  ],
  "counts": {
-  "aerei.json": 59,
+  "aerei.json": 56,
   "ai-mondo.json": 303,
   "ai.json": 66,
   "assicurazioni.json": 27,
-  "attacchi-analisti.json": 4365,
+  "attacchi-analisti.json": 4373,
   "attacchi-russi.json": 192,
-  "baltico-sicurezza.json": 117,
+  "baltico-sicurezza.json": 110,
   "basi-mondo.json": 181,
   "bunker-emissioni.json": 24,
   "calendario.json": 201,
   "cavi-incidenti.json": 14,
-  "cavi.json": 714,
+  "cavi.json": 715,
   "commercio.json": 38,
   "condotte.json": 454,
   "cyber-energia.json": 30,
@@ -1190,7 +960,7 @@
   "dossier.json": 1,
   "eolico-filiera.json": 19,
   "esposizione-nord.json": 10,
-  "eventi.json": 341,
+  "eventi.json": 336,
   "ferrovie.json": 49,
   "fissi.json": 192,
   "fronte-storico.json": 60,
@@ -1211,10 +981,10 @@
   "mercati.json": 1,
   "minerali.json": 25,
   "mobili.json": 139,
-  "navi.json": 123,
+  "navi.json": 117,
   "noli.json": 4,
-  "notizie-testate.json": 1999,
-  "notizie.json": 1830,
+  "notizie-testate.json": 1513,
+  "notizie.json": 1867,
   "nucleare.json": 167,
   "offshore-nord.json": 180,
   "paesi.json": 33,
@@ -1223,7 +993,7 @@
   "portwatch.json": 22,
   "prezzi.json": 33,
   "report.json": 5,
-  "rete-elettrica.json": 2376,
+  "rete-elettrica.json": 2404,
   "rischio.json": 18,
   "rotte.json": 239,
   "sanzioni-navi.json": 2022,
@@ -1239,6 +1009,6 @@
   "wind-calendar.json": 114,
   "world.json": 1896
  },
- "report": "report/qualita/2026-12-12.md",
+ "report": "report/qualita/2026-12-13.md",
  "errors": []
 }
