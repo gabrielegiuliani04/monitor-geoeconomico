@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T01:02Z",
+ "aggiornato": "2026-12-16T16:04Z",
  "data_riferimento": "2026-12-16",
  "metodo": "report/metodo-rischio.md",
  "nota": "Cruscotto del rischio: probabilità di disruption (1–5) × impatto (1–5) = punteggio 1–25. Ogni indicatore ha valore, soglie, stato, fonte e data. È una valutazione con regole esplicite, non una previsione: vedi il metodo per cosa il punteggio NON dice.",
@@ -40,15 +40,15 @@
   },
   {
    "file": "eventi.json",
-   "aggiornato": "2026-12-16T00:54Z"
+   "aggiornato": "2026-12-16T15:57Z"
   },
   {
    "file": "gas-italia.json",
-   "aggiornato": "2026-12-16T00:52Z"
+   "aggiornato": "2026-12-16T15:56Z"
   },
   {
    "file": "gpr.json",
-   "aggiornato": "2026-12-16T00:39Z"
+   "aggiornato": "2026-12-16T15:34Z"
   },
   {
    "file": "ibrido.json",
@@ -56,11 +56,11 @@
   },
   {
    "file": "navi.json",
-   "aggiornato": "2026-12-16T00:52Z"
+   "aggiornato": "2026-12-16T15:56Z"
   },
   {
    "file": "noli.json",
-   "aggiornato": "2026-12-16T00:39Z"
+   "aggiornato": "2026-12-16T15:34Z"
   },
   {
    "file": "paesi.json",
@@ -68,19 +68,19 @@
   },
   {
    "file": "portwatch.json",
-   "aggiornato": "2026-12-16T00:39Z"
+   "aggiornato": "2026-12-16T15:34Z"
   },
   {
    "file": "prezzi.json",
-   "aggiornato": "2026-12-15T15:31Z"
+   "aggiornato": "2026-12-16T09:33Z"
   },
   {
    "file": "scorte.json",
-   "aggiornato": "2026-12-16T00:41Z"
+   "aggiornato": "2026-12-16T15:43Z"
   },
   {
    "file": "ucraina-storico.json",
-   "aggiornato": "2026-12-16T00:53Z"
+   "aggiornato": "2026-12-16T15:57Z"
   }
  ],
  "unita": [
@@ -192,9 +192,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -17.72,
+     "valore": -17.59,
      "unita": "% sulla media 90 gg",
-     "testo": "82,29 USD/barile contro 100,01 di media 90 gg: -17,7%",
+     "testo": "82,14 USD/barile contro 99,67 di media 90 gg: -17,6%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -204,7 +204,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.067,
@@ -215,9 +215,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -14.26,
+     "valore": -14.74,
      "unita": "% sulla media 90 gg",
-     "testo": "71,50 EUR/MWh contro 83,39 di media 90 gg: -14,3%",
+     "testo": "71,03 EUR/MWh contro 83,31 di media 90 gg: -14,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -227,7 +227,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.067,
@@ -376,9 +376,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 35.88,
+     "valore": 39.41,
      "unita": "% su un anno",
-     "testo": "82,29 USD/barile, +35,9% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "82,14 USD/barile, +39,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "giallo",
      "soglie": {
       "verde": "meno di +10%",
@@ -388,7 +388,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.1,
@@ -399,9 +399,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 160.76,
+     "valore": 165.43,
      "unita": "% su un anno",
-     "testo": "71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -411,7 +411,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.1,
@@ -560,9 +560,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -17.72,
+     "valore": -17.59,
      "unita": "% sulla media 90 gg",
-     "testo": "82,29 USD/barile contro 100,01 di media 90 gg: -17,7%",
+     "testo": "82,14 USD/barile contro 99,67 di media 90 gg: -17,6%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -572,7 +572,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -675,9 +675,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 35.88,
+     "valore": 39.41,
      "unita": "% su un anno",
-     "testo": "82,29 USD/barile, +35,9% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "82,14 USD/barile, +39,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "giallo",
      "soglie": {
       "verde": "meno di +10%",
@@ -687,7 +687,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -830,9 +830,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -17.72,
+     "valore": -17.59,
      "unita": "% sulla media 90 gg",
-     "testo": "82,29 USD/barile contro 100,01 di media 90 gg: -17,7%",
+     "testo": "82,14 USD/barile contro 99,67 di media 90 gg: -17,6%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -842,7 +842,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -945,9 +945,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 35.88,
+     "valore": 39.41,
      "unita": "% su un anno",
-     "testo": "82,29 USD/barile, +35,9% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "82,14 USD/barile, +39,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "giallo",
      "soglie": {
       "verde": "meno di +10%",
@@ -957,7 +957,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -1100,7 +1100,7 @@
      "gruppo": "mercato",
      "valore": 22.56,
      "unita": "% sulla media 90 gg",
-     "testo": "3,91 USD/MMBtu contro 3,19 di media 90 gg: +22,6%",
+     "testo": "3,93 USD/MMBtu contro 3,20 di media 90 gg: +22,6%",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +5%",
@@ -1110,7 +1110,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/NG%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -1213,9 +1213,9 @@
     {
      "nome": "Gas Henry Hub (USA) contro un anno prima",
      "gruppo": "costo",
-     "valore": -2.57,
+     "valore": 1.08,
      "unita": "% su un anno",
-     "testo": "3,91 USD/MMBtu, -2,6% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "3,93 USD/MMBtu, +1,1% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +10%",
@@ -1225,7 +1225,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/NG%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -1234,7 +1234,7 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (1,4/5) è spinta da «Gas Henry Hub (USA) contro la media 90 gg» (3,91 USD/MMBtu contro 3,19 di media 90 gg: +22,6%). L'impatto è contenuto (1,6/5): nessuna voce di impatto è in rosso. Rispetto a 7 giorni fa il punteggio è stabile (3,0 → 2,2).",
+   "perche": "La probabilità (1,4/5) è spinta da «Gas Henry Hub (USA) contro la media 90 gg» (3,93 USD/MMBtu contro 3,20 di media 90 gg: +22,6%). L'impatto è contenuto (1,6/5): nessuna voce di impatto è in rosso. Rispetto a 7 giorni fa il punteggio è stabile (3,0 → 2,2).",
    "cosa_osservare": [],
    "esposti": [
     "Stati Uniti (container, soia e mais)",
@@ -1365,9 +1365,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -17.72,
+     "valore": -17.59,
      "unita": "% sulla media 90 gg",
-     "testo": "82,29 USD/barile contro 100,01 di media 90 gg: -17,7%",
+     "testo": "82,14 USD/barile contro 99,67 di media 90 gg: -17,6%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -1377,7 +1377,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -1480,9 +1480,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 35.88,
+     "valore": 39.41,
      "unita": "% su un anno",
-     "testo": "82,29 USD/barile, +35,9% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "82,14 USD/barile, +39,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "giallo",
      "soglie": {
       "verde": "meno di +10%",
@@ -1492,7 +1492,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -1653,9 +1653,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -17.72,
+     "valore": -17.59,
      "unita": "% sulla media 90 gg",
-     "testo": "82,29 USD/barile contro 100,01 di media 90 gg: -17,7%",
+     "testo": "82,14 USD/barile contro 99,67 di media 90 gg: -17,6%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -1665,7 +1665,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -1768,9 +1768,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 35.88,
+     "valore": 39.41,
      "unita": "% su un anno",
-     "testo": "82,29 USD/barile, +35,9% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "82,14 USD/barile, +39,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "giallo",
      "soglie": {
       "verde": "meno di +10%",
@@ -1780,7 +1780,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -1923,9 +1923,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -14.26,
+     "valore": -14.74,
      "unita": "% sulla media 90 gg",
-     "testo": "71,50 EUR/MWh contro 83,39 di media 90 gg: -14,3%",
+     "testo": "71,03 EUR/MWh contro 83,31 di media 90 gg: -14,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -1935,7 +1935,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -2038,9 +2038,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 160.76,
+     "valore": 165.43,
      "unita": "% su un anno",
-     "testo": "71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -2050,7 +2050,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -2166,9 +2166,9 @@
     {
      "nome": "Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)",
      "gruppo": "minaccia",
-     "valore": 44,
+     "valore": 33,
      "unita": "navi",
-     "testo": "44 navi nella fotografia AIS di oggi",
+     "testo": "33 navi nella fotografia AIS di oggi",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di 10",
@@ -2212,9 +2212,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -17.72,
+     "valore": -17.59,
      "unita": "% sulla media 90 gg",
-     "testo": "82,29 USD/barile contro 100,01 di media 90 gg: -17,7%",
+     "testo": "82,14 USD/barile contro 99,67 di media 90 gg: -17,6%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -2224,7 +2224,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -2327,9 +2327,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 35.88,
+     "valore": 39.41,
      "unita": "% su un anno",
-     "testo": "82,29 USD/barile, +35,9% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "82,14 USD/barile, +39,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "giallo",
      "soglie": {
       "verde": "meno di +10%",
@@ -2339,7 +2339,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -2348,7 +2348,7 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (2,3/5) è spinta da «Transiti, Stretti danesi (media 7 gg)» (41,3 navi/g contro 48,4 (stessi 7 giorni di un anno prima): -14,7%) e da «Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)» (44 navi nella fotografia AIS di oggi). L'impatto (3,7/5) è alto per «Mancanza di alternative» (4/5: il petrolio russo del Baltico non ha alternative marittime); «Strategic Petroleum Reserve (SPR) USA contro la media 5 anni» (267,1 milioni di barili il 2026-12-04 contro 428,9 di media 5 anni: -37,7%). Rispetto a 7 giorni fa il punteggio è in aumento (6,6 → 8,5).",
+   "perche": "La probabilità (2,3/5) è spinta da «Transiti, Stretti danesi (media 7 gg)» (41,3 navi/g contro 48,4 (stessi 7 giorni di un anno prima): -14,7%) e da «Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)» (33 navi nella fotografia AIS di oggi). L'impatto (3,7/5) è alto per «Mancanza di alternative» (4/5: il petrolio russo del Baltico non ha alternative marittime); «Strategic Petroleum Reserve (SPR) USA contro la media 5 anni» (267,1 milioni di barili il 2026-12-04 contro 428,9 di media 5 anni: -37,7%). Rispetto a 7 giorni fa il punteggio è in aumento (6,6 → 8,5).",
    "cosa_osservare": [
     "Transiti, Stretti danesi (media 7 gg): oggi -14,8%; sotto −50% scatta la regola della disruption in corso.",
     "Strategic Petroleum Reserve (SPR) USA contro la media 5 anni: 267,1 milioni di barili il 2026-12-04 contro 428,9 di media 5 anni: -37,7%.",
@@ -2723,9 +2723,9 @@
     {
      "nome": "Petrolio Brent contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -17.72,
+     "valore": -17.59,
      "unita": "% sulla media 90 gg",
-     "testo": "82,29 USD/barile contro 100,01 di media 90 gg: -17,7%",
+     "testo": "82,14 USD/barile contro 99,67 di media 90 gg: -17,6%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -2735,7 +2735,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.1,
@@ -2838,9 +2838,9 @@
     {
      "nome": "Petrolio Brent contro un anno prima",
      "gruppo": "costo",
-     "valore": 35.88,
+     "valore": 39.41,
      "unita": "% su un anno",
-     "testo": "82,29 USD/barile, +35,9% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "82,14 USD/barile, +39,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "giallo",
      "soglie": {
       "verde": "meno di +10%",
@@ -2850,7 +2850,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/BZ%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -2916,9 +2916,9 @@
     {
      "nome": "Gas da Mazara e Gela (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -4.41,
+     "valore": -4.83,
      "unita": "% sulla media annua",
-     "testo": "597,2 GWh/g contro una media annua di 624,8: -4,4%",
+     "testo": "594,5 GWh/g contro una media annua di 624,6: -4,8%",
      "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sulla media annua",
@@ -2929,11 +2929,11 @@
      "fonte": "ENTSOG Transparency Platform (dati Snam Rete Gas)",
      "link": "https://transparency.entsog.eu/",
      "file": "gas-italia.json",
-     "data": "2026-12-14",
+     "data": "2026-12-15",
      "tipo": "dato",
      "nota": "A settembre 2026 il TransMed scese a circa −37% senza causa documentata.",
      "disruption": false,
-     "media7": 597.2,
+     "media7": 594.5,
      "peso": 0.35,
      "punti": 1,
      "asse": "probabilita",
@@ -3012,9 +3012,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -14.26,
+     "valore": -14.74,
      "unita": "% sulla media 90 gg",
-     "testo": "71,50 EUR/MWh contro 83,39 di media 90 gg: -14,3%",
+     "testo": "71,03 EUR/MWh contro 83,31 di media 90 gg: -14,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -3024,7 +3024,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -3104,9 +3104,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 160.76,
+     "valore": 165.43,
      "unita": "% su un anno",
-     "testo": "71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -3116,7 +3116,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -3398,9 +3398,9 @@
     {
      "nome": "Gas TransMed a Mazara del Vallo (media 7 gg)",
      "gruppo": "flussi",
-     "valore": -3.3,
+     "valore": -3.72,
      "unita": "% sulla media annua",
-     "testo": "591,5 GWh/g contro una media annua di 611,7: -3,3%",
+     "testo": "588,8 GWh/g contro una media annua di 611,6: -3,7%",
      "stato": "verde",
      "soglie": {
       "verde": "≥ −10% sulla media annua",
@@ -3411,11 +3411,11 @@
      "fonte": "ENTSOG Transparency Platform (dati Snam Rete Gas)",
      "link": "https://transparency.entsog.eu/",
      "file": "gas-italia.json",
-     "data": "2026-12-14",
+     "data": "2026-12-15",
      "tipo": "dato",
      "nota": "A settembre 2026 il TransMed scese a circa −37% senza causa documentata.",
      "disruption": false,
-     "media7": 591.5,
+     "media7": 588.8,
      "peso": 0.35,
      "punti": 1,
      "asse": "probabilita",
@@ -3494,9 +3494,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -14.26,
+     "valore": -14.74,
      "unita": "% sulla media 90 gg",
-     "testo": "71,50 EUR/MWh contro 83,39 di media 90 gg: -14,3%",
+     "testo": "71,03 EUR/MWh contro 83,31 di media 90 gg: -14,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -3506,7 +3506,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -3542,7 +3542,7 @@
      "gruppo": "peso",
      "valore": 34.4,
      "unita": "%",
-     "testo": "34,4% degli ingressi da gasdotti e GNL (223,3 TWh)",
+     "testo": "34,4% degli ingressi da gasdotti e GNL (223,8 TWh)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno del 10%",
@@ -3609,9 +3609,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 160.76,
+     "valore": 165.43,
      "unita": "% su un anno",
-     "testo": "71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -3621,7 +3621,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -3630,7 +3630,7 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "Nessun indicatore anticipatore è in allerta: probabilità 1,0/5. L'impatto (4,3/5) è alto per «Mancanza di alternative» (4/5: solo più GNL, limitato dalla capacità dei rigassificatori (21,8 Mt/a)); «Gas TTF (Europa) contro un anno prima» (71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (4,3 → 4,3).",
+   "perche": "Nessun indicatore anticipatore è in allerta: probabilità 1,0/5. L'impatto (4,3/5) è alto per «Mancanza di alternative» (4/5: solo più GNL, limitato dalla capacità dei rigassificatori (21,8 Mt/a)); «Gas TTF (Europa) contro un anno prima» (71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (4,3 → 4,3).",
    "cosa_osservare": [
     "Stoccaggi gas Italia – riempimento contro la media 5 anni: 75,0 % il 2026-12-14 contro 82,3 di media 5 anni: -8,8%.",
     "In agenda il 2026-12-17: Consiglio europeo, Bruxelles (17-18 dicembre) (calendario.json).",
@@ -3764,9 +3764,9 @@
     {
      "nome": "Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)",
      "gruppo": "minaccia",
-     "valore": 44,
+     "valore": 33,
      "unita": "navi",
-     "testo": "44 navi nella fotografia AIS di oggi",
+     "testo": "33 navi nella fotografia AIS di oggi",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di 10",
@@ -3810,9 +3810,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -14.26,
+     "valore": -14.74,
      "unita": "% sulla media 90 gg",
-     "testo": "71,50 EUR/MWh contro 83,39 di media 90 gg: -14,3%",
+     "testo": "71,03 EUR/MWh contro 83,31 di media 90 gg: -14,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -3822,7 +3822,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -3925,9 +3925,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 160.76,
+     "valore": 165.43,
      "unita": "% su un anno",
-     "testo": "71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -3937,7 +3937,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -3946,7 +3946,7 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La probabilità (2,3/5) è spinta da «Transiti, Stretti danesi (media 7 gg)» (41,3 navi/g contro 48,4 (stessi 7 giorni di un anno prima): -14,7%) e da «Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)» (44 navi nella fotografia AIS di oggi). L'impatto (3,9/5) è alto per «Gas TTF (Europa) contro un anno prima» (71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)); «Stoccaggi gas Germania – riempimento contro la media 5 anni» (45,0 % il 2026-12-14 contro 77,4 di media 5 anni: -41,9%). Rispetto a 7 giorni fa il punteggio è in aumento (6,2 → 9,0).",
+   "perche": "La probabilità (2,3/5) è spinta da «Transiti, Stretti danesi (media 7 gg)» (41,3 navi/g contro 48,4 (stessi 7 giorni di un anno prima): -14,7%) e da «Petroliere sanzionate o della flotta ombra viste ora nel Baltico (AIS)» (33 navi nella fotografia AIS di oggi). L'impatto (3,9/5) è alto per «Gas TTF (Europa) contro un anno prima» (71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)); «Stoccaggi gas Germania – riempimento contro la media 5 anni» (45,0 % il 2026-12-14 contro 77,4 di media 5 anni: -41,9%). Rispetto a 7 giorni fa il punteggio è in aumento (6,2 → 9,0).",
    "cosa_osservare": [
     "Transiti, Stretti danesi (media 7 gg): oggi -14,8%; sotto −50% scatta la regola della disruption in corso.",
     "Incidenti a cavi e condotte sottomarine (ultimi 12 mesi): oggi 1 incidente: 2025-12-31 Golfo di Finlandia: cavi Elisa e Arelion Helsinki-Tallinn…; diventa rosso con 2 o più.",
@@ -4377,9 +4377,9 @@
     {
      "nome": "Gas TTF (Europa) contro la media 90 gg",
      "gruppo": "mercato",
-     "valore": -14.26,
+     "valore": -14.74,
      "unita": "% sulla media 90 gg",
-     "testo": "71,50 EUR/MWh contro 83,39 di media 90 gg: -14,3%",
+     "testo": "71,03 EUR/MWh contro 83,31 di media 90 gg: -14,7%",
      "stato": "verde",
      "soglie": {
       "verde": "meno di +5%",
@@ -4389,7 +4389,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Segnale anticipatore: il mercato prezza un rischio nuovo. Future più vicino, non prezzo ufficiale.",
      "peso": 0.2,
@@ -4538,9 +4538,9 @@
     {
      "nome": "Gas TTF (Europa) contro un anno prima",
      "gruppo": "costo",
-     "valore": 160.76,
+     "valore": 165.43,
      "unita": "% su un anno",
-     "testo": "71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)",
+     "testo": "71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)",
      "stato": "rosso",
      "soglie": {
       "verde": "meno di +10%",
@@ -4550,7 +4550,7 @@
      "fonte": "Yahoo Finance",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
      "file": "prezzi.json",
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "tipo": "dato",
      "nota": "Il costo che famiglie e imprese pagano già. Variazione a 1 anno letta dal campo 'var.1a' (la serie pubblicata copre solo circa 3 mesi): nello storico ricostruito resta uguale.",
      "peso": 0.2,
@@ -4559,7 +4559,7 @@
      "domanda": "Quanto costa già?"
     }
    ],
-   "perche": "La disruption è già in corso (Petroliere e metaniere, Stretto di Hormuz (media 7 gg): 1,7 navi/g contro 48,2 (media del 2025, prima della guerra): -96,4%): per regola la probabilità è 5. L'impatto (4,8/5) è alto per «Mancanza di alternative» (5/5: nessuna: solo il gasdotto Dolphin verso Emirati e Oman, con poca capacità libera); «Gas TTF (Europa) contro un anno prima» (71,50 EUR/MWh, +160,8% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (24,0 → 24,0).",
+   "perche": "La disruption è già in corso (Petroliere e metaniere, Stretto di Hormuz (media 7 gg): 1,7 navi/g contro 48,2 (media del 2025, prima della guerra): -96,4%): per regola la probabilità è 5. L'impatto (4,8/5) è alto per «Mancanza di alternative» (5/5: nessuna: solo il gasdotto Dolphin verso Emirati e Oman, con poca capacità libera); «Gas TTF (Europa) contro un anno prima» (71,03 EUR/MWh, +165,4% su un anno (variazione pubblicata in prezzi.json)). Rispetto a 7 giorni fa il punteggio è stabile (24,0 → 24,0).",
    "cosa_osservare": [
     "Fine della disruption: «Petroliere e metaniere, Stretto di Hormuz (media 7 gg)» sopra −30% del riferimento (circa 33,7 navi/g) per due settimane di fila.",
     "Stoccaggi gas Italia – riempimento contro la media 5 anni: 75,0 % il 2026-12-14 contro 82,3 di media 5 anni: -8,8%.",
@@ -5064,14 +5064,14 @@
       {
        "descrizione": "Brent tra 90 e 115 $",
        "metrica": "prezzo.brent",
-       "valore": 82.29,
+       "valore": 82.14,
        "condizione": "tra [90, 115]",
        "attivo": false
       },
       {
        "descrizione": "TTF tra 75 e 105 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 71.5,
+       "valore": 71.03,
        "condizione": "tra [75, 105]",
        "attivo": false
       },
@@ -5116,14 +5116,14 @@
       {
        "descrizione": "Brent sopra 118,35 $",
        "metrica": "prezzo.brent",
-       "valore": 82.29,
+       "valore": 82.14,
        "condizione": "> 118.35",
        "attivo": false
       },
       {
        "descrizione": "TTF sopra 103,94 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 71.5,
+       "valore": 71.03,
        "condizione": "> 103.94",
        "attivo": false
       },
@@ -5154,14 +5154,14 @@
       {
        "descrizione": "Brent sotto 85 $",
        "metrica": "prezzo.brent",
-       "valore": 82.29,
+       "valore": 82.14,
        "condizione": "< 85",
        "attivo": true
       },
       {
        "descrizione": "TTF sotto 70 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 71.5,
+       "valore": 71.03,
        "condizione": "< 70",
        "attivo": false
       },
@@ -5327,7 +5327,7 @@
       {
        "descrizione": "Flotta ombra visibile tra 20 e 60 petroliere",
        "metrica": "navi.flotta_ombra_baltico",
-       "valore": 44,
+       "valore": 33,
        "condizione": "tra [20, 60]",
        "attivo": true
       },
@@ -5365,7 +5365,7 @@
       {
        "descrizione": "Flotta ombra visibile oltre 60 petroliere",
        "metrica": "navi.flotta_ombra_baltico",
-       "valore": 44,
+       "valore": 33,
        "condizione": "> 60",
        "attivo": false
       },
@@ -5389,7 +5389,7 @@
       {
        "descrizione": "Flotta ombra visibile sotto 20 petroliere",
        "metrica": "navi.flotta_ombra_baltico",
-       "valore": 44,
+       "valore": 33,
        "condizione": "< 20",
        "attivo": false
       },
@@ -5427,7 +5427,7 @@
       {
        "descrizione": "Mazara tra 550 e 700 GWh/g (media 7 gg)",
        "metrica": "gas.mazara.media7",
-       "valore": 591.5,
+       "valore": 588.8,
        "condizione": "tra [550, 700]",
        "attivo": true
       },
@@ -5441,7 +5441,7 @@
       {
        "descrizione": "TTF tra 75 e 105 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 71.5,
+       "valore": 71.03,
        "condizione": "tra [75, 105]",
        "attivo": false
       }
@@ -5458,7 +5458,7 @@
       {
        "descrizione": "Mazara sotto 420 GWh/g (media 7 gg)",
        "metrica": "gas.mazara.media7",
-       "valore": 591.5,
+       "valore": 588.8,
        "condizione": "< 420",
        "attivo": false
       },
@@ -5472,7 +5472,7 @@
       {
        "descrizione": "TTF sopra 103,94 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 71.5,
+       "valore": 71.03,
        "condizione": "> 103.94",
        "attivo": false
       },
@@ -5503,7 +5503,7 @@
       {
        "descrizione": "Mazara sopra 650 GWh/g (media 7 gg)",
        "metrica": "gas.mazara.media7",
-       "valore": 591.5,
+       "valore": 588.8,
        "condizione": "> 650",
        "attivo": false
       },
@@ -5517,7 +5517,7 @@
       {
        "descrizione": "TTF sotto 70 €/MWh",
        "metrica": "prezzo.ttf",
-       "valore": 71.5,
+       "valore": 71.03,
        "condizione": "< 70",
        "attivo": false
       }

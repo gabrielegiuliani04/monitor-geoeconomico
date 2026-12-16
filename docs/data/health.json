@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16T01:03Z",
+ "updated": "2026-12-16T16:06Z",
  "date": "2026-12-16",
  "overall": "red",
  "rule": "red: secret found, file unparsable/missing, or 3+ high problems; amber: any high or medium problem; green otherwise",
- "seconds": 46.5,
+ "seconds": 73.0,
  "summary": {
   "critical": 0,
   "high": 3,
-  "medium": 63,
-  "low": 3,
+  "medium": 66,
+  "low": 4,
   "info": 7
  },
  "checks": [
@@ -46,7 +46,7 @@
    "area": "errors",
    "name": "errori/errors arrays",
    "status": "amber",
-   "detail": "33 errors in 12 files"
+   "detail": "35 errors in 13 files"
   },
   {
    "area": "consistency",
@@ -82,13 +82,13 @@
    "area": "links",
    "name": "source links (rotating sample)",
    "status": "amber",
-   "detail": "167 of 15850 distinct links checked today: 9 blocked, 16 broken, 142 ok; 16 confirmed broken, 0 failed once (rolling record)"
+   "detail": "167 of 16311 distinct links checked today: 5 blocked, 18 broken, 3 error, 141 ok; 17 confirmed broken, 1 failed once (rolling record)"
   },
   {
    "area": "smoke",
    "name": "browser smoke test",
    "status": "red",
-   "detail": "run 2026-12-16T01:03Z: 49 passed, 1 failed"
+   "detail": "run 2026-12-16T16:06Z: 49 passed, 1 failed"
   }
  ],
  "problems": [
@@ -110,7 +110,7 @@
    "severity": "high",
    "area": "validators",
    "file": "raccolta/simulatore/controlla.py",
-   "problem": "validator 'simulatore' exit 1: ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.86 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.11 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi",
+   "problem": "validator 'simulatore' exit 1: ERRORE: passaggio canale-di-sicilia: flusso Gas, TransMed = 20.86, gas-italia.json dice 21.17 bcm | ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.93 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.05 (eseguire --scrivi) | Esito: 3 errori, 1 avvisi",
    "fix": "Run the validator by hand, read its output and fix the curated input it names."
   },
   {
@@ -201,7 +201,7 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/calendario.json",
-   "problem": "collector error: {\"fonte\": \"EIA WPSR tabella 1\", \"errore\": \"HTTP Error 403: Forbidden\", \"quando\": \"2026-12-16T00:52Z\"}",
+   "problem": "collector error: {\"fonte\": \"EIA WPSR tabella 1\", \"errore\": \"HTTP Error 403: Forbidden\", \"quando\": \"2026-12-16T15:56Z\"}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -229,7 +229,7 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/navi.json",
-   "problem": "collector error: DMA indice https://web.ais.dk/aisdata/ non raggiungibile: <urlopen error timed out>",
+   "problem": "collector error: DMA indice https://web.ais.dk/aisdata/ non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'web.ais.dk'. (_ssl.c:1011)>",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -237,6 +237,13 @@
    "area": "errors",
    "file": "docs/data/noli.json",
    "problem": "collector error: Noli Drewry WCI: Drewry: valore del WCI non trovato",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "collector error: err_news (ERR News): HTTPError: HTTP Error 403: Forbidden",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -307,6 +314,13 @@
    "area": "errors",
    "file": "docs/data/paesi.json",
    "problem": "collector error: Comtrade NO 2025 export totale: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=579&period=2025&flowCode=X&cmdCode=TOTAL: HTTP Error 403: Quota Exceeded",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/scorte.json",
+   "problem": "collector error: EIA WCESTUS1: pagina pubblica non riuscita (https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx: The read operation timed out); EIA_API_KEY non impostata per il ripiego API v2",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -549,9 +563,16 @@
   },
   {
    "severity": "medium",
+   "area": "links",
+   "file": "docs/data/ucraina-storico.json",
+   "problem": "broken: https://www.nn.ru/text/incidents/2024/08/14/73955750/ (428)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "medium",
    "area": "schema",
    "file": "docs/data/navi.json",
-   "problem": "source fields on 'elementi': link missing in 130/130, affidabilita missing in 130/130",
+   "problem": "source fields on 'elementi': link missing in 124/124, affidabilita missing in 124/124",
    "fix": "Add fonte/link/data_fonte/affidabilita to the points in the curated input of this collector (raccolta/AGENTI.md, Punti)."
   },
   {
@@ -560,6 +581,13 @@
    "file": "docs/data/paesi.json",
    "problem": "... and 2 more errors",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "low",
+   "area": "links",
+   "file": "docs/data/eventi.json",
+   "problem": "failed once (re-checked tomorrow): https://www.afp.com/en/flooding-power-cuts-and-evacuations-hurricane-polo-slams-mexico (404)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
   },
   {
    "severity": "low",
@@ -743,7 +771,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 34,
+   "fails_in_a_row": 35,
    "first_failed": "2026-11-10T13:44Z",
    "confirmed": true
   },
@@ -754,7 +782,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 33,
+   "fails_in_a_row": 34,
    "first_failed": "2026-11-11T12:40Z",
    "confirmed": true
   },
@@ -765,7 +793,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 31,
+   "fails_in_a_row": 32,
    "first_failed": "2026-11-13T13:05Z",
    "confirmed": true
   },
@@ -776,7 +804,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 27,
+   "fails_in_a_row": 28,
    "first_failed": "2026-11-17T14:28Z",
    "confirmed": true
   },
@@ -788,7 +816,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 26,
+   "fails_in_a_row": 27,
    "first_failed": "2026-11-18T13:56Z",
    "confirmed": true
   },
@@ -799,7 +827,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 25,
+   "fails_in_a_row": 26,
    "first_failed": "2026-11-19T14:19Z",
    "confirmed": true
   },
@@ -810,7 +838,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 22,
+   "fails_in_a_row": 23,
    "first_failed": "2026-11-22T13:27Z",
    "confirmed": true
   },
@@ -821,7 +849,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 21,
+   "fails_in_a_row": 22,
    "first_failed": "2026-11-23T16:00Z",
    "confirmed": true
   },
@@ -832,7 +860,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 20,
+   "fails_in_a_row": 21,
    "first_failed": "2026-11-24T16:03Z",
    "confirmed": true
   },
@@ -843,7 +871,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 18,
+   "fails_in_a_row": 19,
    "first_failed": "2026-11-26T14:51Z",
    "confirmed": true
   },
@@ -855,7 +883,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 16,
+   "fails_in_a_row": 17,
    "first_failed": "2026-11-28T13:49Z",
    "confirmed": true
   },
@@ -866,8 +894,19 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 10,
+   "fails_in_a_row": 11,
    "first_failed": "2026-12-05T14:01Z",
+   "confirmed": true
+  },
+  {
+   "url": "https://www.nn.ru/text/incidents/2024/08/14/73955750/",
+   "files": [
+    "ucraina-storico.json"
+   ],
+   "code": 428,
+   "detail": "",
+   "fails_in_a_row": 10,
+   "first_failed": "2026-11-27T14:41Z",
    "confirmed": true
   },
   {
@@ -877,7 +916,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-12-09T18:44Z",
    "confirmed": true
   },
@@ -888,7 +927,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-12-09T18:44Z",
    "confirmed": true
   },
@@ -899,7 +938,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 3,
+   "fails_in_a_row": 4,
    "first_failed": "2026-12-13T19:48Z",
    "confirmed": true
   },
@@ -910,9 +949,20 @@
    ],
    "code": 402,
    "detail": "",
-   "fails_in_a_row": 3,
+   "fails_in_a_row": 4,
    "first_failed": "2026-12-13T19:48Z",
    "confirmed": true
+  },
+  {
+   "url": "https://www.afp.com/en/flooding-power-cuts-and-evacuations-hurricane-polo-slams-mexico",
+   "files": [
+    "eventi.json"
+   ],
+   "code": 404,
+   "detail": "",
+   "fails_in_a_row": 1,
+   "first_failed": "2026-12-16T16:06Z",
+   "confirmed": false
   }
  ],
  "mismatches": [
@@ -1002,7 +1052,7 @@
    "script": "raccolta/simulatore/controlla.py",
    "exit": 1,
    "seconds": 0.2,
-   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.86 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.11 (eseguire --scrivi) | Esito: 2 errori, 2 avvisi"
+   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.93 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.05 (eseguire --scrivi) | Esito: 3 errori, 1 avvisi"
   },
   {
    "validator": "wind calendar --rigoroso (output redirected)",
@@ -1062,16 +1112,16 @@
   }
  ],
  "counts": {
-  "aerei.json": 64,
+  "aerei.json": 81,
   "ai-mondo.json": 303,
   "ai.json": 66,
   "assicurazioni.json": 27,
-  "attacchi-analisti.json": 4379,
+  "attacchi-analisti.json": 4388,
   "attacchi-russi.json": 192,
-  "baltico-sicurezza.json": 126,
+  "baltico-sicurezza.json": 115,
   "basi-mondo.json": 181,
   "bunker-emissioni.json": 24,
-  "calendario.json": 203,
+  "calendario.json": 204,
   "cavi-incidenti.json": 14,
   "cavi.json": 715,
   "commercio.json": 38,
@@ -1081,7 +1131,7 @@
   "dossier.json": 1,
   "eolico-filiera.json": 19,
   "esposizione-nord.json": 10,
-  "eventi.json": 337,
+  "eventi.json": 338,
   "ferrovie.json": 49,
   "fissi.json": 192,
   "fronte-storico.json": 60,
@@ -1102,10 +1152,10 @@
   "mercati.json": 1,
   "minerali.json": 25,
   "mobili.json": 140,
-  "navi.json": 130,
+  "navi.json": 124,
   "noli.json": 4,
-  "notizie-testate.json": 1924,
-  "notizie.json": 2043,
+  "notizie-testate.json": 2356,
+  "notizie.json": 2100,
   "nucleare.json": 167,
   "offshore-nord.json": 180,
   "paesi.json": 33,
@@ -1118,7 +1168,7 @@
   "rischio.json": 18,
   "rotte.json": 239,
   "sanzioni-navi.json": 2022,
-  "scorte.json": 46,
+  "scorte.json": 45,
   "simulatore.json": 9,
   "stretti-dettaglio.json": 13,
   "stretti.json": 16,
