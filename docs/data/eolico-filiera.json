@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T10:21Z",
+ "aggiornato": "2026-12-27T11:18Z",
  "fonti": [
   {
    "nome": "WindEurope, Wind energy in Europe - 2025 Statistics and the outlook for 2026-2030 (tabelle 1 e 4)",
@@ -2373,18 +2373,18 @@
      "quota_obiettivo_2030_previsto_pct": 29.7,
      "baltico_emodnet": {
       "mw_per_stato": {
-       "autorizzato": 2895,
-       "in costruzione": 3834,
-       "operativo": 2694
+       "autorizzato": 3275,
+       "operativo": 3155,
+       "in costruzione": 3358
       },
       "operativo_mw_per_paese": {
-       "DE": 1346,
+       "DE": 1807,
        "DK": 1077,
        "FI": 113,
        "SE": 158
       },
-      "quota_obiettivo_2030_operativo_pct": 13.7,
-      "quota_obiettivo_2030_con_cantieri_pct": 33.3,
+      "quota_obiettivo_2030_operativo_pct": 16.1,
+      "quota_obiettivo_2030_con_cantieri_pct": 33.2,
       "fonte": "docs/data/offshore-nord.json (EMODnet Human Activities, riepilogo_mw)",
       "avvertenza": "Lo stato EMODnet puo' non coincidere con WindEurope (aggiornamenti diversi)."
      }
@@ -2601,70 +2601,70 @@
    {
     "id": "us2y",
     "nome": "Titolo di Stato USA 2 anni",
-    "ultimo": 4.81,
+    "ultimo": 4.85,
     "unita": "% rendimento",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 0,
-     "1m": 1,
-     "ytd": 134,
-     "1a": 135
+     "1g": -1,
+     "1m": 22,
+     "ytd": 138,
+     "1a": 138
     },
     "perche_conta": "Tasso a breve: aspettative di politica monetaria, condizioni del debito di costruzione."
    },
    {
     "id": "us10y",
     "nome": "Titolo di Stato USA 10 anni",
-    "ultimo": 4.98,
+    "ultimo": 5.04,
     "unita": "% rendimento",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": -1,
-     "1m": -9,
-     "ytd": 80,
-     "1a": 86
+     "1g": 1,
+     "1m": 13,
+     "ytd": 86,
+     "1a": 89
     },
     "perche_conta": "Tasso a lungo termine (proxy del costo del capitale globale): un parco offshore e' quasi tutto capex, ogni punto di tasso pesa sul prezzo necessario."
    },
    {
     "id": "brent",
     "nome": "Petrolio Brent",
-    "ultimo": 88.23,
+    "ultimo": 90.8,
     "unita": "USD/barile",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": -1.59,
-     "1m": -4.05,
-     "ytd": 45.0,
-     "1a": 47.49
+     "1g": 0.17,
+     "1m": -0.66,
+     "ytd": 49.22,
+     "1a": 45.89
     },
     "perche_conta": "Petrolio: concorrenza per navi e cantieri con l'offshore oil & gas."
    },
    {
     "id": "ttf",
     "nome": "Gas TTF (Europa)",
-    "ultimo": 70.46,
+    "ultimo": 63.84,
     "unita": "EUR/MWh",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 0.96,
-     "1m": -12.85,
-     "ytd": 150.21,
-     "1a": 154.83
+     "1g": -4.01,
+     "1m": -30.36,
+     "ytd": 126.7,
+     "1a": 127.27
     },
     "perche_conta": "Prezzo del gas europeo: fissa spesso il prezzo marginale dell'elettricita' e quindi i ricavi attesi (e il costo dei CfD per lo Stato)."
    },
    {
     "id": "eurusd",
     "nome": "EUR/USD",
-    "ultimo": 1.0731,
+    "ultimo": 1.0675,
     "unita": "USD per 1 EUR",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 0.55,
-     "1m": -2.38,
-     "ytd": -8.65,
-     "1a": -8.61
+     "1g": -0.26,
+     "1m": -2.14,
+     "ytd": -9.13,
+     "1a": -9.5
     },
     "perche_conta": "Navi e componenti si pagano spesso in USD; ricavi in EUR/GBP/DKK."
    }
@@ -2683,7 +2683,7 @@
     "nota": "serie non presente in prezzi.json: da aggiungere allo script dei mercati"
    }
   ],
-  "aggiornato_prezzi": "2026-12-19T00:45Z"
+  "aggiornato_prezzi": "2026-12-26T01:26Z"
  },
  "collegamenti": {
   "file_nord": {
@@ -2691,22 +2691,22 @@
     {
      "file": "porti-nord.json",
      "presente": true,
-     "aggiornato": "2026-12-19T10:32Z"
+     "aggiornato": "2026-12-26T11:30Z"
     },
     {
      "file": "offshore-nord.json",
      "presente": true,
-     "aggiornato": "2026-12-19T10:32Z"
+     "aggiornato": "2026-12-26T11:30Z"
     },
     {
      "file": "baltico-sicurezza.json",
      "presente": true,
-     "aggiornato": "2026-12-19T10:32Z"
+     "aggiornato": "2026-12-26T11:30Z"
     },
     {
      "file": "esposizione-nord.json",
      "presente": true,
-     "aggiornato": "2026-12-19T10:32Z"
+     "aggiornato": "2026-12-26T11:30Z"
     }
    ],
    "corrispondenze": [

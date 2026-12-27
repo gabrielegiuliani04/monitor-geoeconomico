@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20T10:20Z",
- "data_riferimento": "2026-12-20",
+ "aggiornato": "2026-12-27T11:17Z",
+ "data_riferimento": "2026-12-27",
  "fonti": [
   {
    "nome": "USGS, Mineral Commodity Summaries 2026",
@@ -13,7 +13,7 @@
    "link": null,
    "file": "raccolta/supply-chain-ai/*.json",
    "licenza": "fatti citati con fonte e link per ogni voce",
-   "data_dato": "2026-12-20"
+   "data_dato": "2026-12-27"
   },
   {
    "nome": "OpenStreetMap Nominatim (geocodifica una tantum)",
@@ -25,35 +25,35 @@
  "fonti_osservatorio": [
   {
    "nome": "prezzi.json",
-   "aggiornato": "2026-12-19T00:45Z"
+   "aggiornato": "2026-12-26T01:26Z"
   },
   {
    "nome": "portwatch.json",
-   "aggiornato": "2026-12-19T10:15Z"
+   "aggiornato": "2026-12-26T11:13Z"
   },
   {
    "nome": "ai.json",
-   "aggiornato": "2026-12-20"
+   "aggiornato": "2026-12-27"
   },
   {
    "nome": "ai-mondo.json",
-   "aggiornato": "2026-12-20T10:20Z"
+   "aggiornato": "2026-12-27T11:17Z"
   },
   {
    "nome": "stretti-dettaglio.json",
-   "aggiornato": "2026-12-19T10:34Z"
+   "aggiornato": "2026-12-26T11:32Z"
   },
   {
    "nome": "cavi-incidenti.json",
-   "aggiornato": "2026-12-20T09:44Z"
+   "aggiornato": "2026-12-27T10:42Z"
   },
   {
    "nome": "rete-elettrica.json",
-   "aggiornato": "2026-12-20T10:17Z"
+   "aggiornato": "2026-12-27T11:14Z"
   },
   {
    "nome": "cavi.json",
-   "aggiornato": "2026-12-20T09:44Z"
+   "aggiornato": "2026-12-27T10:42Z"
   },
   {
    "nome": "minerali.json",
@@ -65,7 +65,7 @@
   },
   {
    "nome": "investimenti.json",
-   "aggiornato": "2026-12-20T10:20Z"
+   "aggiornato": "2026-12-27T11:17Z"
   }
  ],
  "nota": "Catena del valore dell'AI dalla miniera al data center, in 8 anelli. elementi = nodi (punti con lat/lon); archi = collegamenti da → a (g = [[lon, lat], ...]); colli = colli di bottiglia con indicatori, valori e stato rispetto a soglie che sono una VALUTAZIONE dell'osservatorio; controlli = controlli all'export 2022-2026; materie = produzione per paese (USGS) con quote calcolate; titoli = titoli quotati collegati, con prezzo da prezzi.json quando seguito. Gli archi di tipo 'valutazione' sono percorsi tipici, non tracciati reali. Non è una raccomandazione di investimento.",
@@ -3317,10 +3317,10 @@
      "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/09/china-extends-suspension-of-rare-earth-export-controls-until-january",
      "data": "2026-11-09",
      "affidabilita": "media",
-     "nota": "scadenza 2027-01-10; stato del controllo: sospeso; giorni contati al 2026-12-20; proroga annunciata, testo primario non reperito",
+     "nota": "scadenza 2027-01-10; stato del controllo: sospeso; giorni contati al 2026-12-27; proroga annunciata, testo primario non reperito",
      "verifica": "proroga annunciata, testo primario non reperito",
-     "valore": 21,
-     "stato": "attenzione"
+     "valore": 14,
+     "stato": "critico"
     },
     {
      "nome": "Giorni alla fine della sospensione del divieto di export di gallio e germanio verso gli USA",
@@ -3333,8 +3333,8 @@
      "link": "https://www.fastmarkets.com/insights/china-suspends-export-prohibition-on-superhard-materials-us/",
      "data": "2025-11-09",
      "affidabilita": "alta",
-     "nota": "scadenza 2026-11-27; stato del controllo: sospeso; giorni contati al 2026-12-20",
-     "valore": -23,
+     "nota": "scadenza 2026-11-27; stato del controllo: sospeso; giorni contati al 2026-12-27",
+     "valore": -30,
      "stato": "critico"
     },
     {
@@ -3377,14 +3377,14 @@
      "soglia_critica": -50,
      "fonte": "IMF PortWatch (portwatch.json)",
      "link": "https://portwatch.imf.org/",
-     "data": "2026-12-13",
+     "data": "2026-12-20",
      "affidabilita": "alta",
-     "nota": "media 7 giorni 2026-12-07 – 2026-12-13; navi con AIS acceso",
+     "nota": "media 7 giorni 2026-12-14 – 2026-12-20; navi con AIS acceso",
      "dettaglio": {
       "navi_giorno": 3.7,
-      "anno_prima": 54.1
+      "anno_prima": 48.6
      },
-     "valore": -93.2,
+     "valore": -92.4,
      "stato": "critico"
     },
     {
@@ -3518,9 +3518,9 @@
      "soglia_critica": -25,
      "fonte": "Yahoo Finance (prezzi.json)",
      "link": "https://finance.yahoo.com/quote/ASML",
-     "data": "2026-12-18",
+     "data": "2026-12-24",
      "affidabilita": "alta",
-     "valore": 2.8,
+     "valore": 0.6,
      "stato": "normale"
     }
    ],
@@ -3566,14 +3566,14 @@
      "soglia_critica": -40,
      "fonte": "IMF PortWatch (portwatch.json)",
      "link": "https://portwatch.imf.org/",
-     "data": "2026-12-13",
+     "data": "2026-12-20",
      "affidabilita": "alta",
-     "nota": "media 7 giorni 2026-12-07 – 2026-12-13; navi con AIS acceso",
+     "nota": "media 7 giorni 2026-12-14 – 2026-12-20; navi con AIS acceso",
      "dettaglio": {
-      "navi_giorno": 207.6,
-      "anno_prima": 180.0
+      "navi_giorno": 205.4,
+      "anno_prima": 231.3
      },
-     "valore": 15.3,
+     "valore": -11.2,
      "stato": "normale"
     },
     {
@@ -3585,7 +3585,7 @@
      "soglia_critica": 3,
      "fonte": "cavi-incidenti.json (osservatorio)",
      "link": "https://www.submarinecablemap.com/",
-     "data": "2026-12-20",
+     "data": "2026-12-27",
      "affidabilita": "media",
      "eventi": [
       "Matsu: cavo Taiwan-Matsu n. 3 tagliato al largo di Dongyin"
@@ -3602,9 +3602,9 @@
      "soglia_critica": -25,
      "fonte": "Yahoo Finance (prezzi.json)",
      "link": "https://finance.yahoo.com/quote/TSM",
-     "data": "2026-12-18",
+     "data": "2026-12-24",
      "affidabilita": "alta",
-     "valore": -2.1,
+     "valore": -0.3,
      "stato": "normale"
     }
    ],
@@ -3688,9 +3688,9 @@
      "soglia_critica": -25,
      "fonte": "Yahoo Finance (prezzi.json)",
      "link": "https://finance.yahoo.com/quote/000660.KS",
-     "data": "2026-12-18",
+     "data": "2026-12-24",
      "affidabilita": "alta",
-     "valore": 7.1,
+     "valore": 1.7,
      "stato": "normale"
     }
    ],
@@ -3828,11 +3828,10 @@
      "soglia_critica": 70,
      "fonte": "Yahoo Finance (prezzi.json)",
      "link": "https://finance.yahoo.com/quote/TTF%3DF",
-     "data": "2026-12-18",
-     "affidabilita": "media",
-     "nota": "serie marcata provvisoria in prezzi.json",
-     "valore": 70.5,
-     "stato": "critico"
+     "data": "2026-12-24",
+     "affidabilita": "alta",
+     "valore": 63.8,
+     "stato": "attenzione"
     },
     {
      "nome": "Gas Henry Hub (USA)",
@@ -3843,15 +3842,14 @@
      "soglia_critica": 6,
      "fonte": "Yahoo Finance (prezzi.json)",
      "link": "https://finance.yahoo.com/quote/NG%3DF",
-     "data": "2026-12-18",
-     "affidabilita": "media",
-     "nota": "serie marcata provvisoria in prezzi.json",
-     "valore": 3.6,
+     "data": "2026-12-24",
+     "affidabilita": "alta",
+     "valore": 3.4,
      "stato": "normale"
     }
    ],
-   "stato": "critico",
-   "stato_congiunturale": "critico"
+   "stato": "attenzione",
+   "stato_congiunturale": "attenzione"
   },
   {
    "id": "C13",
@@ -3893,9 +3891,9 @@
      "soglia_critica": -25,
      "fonte": "Yahoo Finance (prezzi.json)",
      "link": "https://finance.yahoo.com/quote/NVDA",
-     "data": "2026-12-18",
+     "data": "2026-12-24",
      "affidabilita": "alta",
-     "valore": -6.5,
+     "valore": -8.7,
      "stato": "normale"
     }
    ],
@@ -4044,7 +4042,7 @@
    "data_fonte": "2025-11-09",
    "affidabilita": "alta",
    "note": "Sospeso il 9 novembre 2025 fino al 27 novembre 2026 (annuncio MOFCOM n. 72 del 2025). Restano licenze e divieto verso utilizzatori militari. Alla data del 9 novembre 2026 non trovata una proroga pubblicata.",
-   "giorni_alla_scadenza": -23
+   "giorni_alla_scadenza": -30
   },
   {
    "id": "CN-2025-04-TR",
@@ -4085,7 +4083,7 @@
    "data_fonte": "2026-11-09",
    "affidabilita": "media",
    "note": "Applied Materials stimava 600 milioni di dollari di ricavi persi nell'esercizio 2026 (TipRanks, ottobre 2025). Sospesa da novembre 2025 con la tregua di Busan; sospensione prorogata al 10 gennaio 2027.",
-   "giorni_alla_scadenza": 21
+   "giorni_alla_scadenza": 14
   },
   {
    "id": "NL-2025-NEXPERIA",
@@ -4149,7 +4147,7 @@
     }
    ],
    "note": "Sospesi dall'annuncio n. 70 del 7 novembre 2025 fino al 10 novembre 2026. Il 9 novembre 2026 il MOFCOM ha annunciato con una breve dichiarazione la proroga di due mesi, fino al 10 gennaio 2027 (Reuters); SMM ne riporta il testo come annuncio n. 58 del 2026. Al 10 novembre il testo non compare ancora nell'elenco ufficiale sul sito del MOFCOM: proroga da considerare annunciata ma non verificata sulla fonte primaria. Tech Times, uscito prima dell'annuncio, scriveva che nessun testo spostava la data.",
-   "giorni_alla_scadenza": 21
+   "giorni_alla_scadenza": 14
   },
   {
    "id": "US-2026-MATCH",
@@ -5009,14 +5007,14 @@
    "ruolo": "litografia EUV e DUV (Veldhoven)",
    "prezzi_id": "asml",
    "prezzo": {
-    "ultimo": 1434.4,
+    "ultimo": 1344.5,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 2.74,
-     "1m": 2.8,
-     "ytd": 34.07,
-     "1a": 38.42
+     "1g": -1.5,
+     "1m": 0.63,
+     "ytd": 25.67,
+     "1a": 26.18
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/ASML",
@@ -5079,14 +5077,14 @@
    "ruolo": "fonderia avanzata e CoWoS",
    "prezzi_id": "tsm",
    "prezzo": {
-    "ultimo": 355.06,
+    "ultimo": 348.11,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": -0.56,
-     "1m": -2.08,
-     "ytd": 16.84,
-     "1a": 24.72
+     "1g": -0.5,
+     "1m": -0.31,
+     "ytd": 14.55,
+     "1a": 16.5
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/TSM",
@@ -5138,14 +5136,14 @@
    "ruolo": "primo produttore di HBM",
    "prezzi_id": "hynix",
    "prezzo": {
-    "ultimo": 1225000.0,
+    "ultimo": 1178000.0,
     "valuta": "KRW",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
      "1g": 0.08,
-     "1m": 7.08,
-     "ytd": 88.17,
-     "1a": 121.92
+     "1m": 1.73,
+     "ytd": 80.95,
+     "1a": 100.34
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/000660.KS",
@@ -5175,14 +5173,14 @@
    "ruolo": "dischi rigidi per i data center (magneti di terre rare)",
    "prezzi_id": "wdc",
    "prezzo": {
-    "ultimo": 365.1,
+    "ultimo": 359.77,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": -3.93,
-     "1m": 26.69,
-     "ytd": 111.93,
-     "1a": 108.62
+     "1g": -0.79,
+     "1m": 31.33,
+     "ytd": 108.84,
+     "1a": 100.36
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/WDC",
@@ -5200,14 +5198,14 @@
    "ruolo": "GPU per data center",
    "prezzi_id": "nvda",
    "prezzo": {
-    "ultimo": 141.22,
+    "ultimo": 141.83,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 2.5,
-     "1m": -6.45,
-     "ytd": -24.28,
-     "1a": -18.9
+     "1g": 0.72,
+     "1m": -8.72,
+     "ytd": -23.95,
+     "1a": -24.8
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/NVDA",
@@ -5225,14 +5223,14 @@
    "ruolo": "acceleratori Instinct",
    "prezzi_id": "amd",
    "prezzo": {
-    "ultimo": 512.84,
+    "ultimo": 481.1,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 1.12,
-     "1m": -3.26,
-     "ytd": 139.47,
-     "1a": 155.07
+     "1g": -1.34,
+     "1m": 16.41,
+     "ytd": 124.65,
+     "1a": 123.73
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/AMD",
@@ -5251,14 +5249,14 @@
    "ruolo": "ASIC su misura (TPU) e switch",
    "prezzi_id": "avgo",
    "prezzo": {
-    "ultimo": 391.05,
+    "ultimo": 398.38,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 0.51,
-     "1m": 10.45,
-     "ytd": 12.99,
-     "1a": 18.54
+     "1g": -0.32,
+     "1m": 32.32,
+     "ytd": 15.11,
+     "1a": 13.75
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/AVGO",
@@ -5277,14 +5275,14 @@
    "ruolo": "TPU e data center",
    "prezzi_id": "googl",
    "prezzo": {
-    "ultimo": 282.49,
+    "ultimo": 292.91,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 0.92,
-     "1m": 0.02,
-     "ytd": -9.75,
-     "1a": -6.6
+     "1g": 1.21,
+     "1m": 4.97,
+     "ytd": -6.42,
+     "1a": -6.74
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/GOOGL",
@@ -5390,14 +5388,14 @@
    "ruolo": "data center (Fairwater)",
    "prezzi_id": "msft",
    "prezzo": {
-    "ultimo": 452.15,
+    "ultimo": 466.63,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 2.95,
-     "1m": -11.04,
-     "ytd": -6.51,
-     "1a": -6.58
+     "1g": 1.4,
+     "1m": -5.95,
+     "ytd": -3.51,
+     "1a": -4.38
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/MSFT",
@@ -5415,14 +5413,14 @@
    "ruolo": "data center (New Carlisle), chip Trainium",
    "prezzi_id": "amzn",
    "prezzo": {
-    "ultimo": 264.38,
+    "ultimo": 274.21,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 1.91,
-     "1m": -1.25,
-     "ytd": 14.54,
-     "1a": 16.59
+     "1g": 0.35,
+     "1m": 8.69,
+     "ytd": 18.8,
+     "1a": 18.0
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/AMZN",
@@ -5440,14 +5438,14 @@
    "ruolo": "data center",
    "prezzi_id": "meta",
    "prezzo": {
-    "ultimo": 712.46,
+    "ultimo": 736.89,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 1.23,
-     "1m": 15.59,
-     "ytd": 7.93,
-     "1a": 7.23
+     "1g": 0.91,
+     "1m": 24.93,
+     "ytd": 11.63,
+     "1a": 10.39
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/META",
@@ -5465,14 +5463,14 @@
    "ruolo": "data center Stargate (Abilene)",
    "prezzi_id": "orcl",
    "prezzo": {
-    "ultimo": 120.46,
+    "ultimo": 120.04,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 0.37,
-     "1m": 5.77,
-     "ytd": -38.2,
-     "1a": -33.09
+     "1g": 1.88,
+     "1m": 9.63,
+     "ytd": -38.41,
+     "1a": -39.22
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/ORCL",
@@ -5493,14 +5491,14 @@
    "ruolo": "termometro dell'intera filiera dei chip",
    "prezzi_id": "sox",
    "prezzo": {
-    "ultimo": 10194.4,
+    "ultimo": 9743.2,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 0.14,
-     "1m": 5.61,
-     "ytd": 43.93,
-     "1a": 48.53
+     "1g": -0.9,
+     "1m": 10.31,
+     "ytd": 37.56,
+     "1a": 35.24
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/%5ESOX",
@@ -5518,18 +5516,18 @@
    "ruolo": "costo dell'energia dei data center europei a gas",
    "prezzi_id": "ttf",
    "prezzo": {
-    "ultimo": 70.46,
+    "ultimo": 63.84,
     "valuta": "EUR",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": 0.96,
-     "1m": -12.85,
-     "ytd": 150.21,
-     "1a": 154.83
+     "1g": -4.01,
+     "1m": -30.36,
+     "ytd": 126.7,
+     "1a": 127.27
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/TTF%3DF",
-    "provvisorio": true
+    "provvisorio": false
    },
    "in_prezzi": true
   },
@@ -5543,18 +5541,18 @@
    "ruolo": "costo del gas per le centrali dei data center USA",
    "prezzi_id": "hh",
    "prezzo": {
-    "ultimo": 3.571,
+    "ultimo": 3.444,
     "valuta": "USD",
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "var": {
-     "1g": -1.0,
-     "1m": 5.9,
-     "ytd": -3.12,
-     "1a": -8.62
+     "1g": -2.79,
+     "1m": 3.64,
+     "ytd": -6.57,
+     "1a": -18.81
     },
     "fonte": "Yahoo Finance",
     "link": "https://finance.yahoo.com/quote/NG%3DF",
-    "provvisorio": true
+    "provvisorio": false
    },
    "in_prezzi": true
   }
@@ -6264,8 +6262,8 @@
    "rete": 1
   },
   "colli_per_stato": {
-   "critico": 10,
-   "attenzione": 3
+   "critico": 9,
+   "attenzione": 4
   },
   "controlli_per_stato": {
    "in-vigore": 9,
@@ -6316,7 +6314,7 @@
  },
  "avvisi": [
   "materia germanio: nessuna quota per paese (dato mancante dichiarato)",
-  "controllo CN-2024-USBAN: la sospensione è scaduta da 23 giorni: aggiornare lo stato",
+  "controllo CN-2024-USBAN: la sospensione è scaduta da 30 giorni: aggiornare lo stato",
   "collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare",
   "collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
  ],
