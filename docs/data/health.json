@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T11:43Z",
- "date": "2026-12-27",
+ "updated": "2026-12-28T14:17Z",
+ "date": "2026-12-28",
  "overall": "red",
  "rule": "red: secret found, file unparsable/missing, or 3+ high problems; amber: any high or medium problem; green otherwise",
- "seconds": 55.6,
+ "seconds": 54.4,
  "summary": {
   "critical": 0,
-  "high": 6,
-  "medium": 85,
-  "low": 4,
+  "high": 5,
+  "medium": 97,
+  "low": 9,
   "info": 7
  },
  "checks": [
@@ -39,26 +39,26 @@
   {
    "area": "schema",
    "name": "counts vs yesterday",
-   "status": "red",
-   "detail": "compared with storico.json 2026-12-26: 1 drops > 20%"
+   "status": "green",
+   "detail": "compared with storico.json 2026-12-27: 0 drops > 20%"
   },
   {
    "area": "errors",
    "name": "errori/errors arrays",
    "status": "amber",
-   "detail": "123 errors in 15 files"
+   "detail": "151 errors in 16 files"
   },
   {
    "area": "consistency",
    "name": "same fact across data files",
    "status": "amber",
-   "detail": "113 comparisons, 0 disagree (0 distinct mismatches listed)"
+   "detail": "114 comparisons, 0 disagree (0 distinct mismatches listed)"
   },
   {
    "area": "consistency",
    "name": "key report figures vs data",
    "status": "amber",
-   "detail": "23 match, 2 differ, 2 not found in the report (fatti_chiave.json)"
+   "detail": "23 match, 4 differ, 0 not found in the report (fatti_chiave.json)"
   },
   {
    "area": "secrets",
@@ -82,13 +82,13 @@
    "area": "links",
    "name": "source links (rotating sample)",
    "status": "red",
-   "detail": "172 of 14814 distinct links checked today: 7 blocked, 22 broken, 1 error, 142 ok; 22 confirmed broken, 0 failed once (rolling record)"
+   "detail": "172 of 14547 distinct links checked today: 9 blocked, 24 broken, 1 error, 138 ok; 21 confirmed broken, 3 failed once (rolling record)"
   },
   {
    "area": "smoke",
    "name": "browser smoke test",
    "status": "red",
-   "detail": "run 2026-12-27T11:43Z: 49 passed, 1 failed"
+   "detail": "run 2026-12-28T14:17Z: 49 passed, 1 failed"
   }
  ],
  "problems": [
@@ -96,29 +96,22 @@
    "severity": "high",
    "area": "freshness",
    "file": "docs/data/commercio.json",
-   "problem": "stale: updated 48 days ago (limit 38) (cadence: monthly (first Sunday, aggiorna-settimanale.yml))",
+   "problem": "stale: updated 49 days ago (limit 38) (cadence: monthly (first Sunday, aggiorna-settimanale.yml))",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
   },
   {
    "severity": "high",
    "area": "freshness",
    "file": "docs/data/mercati.json",
-   "problem": "stale: updated 48 days ago (limit 8); newest data 2026-11-09 is 48 days old (limit 8) (cadence: manual market collections, about weekly)",
+   "problem": "stale: updated 49 days ago (limit 8); newest data 2026-11-09 is 49 days old (limit 8) (cadence: manual market collections, about weekly)",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
   },
   {
    "severity": "high",
    "area": "freshness",
    "file": "docs/data/minerali.json",
-   "problem": "stale: updated 48 days ago (limit 38) (cadence: monthly (first Sunday, aggiorna-settimanale.yml))",
+   "problem": "stale: updated 49 days ago (limit 38) (cadence: monthly (first Sunday, aggiorna-settimanale.yml))",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
-  },
-  {
-   "severity": "high",
-   "area": "schema",
-   "file": "docs/data/notizie-testate.json",
-   "problem": "element count fell 1182 -> 881 (-25%) vs storico.json 2026-12-26",
-   "fix": "A collector probably broke silently (empty answer, changed format, missing key). Compare with yesterday's file in git and look at the step log."
   },
   {
    "severity": "high",
@@ -131,22 +124,8 @@
    "severity": "high",
    "area": "validators",
    "file": "raccolta/simulatore/controlla.py",
-   "problem": "validator 'simulatore' exit 1: ERRORE: passaggio canale-di-sicilia: flusso Gas, TransMed = 20.86, gas-italia.json dice 21.24 bcm | ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.95 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.03 (eseguire --scrivi) | Esito: 3 errori, 2 avvisi",
+   "problem": "validator 'simulatore' exit 1: ERRORE: passaggio canale-di-sicilia: flusso Gas, TransMed = 20.86, gas-italia.json dice 21.24 bcm | ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.97 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.01 (eseguire --scrivi) | Esito: 3 errori, 1 avvisi",
    "fix": "Run the validator by hand, read its output and fix the curated input it names."
-  },
-  {
-   "severity": "medium",
-   "area": "consistency",
-   "file": "docs/data/scorte.json",
-   "problem": "key figure 'stoccaggio-nl-it': no value at elementi[id=gas_stoccaggio_pct_nl].serie on 2026-11-08",
-   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
-  },
-  {
-   "severity": "medium",
-   "area": "consistency",
-   "file": "docs/data/scorte.json",
-   "problem": "key figure 'ne-stoccaggio-nl': no value at elementi[id=gas_stoccaggio_pct_nl].serie on 2026-11-08",
-   "fix": "The data file changed structure or lost the date: update fatti_chiave.json or the collector."
   },
   {
    "severity": "medium",
@@ -160,6 +139,20 @@
    "area": "consistency",
    "file": "porti-nord.json, report/northern-europe-2026-11.md",
    "problem": "report figure: Rotterdam port calls, 7-day mean to 30 Oct 2026, change on a year (%): report/northern-europe-2026-11.md regex 'The (−?[0-9.,]+)% in Rotterdam's latest ' = -10.8; porti-nord.json elementi[id=rotterdam].var7_anno_pct.portcalls = 2.1. difference -12.9",
+   "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "report/hormuz-mar-rosso-2026-11.md, scorte.json",
+   "problem": "report figure: Dutch gas storage fill on 8 Nov 2026 (%): report/hormuz-mar-rosso-2026-11.md regex 'e al ([0-9.,]+)% nei Paesi Bassi' = 63.5; scorte.json elementi[id=gas_stoccaggio_pct_nl].serie = 63.4 (2026-11-08). difference +0.1",
+   "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
+  },
+  {
+   "severity": "medium",
+   "area": "consistency",
+   "file": "report/northern-europe-2026-11.md, scorte.json",
+   "problem": "report figure: Dutch gas storage fill on 8 Nov 2026 (%), Northern Europe table: report/northern-europe-2026-11.md regex '\\| Netherlands \\| ([0-9.,]+)% \\(8 Nov 20' = 63.51; scorte.json elementi[id=gas_stoccaggio_pct_nl].serie = 63.4 (2026-11-08). difference +0.11",
    "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
   },
   {
@@ -222,7 +215,7 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/calendario.json",
-   "problem": "collector error: {\"fonte\": \"EIA WPSR tabella 1\", \"errore\": \"HTTP Error 403: Forbidden\", \"quando\": \"2026-12-27T11:37Z\"}",
+   "problem": "collector error: {\"fonte\": \"EIA WPSR tabella 1\", \"errore\": \"HTTP Error 403: Forbidden\", \"quando\": \"2026-12-28T13:52Z\"}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -257,7 +250,49 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/navi.json",
-   "problem": "collector error: DMA indice https://web.ais.dk/aisdata/ non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'web.ais.dk'. (_ssl.c:1011)>",
+   "problem": "collector error: DMA indice https://web.ais.dk/aisdata/ non raggiungibile: <urlopen error timed out>",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/noli.json",
+   "problem": "collector error: Noli Drewry WCI: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry: HTTP Error 429: ",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/noli.json",
+   "problem": "collector error: Noli Freightos FBX: FBX: serie non trovata nella pagina",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "collector error: cnn_gn (CNN): HTTPError: HTTP Error 503: Service Unavailable",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "collector error: npr_gn (NPR): HTTPError: HTTP Error 503: Service Unavailable",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "collector error: ap_gn (AP News): HTTPError: HTTP Error 503: Service Unavailable",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "collector error: reuters_gn (Reuters): HTTPError: HTTP Error 503: Service Unavailable",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -271,14 +306,21 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/notizie-testate.json",
-   "problem": "collector error: owb (offshoreWIND.biz): HTTPError: HTTP Error 429: Too Many Requests",
+   "problem": "collector error: france24 (France 24): HTTPError: HTTP Error 403: Forbidden",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/notizie-testate.json",
-   "problem": "collector error: oe (Offshore Energy): HTTPError: HTTP Error 429: Too Many Requests",
+   "problem": "collector error: splash (Splash247): HTTPError: HTTP Error 415: Unsupported Media Type",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "collector error: lloyds_gn (Lloyd's List): HTTPError: HTTP Error 503: Service Unavailable",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -291,15 +333,64 @@
   {
    "severity": "medium",
    "area": "errors",
-   "file": "docs/data/porti-nord.json",
-   "problem": "collector error: PortWatch coordinate porti: PortWatch_ports_database: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (8983 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+   "file": "docs/data/notizie.json",
+   "problem": "collector error: splash247: HTTPError: HTTP Error 415: Unsupported Media Type",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie.json",
+   "problem": "collector error: ukmto_gn: HTTPError: HTTP Error 503: Service Unavailable",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie.json",
+   "problem": "collector error: jmic_gn: HTTPError: HTTP Error 503: Service Unavailable",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie.json",
+   "problem": "collector error: marad_gn: HTTPError: HTTP Error 503: Service Unavailable",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie.json",
+   "problem": "collector error: nsc_gn: HTTPError: HTTP Error 429: Too Many Requests",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie.json",
+   "problem": "collector error: imb_gn: HTTPError: HTTP Error 503: Service Unavailable",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/notizie.json",
+   "problem": "collector error: isw_gn: HTTPError: HTTP Error 503: Service Unavailable",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/porti-nord.json",
-   "problem": "collector error: PortWatch Rotterdam (port1114): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (8998 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+   "problem": "collector error: PortWatch coordinate porti: PortWatch_ports_database: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (11990 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/porti-nord.json",
+   "problem": "collector error: PortWatch Rotterdam (port1114): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (11908 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -313,21 +404,21 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/porti-nord.json",
-   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port57): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9021 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port57): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (11920 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/porti-nord.json",
-   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port1424): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9068 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port1424): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (11936 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/porti-nord.json",
-   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port178): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9083 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+   "problem": "collector error: PortWatch Anversa-Bruges (Anversa + Zeebrugge) (port178): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (11952 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -341,70 +432,63 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/porti-nord.json",
-   "problem": "collector error: PortWatch Amburgo (port446): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9098 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+   "problem": "collector error: PortWatch Amburgo (port446): Daily_Ports_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (11983 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/portwatch.json",
-   "problem": "collector error: PortWatch Stretto di Hormuz (chokepoint6): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9548 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
+   "problem": "collector error: PortWatch Stretto di Hormuz (chokepoint6): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (13999 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/portwatch.json",
-   "problem": "collector error: PortWatch Bab el-Mandeb (chokepoint4): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9551 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
+   "problem": "collector error: PortWatch Bab el-Mandeb (chokepoint4): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (14020 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/portwatch.json",
-   "problem": "collector error: PortWatch Canale di Suez (chokepoint1): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9551 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
+   "problem": "collector error: PortWatch Canale di Suez (chokepoint1): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (14042 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/portwatch.json",
-   "problem": "collector error: PortWatch Canale di Panama (chokepoint2): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9554 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
+   "problem": "collector error: PortWatch Canale di Panama (chokepoint2): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (14046 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/portwatch.json",
-   "problem": "collector error: PortWatch Bosforo (chokepoint3): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9557 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
+   "problem": "collector error: PortWatch Bosforo (chokepoint3): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (14056 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/portwatch.json",
-   "problem": "collector error: PortWatch Stretto di Malacca (chokepoint5): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9557 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
+   "problem": "collector error: PortWatch Stretto di Malacca (chokepoint5): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (14084 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/portwatch.json",
-   "problem": "collector error: PortWatch Stretto di Gibilterra (chokepoint8): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9557 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedente",
+   "problem": "collector error: PortWatch Stretto di Gibilterra (chokepoint8): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (14098 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedent",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/portwatch.json",
-   "problem": "collector error: PortWatch Capo di Buona Speranza (chokepoint7): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9559 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato precedent",
-   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
-  },
-  {
-   "severity": "medium",
-   "area": "errors",
-   "file": "docs/data/scorte.json",
-   "problem": "collector error: AGSI+ NL: API key: [chiave nascosta]",
+   "problem": "collector error: PortWatch Capo di Buona Speranza (chokepoint7): Daily_Chokepoints_Data: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (14112 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']} (riuso il dato preceden",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -495,63 +579,63 @@
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/cyber-energia.json",
-   "problem": "stale: updated 48 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 49 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/difesa.json",
-   "problem": "stale: updated 47 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 48 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/dossier.json",
-   "problem": "stale: updated 48 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 49 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/fissi.json",
-   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 53 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/fronte-storico.json",
-   "problem": "stale: updated 48 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 49 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/fronte.json",
-   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 53 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/ibrido.json",
-   "problem": "stale: updated 48 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 49 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/iran.json",
-   "problem": "stale: updated 47 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 48 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/italia.json",
-   "problem": "stale: updated 47 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 48 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
@@ -565,7 +649,7 @@
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/simulatore.json",
-   "problem": "stale: updated 48 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 49 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
@@ -691,13 +775,6 @@
    "severity": "medium",
    "area": "links",
    "file": "docs/data/ucraina-storico.json",
-   "problem": "broken: https://www.nn.ru/text/incidents/2024/08/14/73955750/ (428)",
-   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
-  },
-  {
-   "severity": "medium",
-   "area": "links",
-   "file": "docs/data/ucraina-storico.json",
    "problem": "broken: https://www.reuters.com/world/europe/russia-reports-fire-volgograd-refinery-after-ukrainian-drone-attack-2025-08-14/ (401)",
    "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
   },
@@ -726,8 +803,22 @@
    "severity": "medium",
    "area": "schema",
    "file": "docs/data/navi.json",
-   "problem": "source fields on 'elementi': link missing in 127/127, affidabilita missing in 127/127",
+   "problem": "source fields on 'elementi': link missing in 109/109, affidabilita missing in 109/109",
    "fix": "Add fonte/link/data_fonte/affidabilita to the points in the curated input of this collector (raccolta/AGENTI.md, Punti)."
+  },
+  {
+   "severity": "low",
+   "area": "errors",
+   "file": "docs/data/notizie-testate.json",
+   "problem": "... and 10 more errors",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "low",
+   "area": "errors",
+   "file": "docs/data/notizie.json",
+   "problem": "... and 5 more errors",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "low",
@@ -742,6 +833,27 @@
    "file": "docs/data/portwatch.json",
    "problem": "... and 14 more errors",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "low",
+   "area": "links",
+   "file": "docs/data/notizie.json",
+   "problem": "failed once (re-checked tomorrow): https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5 (503)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "low",
+   "area": "links",
+   "file": "docs/data/notizie.json",
+   "problem": "failed once (re-checked tomorrow): https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5 (503)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
+  },
+  {
+   "severity": "low",
+   "area": "links",
+   "file": "docs/data/notizie.json",
+   "problem": "failed once (re-checked tomorrow): https://news.google.com/rss/articles/CBMixAFBVV95cUxQc0JkelpWV2xhVS12UUw4T1pFTFpRekhHa3owYTVsRHlDSTcxNEhnRUZ4OWIwVi1aOEhWLUdrNktTLTFVV2xwbUhhaFNpUUduTEZCM0NMZ0dxNVc3U0dmQm9fUFktOEdnNXpYSGJLRUV5UEUzakZVS3pfNkhIelRoalpwbFhTbzBGRzluOEJ0T2VPZmZOTi1NSGVJZEs4eW1RWW9JdEZ0V1RPNGhPTkdhdU4xMTF4QUZ6WmpqVnVQVUgxMHI40gHKAUFVX3lxTE9qWkxpUjM2S3JlVFVXdlU3WnhqVFRlMXM1M1NCYjF4d2NsVGM2TEJhSWR1c05SYU54RjFsWW9wWU9jYThBSXMtVEFibFZ4OFdSbkJYUFRETDE0NkJ3MkpGY2dtZ3lBUXljNWtHUzhldFJGS3o5N0YzZmRkd25sS3l5bVhrM09JN3VwUGE0Y0o5Z3RtME90VnhtcTN1MW0wdjlzU0QtVUtFczJnRUVoS0NjTTIzSUlJS3FJX29wTjU1RUgtelEyOTBFd3c?oc=5 (503)",
+   "fix": "Replace the URL with the current page of the same source (or an archived copy at web.archive.org) in the curated file, then re-run the collector."
   },
   {
    "severity": "low",
@@ -761,7 +873,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/aerei.json",
-   "problem": "23 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 84 days old, the map will not draw it (limit 60 days)",
+   "problem": "23 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 85 days old, the map will not draw it (limit 60 days)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -796,7 +908,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/stretti-dettaglio.json",
-   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (48 giorni): da ricontrollare a mano",
+   "problem": "18 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (49 giorni): da ricontrollare a mano",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -813,109 +925,109 @@
    "cadence": "monthly (first Sunday, aggiorna-settimanale.yml)",
    "updated": "2026-11-09T20:15Z",
    "newest_data_date": null,
-   "updated_age_days": 48,
+   "updated_age_days": 49,
    "status": "stale",
-   "why": "updated 48 days ago (limit 38)"
+   "why": "updated 49 days ago (limit 38)"
   },
   {
    "file": "cyber-energia.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-09T19:56Z",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 48,
+   "updated_age_days": 49,
    "status": "stale",
-   "why": "updated 48 days ago (limit 35)"
+   "why": "updated 49 days ago (limit 35)"
   },
   {
    "file": "difesa.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-10",
    "newest_data_date": "2026-11-07",
-   "updated_age_days": 47,
+   "updated_age_days": 48,
    "status": "stale",
-   "why": "updated 47 days ago (limit 35)"
+   "why": "updated 48 days ago (limit 35)"
   },
   {
    "file": "dossier.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 48,
+   "updated_age_days": 49,
    "status": "stale",
-   "why": "updated 48 days ago (limit 35)"
+   "why": "updated 49 days ago (limit 35)"
   },
   {
    "file": "fissi.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-05",
    "newest_data_date": "2026-11-07",
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 35)"
+   "why": "updated 53 days ago (limit 35)"
   },
   {
    "file": "fronte-storico.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-09T19:54Z",
    "newest_data_date": "2026-11-08",
-   "updated_age_days": 48,
+   "updated_age_days": 49,
    "status": "stale",
-   "why": "updated 48 days ago (limit 35)"
+   "why": "updated 49 days ago (limit 35)"
   },
   {
    "file": "fronte.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-05",
    "newest_data_date": null,
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 35)"
+   "why": "updated 53 days ago (limit 35)"
   },
   {
    "file": "ibrido.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 48,
+   "updated_age_days": 49,
    "status": "stale",
-   "why": "updated 48 days ago (limit 35)"
+   "why": "updated 49 days ago (limit 35)"
   },
   {
    "file": "iran.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-10",
    "newest_data_date": "2026-11-06",
-   "updated_age_days": 47,
+   "updated_age_days": 48,
    "status": "stale",
-   "why": "updated 47 days ago (limit 35)"
+   "why": "updated 48 days ago (limit 35)"
   },
   {
    "file": "italia.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-10",
    "newest_data_date": "2026-11-10",
-   "updated_age_days": 47,
+   "updated_age_days": 48,
    "status": "stale",
-   "why": "updated 47 days ago (limit 35)"
+   "why": "updated 48 days ago (limit 35)"
   },
   {
    "file": "mercati.json",
    "cadence": "manual market collections, about weekly",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 48,
-   "data_age_days": 48,
+   "updated_age_days": 49,
+   "data_age_days": 49,
    "status": "stale",
-   "why": "updated 48 days ago (limit 8); newest data 2026-11-09 is 48 days old (limit 8)"
+   "why": "updated 49 days ago (limit 8); newest data 2026-11-09 is 49 days old (limit 8)"
   },
   {
    "file": "minerali.json",
    "cadence": "monthly (first Sunday, aggiorna-settimanale.yml)",
    "updated": "2026-11-09T20:15Z",
    "newest_data_date": null,
-   "updated_age_days": 48,
+   "updated_age_days": 49,
    "status": "stale",
-   "why": "updated 48 days ago (limit 38)"
+   "why": "updated 49 days ago (limit 38)"
   },
   {
    "file": "report.json",
@@ -930,9 +1042,9 @@
    "cadence": "monthly (curated)",
    "updated": "2026-11-09T21:00Z",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 48,
+   "updated_age_days": 49,
    "status": "stale",
-   "why": "updated 48 days ago (limit 35)"
+   "why": "updated 49 days ago (limit 35)"
   }
  ],
  "broken_links": [
@@ -943,7 +1055,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 46,
+   "fails_in_a_row": 47,
    "first_failed": "2026-11-10T13:44Z",
    "confirmed": true
   },
@@ -954,7 +1066,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 45,
+   "fails_in_a_row": 46,
    "first_failed": "2026-11-11T12:40Z",
    "confirmed": true
   },
@@ -965,7 +1077,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 43,
+   "fails_in_a_row": 44,
    "first_failed": "2026-11-13T13:05Z",
    "confirmed": true
   },
@@ -976,7 +1088,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 39,
+   "fails_in_a_row": 40,
    "first_failed": "2026-11-17T14:28Z",
    "confirmed": true
   },
@@ -988,7 +1100,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 37,
+   "fails_in_a_row": 38,
    "first_failed": "2026-11-18T13:56Z",
    "confirmed": true
   },
@@ -999,7 +1111,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 37,
+   "fails_in_a_row": 38,
    "first_failed": "2026-11-19T14:19Z",
    "confirmed": true
   },
@@ -1010,7 +1122,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 34,
+   "fails_in_a_row": 35,
    "first_failed": "2026-11-22T13:27Z",
    "confirmed": true
   },
@@ -1021,7 +1133,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 33,
+   "fails_in_a_row": 34,
    "first_failed": "2026-11-23T16:00Z",
    "confirmed": true
   },
@@ -1032,7 +1144,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 32,
+   "fails_in_a_row": 33,
    "first_failed": "2026-11-24T16:03Z",
    "confirmed": true
   },
@@ -1043,7 +1155,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 30,
+   "fails_in_a_row": 31,
    "first_failed": "2026-11-26T14:51Z",
    "confirmed": true
   },
@@ -1055,7 +1167,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 28,
+   "fails_in_a_row": 29,
    "first_failed": "2026-11-28T13:49Z",
    "confirmed": true
   },
@@ -1066,7 +1178,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 22,
+   "fails_in_a_row": 23,
    "first_failed": "2026-12-05T14:01Z",
    "confirmed": true
   },
@@ -1077,19 +1189,8 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 19,
+   "fails_in_a_row": 20,
    "first_failed": "2026-12-09T18:44Z",
-   "confirmed": true
-  },
-  {
-   "url": "https://www.nn.ru/text/incidents/2024/08/14/73955750/",
-   "files": [
-    "ucraina-storico.json"
-   ],
-   "code": 428,
-   "detail": "",
-   "fails_in_a_row": 18,
-   "first_failed": "2026-11-27T14:41Z",
    "confirmed": true
   },
   {
@@ -1099,7 +1200,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 15,
+   "fails_in_a_row": 16,
    "first_failed": "2026-12-13T19:48Z",
    "confirmed": true
   },
@@ -1110,7 +1211,7 @@
    ],
    "code": 402,
    "detail": "",
-   "fails_in_a_row": 15,
+   "fails_in_a_row": 16,
    "first_failed": "2026-12-13T19:48Z",
    "confirmed": true
   },
@@ -1121,7 +1222,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 12,
+   "fails_in_a_row": 13,
    "first_failed": "2026-12-16T16:06Z",
    "confirmed": true
   },
@@ -1132,7 +1233,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 11,
+   "fails_in_a_row": 12,
    "first_failed": "2026-12-17T11:39Z",
    "confirmed": true
   },
@@ -1143,7 +1244,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 3,
+   "fails_in_a_row": 4,
    "first_failed": "2026-12-25T12:04Z",
    "confirmed": true
   },
@@ -1154,7 +1255,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 3,
+   "fails_in_a_row": 4,
    "first_failed": "2026-12-25T12:04Z",
    "confirmed": true
   },
@@ -1165,7 +1266,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 3,
+   "fails_in_a_row": 4,
    "first_failed": "2026-12-25T12:04Z",
    "confirmed": true
   },
@@ -1176,12 +1277,63 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 2,
+   "fails_in_a_row": 3,
    "first_failed": "2026-12-26T11:34Z",
    "confirmed": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "files": [
+    "notizie.json"
+   ],
+   "code": 503,
+   "detail": "",
+   "fails_in_a_row": 1,
+   "first_failed": "2026-12-28T14:17Z",
+   "confirmed": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
+   "files": [
+    "notizie.json"
+   ],
+   "code": 503,
+   "detail": "",
+   "fails_in_a_row": 1,
+   "first_failed": "2026-12-28T14:17Z",
+   "confirmed": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc0JkelpWV2xhVS12UUw4T1pFTFpRekhHa3owYTVsRHlDSTcxNEhnRUZ4OWIwVi1aOEhWLUdrNktTLTFVV2xwbUhhaFNpUUduTEZCM0NMZ0dxNVc3U0dmQm9fUFktOEdnNXpYSGJLRUV5UEUzakZVS3pfNkhIelRoalpwbFhTbzBGRzluOEJ0T2VPZmZOTi1NSGVJZEs4eW1RWW9JdEZ0V1RPNGhPTkdhdU4xMTF4QUZ6WmpqVnVQVUgxMHI40gHKAUFVX3lxTE9qWkxpUjM2S3JlVFVXdlU3WnhqVFRlMXM1M1NCYjF4d2NsVGM2TEJhSWR1c05SYU54RjFsWW9wWU9jYThBSXMtVEFibFZ4OFdSbkJYUFRETDE0NkJ3MkpGY2dtZ3lBUXljNWtHUzhldFJGS3o5N0YzZmRkd25sS3l5bVhrM09JN3VwUGE0Y0o5Z3RtME90VnhtcTN1MW0wdjlzU0QtVUtFczJnRUVoS0NjTTIzSUlJS3FJX29wTjU1RUgtelEyOTBFd3c?oc=5",
+   "files": [
+    "notizie.json"
+   ],
+   "code": 503,
+   "detail": "",
+   "fails_in_a_row": 1,
+   "first_failed": "2026-12-28T14:17Z",
+   "confirmed": false
   }
  ],
  "mismatches": [
+  {
+   "fact": "report figure: Dutch gas storage fill on 8 Nov 2026 (%)",
+   "values": [
+    {
+     "file": "report/hormuz-mar-rosso-2026-11.md",
+     "path": "regex 'e al ([0-9.,]+)% nei Paesi Bassi'",
+     "value": 63.5
+    },
+    {
+     "file": "scorte.json",
+     "path": "elementi[id=gas_stoccaggio_pct_nl].serie",
+     "value": 63.4,
+     "date": "2026-11-08"
+    }
+   ],
+   "severity": "medium",
+   "note": "difference +0.1"
+  },
   {
    "fact": "report figure: TransMed (Mazara) share of Italian gas entries, last 12 months (%)",
    "values": [
@@ -1199,6 +1351,24 @@
    ],
    "severity": "medium",
    "note": "difference -0.5"
+  },
+  {
+   "fact": "report figure: Dutch gas storage fill on 8 Nov 2026 (%), Northern Europe table",
+   "values": [
+    {
+     "file": "report/northern-europe-2026-11.md",
+     "path": "regex '\\| Netherlands \\| ([0-9.,]+)% \\(8 Nov 20'",
+     "value": 63.51
+    },
+    {
+     "file": "scorte.json",
+     "path": "elementi[id=gas_stoccaggio_pct_nl].serie",
+     "value": 63.4,
+     "date": "2026-11-08"
+    }
+   ],
+   "severity": "medium",
+   "note": "difference +0.11"
   },
   {
    "fact": "report figure: Rotterdam port calls, 7-day mean to 30 Oct 2026, change on a year (%)",
@@ -1224,15 +1394,15 @@
    "validator": "originali (fissi, italia, iran, difesa, mobili, eventi, ibrido, linee, condotte)",
    "script": "raccolta/originali/controlla.py",
    "exit": 0,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "tail": "== linee.json: 588 elementi, 0 errori, 0 avvisi, 0 da rivedere (data_fonte oltre 90 giorni) | == condotte.json: 454 elementi, 0 errori, 0 avvisi, 0 da rivedere (data_fonte oltre 90 giorni) | Totale errori: 0"
   },
   {
    "validator": "simulatore",
    "script": "raccolta/simulatore/controlla.py",
    "exit": 1,
-   "seconds": 0.2,
-   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.95 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.03 (eseguire --scrivi) | Esito: 3 errori, 2 avvisi"
+   "seconds": 0.1,
+   "tail": "ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.97 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.01 (eseguire --scrivi) | Esito: 3 errori, 1 avvisi"
   },
   {
    "validator": "wind calendar --rigoroso (output redirected)",
@@ -1246,13 +1416,13 @@
    "script": "raccolta/stretti/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (48 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (48 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
+   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (49 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (49 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
   },
   {
    "validator": "basi-mondo --controlla",
    "script": "raccolta/basi/raccogli.py",
    "exit": 0,
-   "seconds": 1.0,
+   "seconds": 0.7,
    "tail": "AVVISO: 'Base delle Forze di autodifesa giapponesi a Gibuti' (JP) è a 0.0 km da 'Camp Lemonnier' (US) di fissi.json: tenuta, utilizzatore diverso | AVVISO: 'Base delle Forze di autodifesa giapponesi a Gibuti' (JP) è a 0.0 km da 'Forze francesi a Gibuti' (FR) di fissi.json: tenuta, utilizzatore diverso | basi valide: 181 su 181; errori 0, avvisi 4"
   },
   {
@@ -1260,7 +1430,7 @@
    "script": "raccolta/assicurazioni/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (94 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (95 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (558 giorni): cercarne una più recente"
+   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (95 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (96 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (559 giorni): cercarne una più recente"
   },
   {
    "validator": "ai-mondo / investimenti --valida",
@@ -1281,7 +1451,7 @@
    "script": "raccolta/supply-chain-ai/raccogli.py",
    "exit": 0,
    "seconds": 0.2,
-   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 30 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
+   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 31 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
   },
   {
    "validator": "attacchi-russi --solo-valida",
@@ -1292,16 +1462,16 @@
   }
  ],
  "counts": {
-  "aerei.json": 52,
+  "aerei.json": 49,
   "ai-mondo.json": 303,
   "ai.json": 66,
   "assicurazioni.json": 27,
-  "attacchi-analisti.json": 4469,
+  "attacchi-analisti.json": 4480,
   "attacchi-russi.json": 192,
-  "baltico-sicurezza.json": 114,
+  "baltico-sicurezza.json": 108,
   "basi-mondo.json": 181,
   "bunker-emissioni.json": 24,
-  "calendario.json": 191,
+  "calendario.json": 190,
   "cavi-incidenti.json": 14,
   "cavi.json": 715,
   "commercio.json": 38,
@@ -1311,7 +1481,7 @@
   "dossier.json": 1,
   "eolico-filiera.json": 19,
   "esposizione-nord.json": 10,
-  "eventi.json": 315,
+  "eventi.json": 312,
   "ferrovie.json": 49,
   "fissi.json": 192,
   "fronte-storico.json": 60,
@@ -1332,10 +1502,10 @@
   "mercati.json": 1,
   "minerali.json": 25,
   "mobili.json": 141,
-  "navi.json": 127,
+  "navi.json": 109,
   "noli.json": 4,
-  "notizie-testate.json": 881,
-  "notizie.json": 1861,
+  "notizie-testate.json": 831,
+  "notizie.json": 1635,
   "nucleare.json": 167,
   "offshore-nord.json": 182,
   "paesi.json": 33,
@@ -1348,7 +1518,7 @@
   "rischio.json": 18,
   "rotte.json": 239,
   "sanzioni-navi.json": 2069,
-  "scorte.json": 39,
+  "scorte.json": 41,
   "simulatore.json": 9,
   "stretti-dettaglio.json": 13,
   "stretti.json": 16,
@@ -1360,6 +1530,6 @@
   "wind-calendar.json": 114,
   "world.json": 1896
  },
- "report": "report/qualita/2026-12-27.md",
+ "report": "report/qualita/2026-12-28.md",
  "errors": []
 }
