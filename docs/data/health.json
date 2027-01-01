@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31T12:51Z",
- "date": "2026-12-31",
+ "updated": "2027-01-01T13:23Z",
+ "date": "2027-01-01",
  "overall": "red",
  "rule": "red: secret found, file unparsable/missing, or 3+ high problems; amber: any high or medium problem; green otherwise",
- "seconds": 54.9,
+ "seconds": 49.2,
  "summary": {
   "critical": 0,
   "high": 5,
-  "medium": 72,
-  "low": 2,
+  "medium": 74,
+  "low": 3,
   "info": 7
  },
  "checks": [
@@ -40,19 +40,19 @@
    "area": "schema",
    "name": "counts vs yesterday",
    "status": "green",
-   "detail": "compared with storico.json 2026-12-30: 0 drops > 20%"
+   "detail": "compared with storico.json 2026-12-31: 0 drops > 20%"
   },
   {
    "area": "errors",
    "name": "errori/errors arrays",
    "status": "amber",
-   "detail": "31 errors in 13 files"
+   "detail": "34 errors in 16 files"
   },
   {
    "area": "consistency",
    "name": "same fact across data files",
    "status": "amber",
-   "detail": "114 comparisons, 0 disagree (0 distinct mismatches listed)"
+   "detail": "91 comparisons, 0 disagree (0 distinct mismatches listed)"
   },
   {
    "area": "consistency",
@@ -82,13 +82,13 @@
    "area": "links",
    "name": "source links (rotating sample)",
    "status": "red",
-   "detail": "175 of 15129 distinct links checked today: 4 blocked, 25 broken, 146 ok; 25 confirmed broken, 0 failed once (rolling record)"
+   "detail": "175 of 15069 distinct links checked today: 8 blocked, 25 broken, 3 error, 139 ok; 25 confirmed broken, 0 failed once (rolling record)"
   },
   {
    "area": "smoke",
    "name": "browser smoke test",
    "status": "red",
-   "detail": "run 2026-12-31T12:51Z: 49 passed, 1 failed"
+   "detail": "run 2027-01-01T13:23Z: 49 passed, 1 failed"
   }
  ],
  "problems": [
@@ -96,21 +96,21 @@
    "severity": "high",
    "area": "freshness",
    "file": "docs/data/commercio.json",
-   "problem": "stale: updated 52 days ago (limit 38) (cadence: monthly (first Sunday, aggiorna-settimanale.yml))",
+   "problem": "stale: updated 53 days ago (limit 38) (cadence: monthly (first Sunday, aggiorna-settimanale.yml))",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
   },
   {
    "severity": "high",
    "area": "freshness",
    "file": "docs/data/mercati.json",
-   "problem": "stale: updated 52 days ago (limit 8); newest data 2026-11-09 is 52 days old (limit 8) (cadence: manual market collections, about weekly)",
+   "problem": "stale: updated 53 days ago (limit 8); newest data 2026-11-09 is 53 days old (limit 8) (cadence: manual market collections, about weekly)",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
   },
   {
    "severity": "high",
    "area": "freshness",
    "file": "docs/data/minerali.json",
-   "problem": "stale: updated 52 days ago (limit 38) (cadence: monthly (first Sunday, aggiorna-settimanale.yml))",
+   "problem": "stale: updated 53 days ago (limit 38) (cadence: monthly (first Sunday, aggiorna-settimanale.yml))",
    "fix": "Check the GitHub Actions log of the step that writes this file; run the collector by hand; if the source moved, update the URL in the collector."
   },
   {
@@ -124,14 +124,14 @@
    "severity": "high",
    "area": "validators",
    "file": "raccolta/simulatore/controlla.py",
-   "problem": "validator 'simulatore' exit 1: ERRORE: passaggio canale-di-sicilia: flusso Gas, TransMed = 20.86, gas-italia.json dice 21.27 bcm | ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.97 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.01 (eseguire --scrivi) | Esito: 3 errori, 1 avvisi",
+   "problem": "validator 'simulatore' exit 1: ERRORE: passaggio canale-di-sicilia: flusso Gas, TransMed = 20.86, gas-italia.json dice 21.28 bcm | ERRORE: calcolato.gnl_italia.uso_12m_bcm: nel file 20.08, ricalcolato 19.97 (eseguire --scrivi) | ERRORE: calcolato.gnl_italia.libera_bcm: nel file 7.9, ricalcolato 8.01 (eseguire --scrivi) | Esito: 3 errori, 1 avvisi",
    "fix": "Run the validator by hand, read its output and fix the curated input it names."
   },
   {
    "severity": "medium",
    "area": "consistency",
    "file": "gas-italia.json, report/hormuz-mar-rosso-2026-11.md",
-   "problem": "report figure: TransMed (Mazara) share of Italian gas entries, last 12 months (%): report/hormuz-mar-rosso-2026-11.md regex 'porta il ([0-9.,]+)% del gas importato' = 34; gas-italia.json quote_12_mesi[id=mazara].quota_ingressi_pct = 34.6. difference -0.6",
+   "problem": "report figure: TransMed (Mazara) share of Italian gas entries, last 12 months (%): report/hormuz-mar-rosso-2026-11.md regex 'porta il ([0-9.,]+)% del gas importato' = 34; gas-italia.json quote_12_mesi[id=mazara].quota_ingressi_pct = 39.4. difference -5.4",
    "fix": "Correct the figure in the report (Markdown and HTML) or add a dated note that the report used an earlier reading."
   },
   {
@@ -215,7 +215,7 @@
    "severity": "medium",
    "area": "errors",
    "file": "docs/data/calendario.json",
-   "problem": "collector error: {\"fonte\": \"EIA WPSR tabella 1\", \"errore\": \"HTTP Error 403: Forbidden\", \"quando\": \"2026-12-31T12:43Z\"}",
+   "problem": "collector error: {\"fonte\": \"EIA WPSR tabella 1\", \"errore\": \"HTTP Error 403: Forbidden\", \"quando\": \"2027-01-01T13:10Z\"}",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -230,6 +230,13 @@
    "area": "errors",
    "file": "docs/data/eolico-filiera.json",
    "problem": "collector error: {\"fonte\": \"https://www.offshorewind.biz/\", \"errore\": \"titoli non scaricati: HTTP Error 429: Too Many Requests\"}",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/gas-italia.json",
+   "problem": "collector error: ENTSOG it-tso-0001itp-00136entry: HTTP Error 503: Service Unavailable",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -286,6 +293,13 @@
    "area": "errors",
    "file": "docs/data/notizie.json",
    "problem": "collector error: eia_tie: HTTPError: HTTP Error 403: Forbidden",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
+  },
+  {
+   "severity": "medium",
+   "area": "errors",
+   "file": "docs/data/prezzi.json",
+   "problem": "collector error: Tesoro USA: HTTP Error 404: Not Found",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -376,63 +390,63 @@
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/cyber-energia.json",
-   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 53 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/difesa.json",
-   "problem": "stale: updated 51 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/dossier.json",
-   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 53 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/fissi.json",
-   "problem": "stale: updated 56 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 57 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/fronte-storico.json",
-   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 53 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/fronte.json",
-   "problem": "stale: updated 56 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 57 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/ibrido.json",
-   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 53 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/iran.json",
-   "problem": "stale: updated 51 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/italia.json",
-   "problem": "stale: updated 51 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
@@ -446,7 +460,7 @@
    "severity": "medium",
    "area": "freshness",
    "file": "docs/data/simulatore.json",
-   "problem": "stale: updated 52 days ago (limit 35) (cadence: monthly (curated))",
+   "problem": "stale: updated 53 days ago (limit 35) (cadence: monthly (curated))",
    "fix": "Curated layer: schedule the monthly review of this file (agent or by hand) and refresh dates and sources."
   },
   {
@@ -628,8 +642,15 @@
    "severity": "medium",
    "area": "schema",
    "file": "docs/data/navi.json",
-   "problem": "source fields on 'elementi': link missing in 66/66, affidabilita missing in 66/66",
+   "problem": "source fields on 'elementi': link missing in 67/67, affidabilita missing in 67/67",
    "fix": "Add fonte/link/data_fonte/affidabilita to the points in the curated input of this collector (raccolta/AGENTI.md, Punti)."
+  },
+  {
+   "severity": "low",
+   "area": "errors",
+   "file": "docs/data/eventi.json",
+   "problem": "collector error: ReCAAP: HTTP Error 404: Not Found",
+   "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "low",
@@ -649,7 +670,7 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/aerei.json",
-   "problem": "23 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 88 days old, the map will not draw it (limit 60 days)",
+   "problem": "23 warnings ('avvisi'), first: curati AE-C-20261004-01: last report 89 days old, the map will not draw it (limit 60 days)",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -677,14 +698,14 @@
    "severity": "info",
    "area": "errors",
    "file": "docs/data/italia-impatti.json",
-   "problem": "3 warnings ('avvisi'), first: scioperi.json ha più di 20 giorni: aggiornare l'elenco di riserva.",
+   "problem": "2 warnings ('avvisi'), first: scioperi.json ha più di 20 giorni: aggiornare l'elenco di riserva.",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
    "severity": "info",
    "area": "errors",
    "file": "docs/data/stretti-dettaglio.json",
-   "problem": "20 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (52 giorni): da ricontrollare a mano",
+   "problem": "20 warnings ('avvisi'), first: hormuz: stato attuale fermo al 2026-11-09 (53 giorni): da ricontrollare a mano",
    "fix": "Read the error text: missing key -> add the secret to the workflow env; HTTP error -> check the source URL; then re-run."
   },
   {
@@ -701,109 +722,109 @@
    "cadence": "monthly (first Sunday, aggiorna-settimanale.yml)",
    "updated": "2026-11-09T20:15Z",
    "newest_data_date": null,
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 38)"
+   "why": "updated 53 days ago (limit 38)"
   },
   {
    "file": "cyber-energia.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-09T19:56Z",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 35)"
+   "why": "updated 53 days ago (limit 35)"
   },
   {
    "file": "difesa.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-10",
    "newest_data_date": "2026-11-07",
-   "updated_age_days": 51,
+   "updated_age_days": 52,
    "status": "stale",
-   "why": "updated 51 days ago (limit 35)"
+   "why": "updated 52 days ago (limit 35)"
   },
   {
    "file": "dossier.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 35)"
+   "why": "updated 53 days ago (limit 35)"
   },
   {
    "file": "fissi.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-05",
    "newest_data_date": "2026-11-07",
-   "updated_age_days": 56,
+   "updated_age_days": 57,
    "status": "stale",
-   "why": "updated 56 days ago (limit 35)"
+   "why": "updated 57 days ago (limit 35)"
   },
   {
    "file": "fronte-storico.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-09T19:54Z",
    "newest_data_date": "2026-11-08",
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 35)"
+   "why": "updated 53 days ago (limit 35)"
   },
   {
    "file": "fronte.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-05",
    "newest_data_date": null,
-   "updated_age_days": 56,
+   "updated_age_days": 57,
    "status": "stale",
-   "why": "updated 56 days ago (limit 35)"
+   "why": "updated 57 days ago (limit 35)"
   },
   {
    "file": "ibrido.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 35)"
+   "why": "updated 53 days ago (limit 35)"
   },
   {
    "file": "iran.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-10",
    "newest_data_date": "2026-11-06",
-   "updated_age_days": 51,
+   "updated_age_days": 52,
    "status": "stale",
-   "why": "updated 51 days ago (limit 35)"
+   "why": "updated 52 days ago (limit 35)"
   },
   {
    "file": "italia.json",
    "cadence": "monthly (curated)",
    "updated": "2026-11-10",
    "newest_data_date": "2026-11-10",
-   "updated_age_days": 51,
+   "updated_age_days": 52,
    "status": "stale",
-   "why": "updated 51 days ago (limit 35)"
+   "why": "updated 52 days ago (limit 35)"
   },
   {
    "file": "mercati.json",
    "cadence": "manual market collections, about weekly",
    "updated": "2026-11-09",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 52,
-   "data_age_days": 52,
+   "updated_age_days": 53,
+   "data_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 8); newest data 2026-11-09 is 52 days old (limit 8)"
+   "why": "updated 53 days ago (limit 8); newest data 2026-11-09 is 53 days old (limit 8)"
   },
   {
    "file": "minerali.json",
    "cadence": "monthly (first Sunday, aggiorna-settimanale.yml)",
    "updated": "2026-11-09T20:15Z",
    "newest_data_date": null,
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 38)"
+   "why": "updated 53 days ago (limit 38)"
   },
   {
    "file": "report.json",
@@ -818,9 +839,9 @@
    "cadence": "monthly (curated)",
    "updated": "2026-11-09T21:00Z",
    "newest_data_date": "2026-11-09",
-   "updated_age_days": 52,
+   "updated_age_days": 53,
    "status": "stale",
-   "why": "updated 52 days ago (limit 35)"
+   "why": "updated 53 days ago (limit 35)"
   }
  ],
  "broken_links": [
@@ -831,7 +852,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 50,
+   "fails_in_a_row": 51,
    "first_failed": "2026-11-10T13:44Z",
    "confirmed": true
   },
@@ -842,7 +863,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 49,
+   "fails_in_a_row": 50,
    "first_failed": "2026-11-11T12:40Z",
    "confirmed": true
   },
@@ -853,7 +874,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 47,
+   "fails_in_a_row": 48,
    "first_failed": "2026-11-13T13:05Z",
    "confirmed": true
   },
@@ -864,7 +885,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 43,
+   "fails_in_a_row": 44,
    "first_failed": "2026-11-17T14:28Z",
    "confirmed": true
   },
@@ -876,7 +897,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 41,
+   "fails_in_a_row": 42,
    "first_failed": "2026-11-18T13:56Z",
    "confirmed": true
   },
@@ -887,7 +908,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 41,
+   "fails_in_a_row": 42,
    "first_failed": "2026-11-19T14:19Z",
    "confirmed": true
   },
@@ -898,7 +919,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 38,
+   "fails_in_a_row": 39,
    "first_failed": "2026-11-22T13:27Z",
    "confirmed": true
   },
@@ -909,7 +930,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 37,
+   "fails_in_a_row": 38,
    "first_failed": "2026-11-23T16:00Z",
    "confirmed": true
   },
@@ -920,7 +941,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 36,
+   "fails_in_a_row": 37,
    "first_failed": "2026-11-24T16:03Z",
    "confirmed": true
   },
@@ -931,7 +952,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 34,
+   "fails_in_a_row": 35,
    "first_failed": "2026-11-26T14:51Z",
    "confirmed": true
   },
@@ -943,7 +964,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 32,
+   "fails_in_a_row": 33,
    "first_failed": "2026-11-28T13:49Z",
    "confirmed": true
   },
@@ -954,7 +975,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 26,
+   "fails_in_a_row": 27,
    "first_failed": "2026-12-05T14:01Z",
    "confirmed": true
   },
@@ -965,7 +986,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 23,
+   "fails_in_a_row": 24,
    "first_failed": "2026-12-09T18:44Z",
    "confirmed": true
   },
@@ -976,7 +997,7 @@
    ],
    "code": 428,
    "detail": "",
-   "fails_in_a_row": 20,
+   "fails_in_a_row": 21,
    "first_failed": "2026-11-27T14:41Z",
    "confirmed": true
   },
@@ -987,7 +1008,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 19,
+   "fails_in_a_row": 20,
    "first_failed": "2026-12-13T19:48Z",
    "confirmed": true
   },
@@ -998,7 +1019,7 @@
    ],
    "code": 402,
    "detail": "",
-   "fails_in_a_row": 19,
+   "fails_in_a_row": 20,
    "first_failed": "2026-12-13T19:48Z",
    "confirmed": true
   },
@@ -1009,7 +1030,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 16,
+   "fails_in_a_row": 17,
    "first_failed": "2026-12-16T16:06Z",
    "confirmed": true
   },
@@ -1020,7 +1041,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 15,
+   "fails_in_a_row": 16,
    "first_failed": "2026-12-17T11:39Z",
    "confirmed": true
   },
@@ -1031,7 +1052,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-12-25T12:04Z",
    "confirmed": true
   },
@@ -1042,7 +1063,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-12-25T12:04Z",
    "confirmed": true
   },
@@ -1053,7 +1074,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 7,
+   "fails_in_a_row": 8,
    "first_failed": "2026-12-25T12:04Z",
    "confirmed": true
   },
@@ -1064,7 +1085,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 6,
+   "fails_in_a_row": 7,
    "first_failed": "2026-12-26T11:34Z",
    "confirmed": true
   },
@@ -1075,7 +1096,7 @@
    ],
    "code": 404,
    "detail": "",
-   "fails_in_a_row": 3,
+   "fails_in_a_row": 4,
    "first_failed": "2026-12-29T13:19Z",
    "confirmed": true
   },
@@ -1086,7 +1107,7 @@
    ],
    "code": 401,
    "detail": "",
-   "fails_in_a_row": 3,
+   "fails_in_a_row": 4,
    "first_failed": "2026-12-29T13:19Z",
    "confirmed": true
   },
@@ -1097,7 +1118,7 @@
    ],
    "code": null,
    "detail": "DNS: [Errno -2] Name or service not known",
-   "fails_in_a_row": 2,
+   "fails_in_a_row": 3,
    "first_failed": "2026-12-30T12:22Z",
    "confirmed": true
   }
@@ -1132,12 +1153,12 @@
     {
      "file": "gas-italia.json",
      "path": "quote_12_mesi[id=mazara].quota_ingressi_pct",
-     "value": 34.6,
+     "value": 39.4,
      "date": null
     }
    ],
    "severity": "medium",
-   "note": "difference -0.6"
+   "note": "difference -5.4"
   },
   {
    "fact": "report figure: Dutch gas storage fill on 8 Nov 2026 (%), Northern Europe table",
@@ -1196,20 +1217,20 @@
    "script": "raccolta/eolico/calendario.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "Written /home/runner/work/monitor-geoeconomico/monitor-geoeconomico/raccolta/qualita/.tmp-wind-calendar.json (120 KB): 114 items, 7 next 90 days, 22 last 90 days, 5 unconfirmed, 0 RSS candidates, 0 warnings (0 validation)"
+   "tail": "Written /home/runner/work/monitor-geoeconomico/monitor-geoeconomico/raccolta/qualita/.tmp-wind-calendar.json (123 KB): 114 items, 5 next 90 days, 24 last 90 days, 12 unconfirmed, 0 RSS candidates, 0 warnings (0 validation)"
   },
   {
    "validator": "stretti-dettaglio --controlla",
    "script": "raccolta/stretti/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (52 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (52 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
+   "tail": "AVVISO: kerch: stato attuale fermo al 2026-11-09 (53 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: stato attuale fermo al 2026-11-09 (53 giorni): da ricontrollare a mano | AVVISO: lombok-sonda: fatto del 2026-05-01 nello stato attuale ha più di 90 giorni"
   },
   {
    "validator": "basi-mondo --controlla",
    "script": "raccolta/basi/raccogli.py",
    "exit": 0,
-   "seconds": 1.2,
+   "seconds": 1.1,
    "tail": "AVVISO: 'Base delle Forze di autodifesa giapponesi a Gibuti' (JP) è a 0.0 km da 'Camp Lemonnier' (US) di fissi.json: tenuta, utilizzatore diverso | AVVISO: 'Base delle Forze di autodifesa giapponesi a Gibuti' (JP) è a 0.0 km da 'Forze francesi a Gibuti' (FR) di fissi.json: tenuta, utilizzatore diverso | basi valide: 181 su 181; errori 0, avvisi 4"
   },
   {
@@ -1217,7 +1238,7 @@
    "script": "raccolta/assicurazioni/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (98 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (99 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (562 giorni): cercarne una più recente"
+   "tail": "AVVISO: premi/mar-rosso-saudita: ultima quotazione pubblica del 2026-09-24 (99 giorni): cercarne una più recente | AVVISO: premi/mar-nero: ultima quotazione pubblica del 2026-09-23 (100 giorni): cercarne una più recente | AVVISO: premi/israele: ultima quotazione pubblica del 2025-06-17 (563 giorni): cercarne una più recente"
   },
   {
    "validator": "ai-mondo / investimenti --valida",
@@ -1231,14 +1252,14 @@
    "script": "raccolta/italia/raccogli.py",
    "exit": 0,
    "seconds": 0.1,
-   "tail": "scioperi.json ha più di 20 giorni: aggiornare l'elenco di riserva. | arera.json: ultimo mese 2026-10; ARERA dovrebbe aver pubblicato 2026-11."
+   "tail": "scioperi.json ha più di 20 giorni: aggiornare l'elenco di riserva."
   },
   {
    "validator": "supply-chain-ai --valida",
    "script": "raccolta/supply-chain-ai/raccogli.py",
    "exit": 0,
    "seconds": 0.2,
-   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 34 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
+   "tail": "AVVISO: controllo CN-2024-USBAN: la sospensione è scaduta da 35 giorni: aggiornare lo stato | AVVISO: collo C07: valore manuale «Divario tra domanda e offerta CoWoS a fine 2026» del 2026-06-15, da ricontrollare | AVVISO: collo C11: valore manuale «Scorte di GNL di Taiwan (estremo basso della forchetta 12–14 giorni)» del 2026-03-21, da ricontrollare"
   },
   {
    "validator": "attacchi-russi --solo-valida",
@@ -1249,16 +1270,16 @@
   }
  ],
  "counts": {
-  "aerei.json": 47,
+  "aerei.json": 53,
   "ai-mondo.json": 303,
   "ai.json": 66,
   "assicurazioni.json": 27,
-  "attacchi-analisti.json": 4499,
+  "attacchi-analisti.json": 4501,
   "attacchi-russi.json": 192,
-  "baltico-sicurezza.json": 99,
+  "baltico-sicurezza.json": 98,
   "basi-mondo.json": 181,
   "bunker-emissioni.json": 24,
-  "calendario.json": 275,
+  "calendario.json": 273,
   "cavi-incidenti.json": 14,
   "cavi.json": 715,
   "commercio.json": 38,
@@ -1268,7 +1289,7 @@
   "dossier.json": 1,
   "eolico-filiera.json": 19,
   "esposizione-nord.json": 10,
-  "eventi.json": 310,
+  "eventi.json": 298,
   "ferrovie.json": 49,
   "fissi.json": 192,
   "fronte-storico.json": 60,
@@ -1280,7 +1301,7 @@
   "interconnessioni.json": 16,
   "investimenti.json": 64,
   "iran.json": 53,
-  "italia-impatti.json": 102,
+  "italia-impatti.json": 101,
   "italia.json": 58,
   "labels.json": 192,
   "linee.json": 588,
@@ -1289,17 +1310,17 @@
   "mercati.json": 1,
   "minerali.json": 25,
   "mobili.json": 141,
-  "navi.json": 66,
+  "navi.json": 67,
   "noli.json": 4,
-  "notizie-testate.json": 1520,
-  "notizie.json": 1635,
+  "notizie-testate.json": 1417,
+  "notizie.json": 1640,
   "nucleare.json": 167,
   "offshore-nord.json": 182,
   "paesi.json": 33,
   "port-risk.json": 39,
   "porti-nord.json": 30,
   "portwatch.json": 22,
-  "prezzi.json": 33,
+  "prezzi.json": 29,
   "report.json": 5,
   "rete-elettrica.json": 2416,
   "rischio.json": 18,
@@ -1317,6 +1338,6 @@
   "wind-calendar.json": 114,
   "world.json": 1896
  },
- "report": "report/qualita/2026-12-31.md",
+ "report": "report/qualita/2027-01-01.md",
  "errors": []
 }

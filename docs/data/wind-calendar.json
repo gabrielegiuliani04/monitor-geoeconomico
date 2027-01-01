@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31T12:50Z",
- "riferimento": "2026-12-31",
+ "aggiornato": "2027-01-01T13:18Z",
+ "riferimento": "2027-01-01",
  "fonti": [
   {
    "nome": "RWE Thor project site",
@@ -282,17 +282,17 @@
    "nome": "offshoreWIND.biz RSS (candidate items only)",
    "link": "https://www.offshorewind.biz/feed",
    "licenza": "(c) Navingo/offshoreWIND.biz: headlines and links only",
-   "data_dato": "2026-12-31"
+   "data_dato": "2027-01-01"
   }
  ],
  "nota": "Offshore wind milestone calendar for the North Sea and the Baltic (GB, NL, BE, DE, DK, NO, SE, FI, PL, LT, LV, EE, FR, EU), 2023-2027 with later anchors. Curated items with source, link and source date; null = not found, never estimated. 'status' is curated (done/scheduled/at risk); 'status_effective' adds 'unconfirmed' when a scheduled date has passed without confirmation. Reliability high/medium/low = alta/media/bassa. 'precision' tells how exact the date is. 'candidati_rss' are suggestions from the offshoreWIND.biz feed, NOT verified items.",
  "riepilogo": {
   "items": 114,
   "by_status_effective": {
-   "at risk": 8,
+   "at risk": 4,
    "done": 84,
-   "scheduled": 17,
-   "unconfirmed": 5
+   "scheduled": 14,
+   "unconfirmed": 12
   },
   "by_type": {
    "FID": 4,
@@ -322,19 +322,9 @@
    "SE": 5
   },
   "next_90_days": {
-   "from": "2026-12-31",
-   "to": "2027-03-31",
+   "from": "2027-01-01",
+   "to": "2027-04-01",
    "items": [
-    {
-     "id": "WC-PL-GDANSK-T5",
-     "date": "2026-Q4",
-     "date_end": null,
-     "country": "PL",
-     "type": "policy",
-     "project": "Gdansk T5 installation terminal (EUR 253 m, 21 ha)",
-     "capacity_mw": null,
-     "status_effective": "scheduled"
-    },
     {
      "id": "WC-GB-AR8-RESULTS",
      "date": "2026-11-27",
@@ -346,16 +336,6 @@
      "status_effective": "scheduled"
     },
     {
-     "id": "WC-DE-WINDSEEG-LAW",
-     "date": "2026-12",
-     "date_end": null,
-     "country": "DE",
-     "type": "policy",
-     "project": "WindSeeG reform: Bundestag adoption",
-     "capacity_mw": null,
-     "status_effective": "at risk"
-    },
-    {
      "id": "WC-FR-AO10-AWARD",
      "date": "2026-12",
      "date_end": "2027-03",
@@ -364,16 +344,6 @@
      "project": "AO10 first winners",
      "capacity_mw": 10000,
      "status_effective": "scheduled"
-    },
-    {
-     "id": "WC-LT-CURONIAN-DEC",
-     "date": "2026-12",
-     "date_end": null,
-     "country": "LT",
-     "type": "FID",
-     "project": "Curonian Nord: decision on further implementation",
-     "capacity_mw": 700,
-     "status_effective": "at risk"
     },
     {
      "id": "WC-DE-WINDSEEG-2027",
@@ -394,49 +364,19 @@
      "project": "Hornsea 3 (Orsted)",
      "capacity_mw": 2900,
      "status_effective": "at risk"
+    },
+    {
+     "id": "WC-DK-THOR-COD",
+     "date": "2027-Q2",
+     "date_end": null,
+     "country": "DK",
+     "type": "commissioning",
+     "project": "Thor",
+     "capacity_mw": 1080,
+     "status_effective": "scheduled"
     }
    ],
    "broad_dates": [
-    {
-     "id": "WC-GB-DBB-COD",
-     "date": "2026",
-     "date_end": null,
-     "country": "GB",
-     "type": "commissioning",
-     "project": "Dogger Bank B",
-     "capacity_mw": 1235,
-     "status_effective": "at risk"
-    },
-    {
-     "id": "WC-PL-BP-COD",
-     "date": "2026",
-     "date_end": null,
-     "country": "PL",
-     "type": "commissioning",
-     "project": "Baltic Power: commercial operation",
-     "capacity_mw": 1140,
-     "status_effective": "scheduled"
-    },
-    {
-     "id": "WC-GB-EA3-COD",
-     "date": "2026-H2",
-     "date_end": null,
-     "country": "GB",
-     "type": "commissioning",
-     "project": "East Anglia Three",
-     "capacity_mw": 1400,
-     "status_effective": "at risk"
-    },
-    {
-     "id": "WC-GB-SOFIA-COD",
-     "date": "2026-H2",
-     "date_end": null,
-     "country": "GB",
-     "type": "commissioning",
-     "project": "Sofia (RWE)",
-     "capacity_mw": 1400,
-     "status_effective": "scheduled"
-    },
     {
      "id": "WC-DE-N10-RETENDER",
      "date": "2027",
@@ -490,8 +430,8 @@
    ]
   },
   "last_90_days": {
-   "from": "2026-10-02",
-   "to": "2026-12-31",
+   "from": "2026-10-03",
+   "to": "2027-01-01",
    "items": [
     {
      "id": "WC-DE-HEDREIHT-FULL",
@@ -511,7 +451,7 @@
      "type": "policy",
      "project": "Gdansk T5 installation terminal (EUR 253 m, 21 ha)",
      "capacity_mw": null,
-     "status_effective": "scheduled"
+     "status_effective": "unconfirmed"
     },
     {
      "id": "WC-NO-UTSIRA-TERMS",
@@ -691,7 +631,7 @@
      "type": "policy",
      "project": "WindSeeG reform: Bundestag adoption",
      "capacity_mw": null,
-     "status_effective": "at risk"
+     "status_effective": "unconfirmed"
     },
     {
      "id": "WC-FR-AO10-AWARD",
@@ -711,6 +651,26 @@
      "type": "FID",
      "project": "Curonian Nord: decision on further implementation",
      "capacity_mw": 700,
+     "status_effective": "unconfirmed"
+    },
+    {
+     "id": "WC-DE-WINDSEEG-2027",
+     "date": "2027-01-01",
+     "date_end": null,
+     "country": "DE",
+     "type": "policy",
+     "project": "WindSeeG reform: entry into force",
+     "capacity_mw": null,
+     "status_effective": "scheduled"
+    },
+    {
+     "id": "WC-GB-HORNSEA3-FP",
+     "date": "2027-Q1",
+     "date_end": null,
+     "country": "GB",
+     "type": "delay",
+     "project": "Hornsea 3 (Orsted)",
+     "capacity_mw": 2900,
      "status_effective": "at risk"
     }
    ],
@@ -723,7 +683,7 @@
      "type": "commissioning",
      "project": "Dogger Bank B",
      "capacity_mw": 1235,
-     "status_effective": "at risk"
+     "status_effective": "unconfirmed"
     },
     {
      "id": "WC-PL-BP-COD",
@@ -733,7 +693,7 @@
      "type": "commissioning",
      "project": "Baltic Power: commercial operation",
      "capacity_mw": 1140,
-     "status_effective": "scheduled"
+     "status_effective": "unconfirmed"
     },
     {
      "id": "WC-GB-EA3-COD",
@@ -743,7 +703,7 @@
      "type": "commissioning",
      "project": "East Anglia Three",
      "capacity_mw": 1400,
-     "status_effective": "at risk"
+     "status_effective": "unconfirmed"
     },
     {
      "id": "WC-GB-SOFIA-COD",
@@ -753,6 +713,56 @@
      "type": "commissioning",
      "project": "Sofia (RWE)",
      "capacity_mw": 1400,
+     "status_effective": "unconfirmed"
+    },
+    {
+     "id": "WC-DE-N10-RETENDER",
+     "date": "2027",
+     "date_end": null,
+     "country": "DE",
+     "type": "auction",
+     "project": "N-10.1 and N-10.2 retender",
+     "capacity_mw": 2500,
+     "status_effective": "scheduled"
+    },
+    {
+     "id": "WC-FR-DUNKERQUE",
+     "date": "2027",
+     "date_end": null,
+     "country": "FR",
+     "type": "delay",
+     "project": "Dunkerque (EDF Renewables, Enbridge, RWE; awarded 2019 at about EUR 44/MWh)",
+     "capacity_mw": 600,
+     "status_effective": "at risk"
+    },
+    {
+     "id": "WC-PL-AUCTION-2027",
+     "date": "2027",
+     "date_end": null,
+     "country": "PL",
+     "type": "auction",
+     "project": "Second Polish competitive CfD auction",
+     "capacity_mw": null,
+     "status_effective": "scheduled"
+    },
+    {
+     "id": "WC-PL-BALTICA2-FP",
+     "date": "2027-H1",
+     "date_end": null,
+     "country": "PL",
+     "type": "first power",
+     "project": "Baltica 2",
+     "capacity_mw": 1500,
+     "status_effective": "scheduled"
+    },
+    {
+     "id": "WC-SE-NKT-KARLSKRONA",
+     "date": "2027",
+     "date_end": null,
+     "country": "SE",
+     "type": "policy",
+     "project": "NKT Karlskrona HVDC cable factory expansion",
+     "capacity_mw": null,
      "status_effective": "scheduled"
     }
    ]
@@ -767,7 +777,51 @@
     "project": "Bornholm offshore wind farms: joint DK-DE tender launch",
     "capacity_mw": 3000,
     "status_effective": "unconfirmed",
-    "days_overdue": 184
+    "days_overdue": 185
+   },
+   {
+    "id": "WC-GB-DBB-COD",
+    "date": "2026",
+    "date_end": null,
+    "country": "GB",
+    "type": "commissioning",
+    "project": "Dogger Bank B",
+    "capacity_mw": 1235,
+    "status_effective": "unconfirmed",
+    "days_overdue": 1
+   },
+   {
+    "id": "WC-PL-BP-COD",
+    "date": "2026",
+    "date_end": null,
+    "country": "PL",
+    "type": "commissioning",
+    "project": "Baltic Power: commercial operation",
+    "capacity_mw": 1140,
+    "status_effective": "unconfirmed",
+    "days_overdue": 1
+   },
+   {
+    "id": "WC-GB-EA3-COD",
+    "date": "2026-H2",
+    "date_end": null,
+    "country": "GB",
+    "type": "commissioning",
+    "project": "East Anglia Three",
+    "capacity_mw": 1400,
+    "status_effective": "unconfirmed",
+    "days_overdue": 1
+   },
+   {
+    "id": "WC-GB-SOFIA-COD",
+    "date": "2026-H2",
+    "date_end": null,
+    "country": "GB",
+    "type": "commissioning",
+    "project": "Sofia (RWE)",
+    "capacity_mw": 1400,
+    "status_effective": "unconfirmed",
+    "days_overdue": 1
    },
    {
     "id": "WC-SE-SUPPORT",
@@ -778,7 +832,7 @@
     "project": "Swedish state-led tender and support system",
     "capacity_mw": null,
     "status_effective": "unconfirmed",
-    "days_overdue": 183
+    "days_overdue": 184
    },
    {
     "id": "WC-DE-HEDREIHT-FULL",
@@ -789,7 +843,18 @@
     "project": "He Dreiht: full 960 MW",
     "capacity_mw": 960,
     "status_effective": "unconfirmed",
-    "days_overdue": 61
+    "days_overdue": 62
+   },
+   {
+    "id": "WC-PL-GDANSK-T5",
+    "date": "2026-Q4",
+    "date_end": null,
+    "country": "PL",
+    "type": "policy",
+    "project": "Gdansk T5 installation terminal (EUR 253 m, 21 ha)",
+    "capacity_mw": null,
+    "status_effective": "unconfirmed",
+    "days_overdue": 1
    },
    {
     "id": "WC-FR-AO10-BIDS",
@@ -800,7 +865,7 @@
     "project": "AO10 bid deadline",
     "capacity_mw": 10000,
     "status_effective": "unconfirmed",
-    "days_overdue": 80
+    "days_overdue": 81
    },
    {
     "id": "WC-NL-GAMMA-TENDER",
@@ -811,7 +876,29 @@
     "project": "IJmuiden Ver Gamma-A and Gamma-B",
     "capacity_mw": 2000,
     "status_effective": "unconfirmed",
-    "days_overdue": 21
+    "days_overdue": 22
+   },
+   {
+    "id": "WC-DE-WINDSEEG-LAW",
+    "date": "2026-12",
+    "date_end": null,
+    "country": "DE",
+    "type": "policy",
+    "project": "WindSeeG reform: Bundestag adoption",
+    "capacity_mw": null,
+    "status_effective": "unconfirmed",
+    "days_overdue": 1
+   },
+   {
+    "id": "WC-LT-CURONIAN-DEC",
+    "date": "2026-12",
+    "date_end": null,
+    "country": "LT",
+    "type": "FID",
+    "project": "Curonian Nord: decision on further implementation",
+    "capacity_mw": 700,
+    "status_effective": "unconfirmed",
+    "days_overdue": 1
    }
   ],
   "needs_recheck": [
@@ -1914,7 +2001,7 @@
    "precision": "half",
    "period_start": "2026-01-01",
    "period_end": "2026-06-30",
-   "days_overdue": 184,
+   "days_overdue": 185,
    "status_effective": "unconfirmed",
    "flags": [
     "stale",
@@ -1962,9 +2049,12 @@
    "precision": "year",
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
-   "status_effective": "at risk",
-   "flags": [],
-   "timing": "current"
+   "days_overdue": 1,
+   "status_effective": "unconfirmed",
+   "flags": [
+    "stale"
+   ],
+   "timing": "past"
   },
   {
    "id": "WC-PL-BP-COD",
@@ -1983,9 +2073,12 @@
    "precision": "year",
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
-   "status_effective": "scheduled",
-   "flags": [],
-   "timing": "current"
+   "days_overdue": 1,
+   "status_effective": "unconfirmed",
+   "flags": [
+    "stale"
+   ],
+   "timing": "past"
   },
   {
    "id": "WC-GB-AR7",
@@ -2262,9 +2355,12 @@
    "precision": "half",
    "period_start": "2026-07-01",
    "period_end": "2026-12-31",
-   "status_effective": "at risk",
-   "flags": [],
-   "timing": "current"
+   "days_overdue": 1,
+   "status_effective": "unconfirmed",
+   "flags": [
+    "stale"
+   ],
+   "timing": "past"
   },
   {
    "id": "WC-GB-SOFIA-COD",
@@ -2283,9 +2379,12 @@
    "precision": "half",
    "period_start": "2026-07-01",
    "period_end": "2026-12-31",
-   "status_effective": "scheduled",
-   "flags": [],
-   "timing": "current"
+   "days_overdue": 1,
+   "status_effective": "unconfirmed",
+   "flags": [
+    "stale"
+   ],
+   "timing": "past"
   },
   {
    "id": "WC-LT-CURONIAN",
@@ -2346,7 +2445,7 @@
    "precision": "day",
    "period_start": "2026-07-01",
    "period_end": "2026-07-01",
-   "days_overdue": 183,
+   "days_overdue": 184,
    "status_effective": "unconfirmed",
    "flags": [
     "stale",
@@ -2670,7 +2769,7 @@
    "precision": "month",
    "period_start": "2026-10-01",
    "period_end": "2026-10-31",
-   "days_overdue": 61,
+   "days_overdue": 62,
    "status_effective": "unconfirmed",
    "flags": [
     "stale"
@@ -2694,9 +2793,12 @@
    "precision": "quarter",
    "period_start": "2026-10-01",
    "period_end": "2026-12-31",
-   "status_effective": "scheduled",
-   "flags": [],
-   "timing": "current"
+   "days_overdue": 1,
+   "status_effective": "unconfirmed",
+   "flags": [
+    "stale"
+   ],
+   "timing": "past"
   },
   {
    "id": "WC-NO-UTSIRA-TERMS",
@@ -2736,7 +2838,7 @@
    "precision": "day",
    "period_start": "2026-10-12",
    "period_end": "2026-10-12",
-   "days_overdue": 80,
+   "days_overdue": 81,
    "status_effective": "unconfirmed",
    "flags": [
     "stale",
@@ -3039,7 +3141,7 @@
    "precision": "window",
    "period_start": "2026-11-26",
    "period_end": "2026-12-10",
-   "days_overdue": 21,
+   "days_overdue": 22,
    "status_effective": "unconfirmed",
    "flags": [
     "stale"
@@ -3087,9 +3189,12 @@
    "precision": "month",
    "period_start": "2026-12-01",
    "period_end": "2026-12-31",
-   "status_effective": "at risk",
-   "flags": [],
-   "timing": "current"
+   "days_overdue": 1,
+   "status_effective": "unconfirmed",
+   "flags": [
+    "stale"
+   ],
+   "timing": "past"
   },
   {
    "id": "WC-FR-AO10-AWARD",
@@ -3132,9 +3237,12 @@
    "precision": "month",
    "period_start": "2026-12-01",
    "period_end": "2026-12-31",
-   "status_effective": "at risk",
-   "flags": [],
-   "timing": "current"
+   "days_overdue": 1,
+   "status_effective": "unconfirmed",
+   "flags": [
+    "stale"
+   ],
+   "timing": "past"
   },
   {
    "id": "WC-DE-N10-RETENDER",
@@ -3156,7 +3264,7 @@
    "period_end": "2027-12-31",
    "status_effective": "scheduled",
    "flags": [],
-   "timing": "future"
+   "timing": "current"
   },
   {
    "id": "WC-DE-WINDSEEG-2027",
@@ -3177,7 +3285,7 @@
    "period_end": "2027-01-01",
    "status_effective": "scheduled",
    "flags": [],
-   "timing": "future"
+   "timing": "current"
   },
   {
    "id": "WC-FR-DUNKERQUE",
@@ -3200,7 +3308,7 @@
    "flags": [
     "needs_recheck"
    ],
-   "timing": "future"
+   "timing": "current"
   },
   {
    "id": "WC-GB-HORNSEA3-FP",
@@ -3223,7 +3331,7 @@
    "flags": [
     "needs_recheck"
    ],
-   "timing": "future"
+   "timing": "current"
   },
   {
    "id": "WC-PL-AUCTION-2027",
@@ -3247,7 +3355,7 @@
    "flags": [
     "needs_recheck"
    ],
-   "timing": "future"
+   "timing": "current"
   },
   {
    "id": "WC-PL-BALTICA2-FP",
@@ -3268,7 +3376,7 @@
    "period_end": "2027-06-30",
    "status_effective": "scheduled",
    "flags": [],
-   "timing": "future"
+   "timing": "current"
   },
   {
    "id": "WC-SE-NKT-KARLSKRONA",
@@ -3291,7 +3399,7 @@
    "flags": [
     "needs_recheck"
    ],
-   "timing": "future"
+   "timing": "current"
   },
   {
    "id": "WC-DK-THOR-COD",
